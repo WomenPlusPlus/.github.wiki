@@ -30,4 +30,13 @@ You are the main link between the project team and deploy(impact)'s core team. M
 - As part of the feedback report, you will act as the mediator to ensure the issues (external and internal) are being solved. This includes suggesting the right person (women++ core team or mentors) to follow through for issues that need external support to the team.
 
 # ⏳ How to use TeamUp
+
 # 💬 How to stay in touch with the teams/participants
+
+We are going to use Slack as a communication tool
+
+**For communication between satellites and the core team**, we opened a dedicated private slack channel to exchange information, questions, and comments.
+
+**To communicate with your assigned team**, you will join the team's private slack channel. Stay up-to-date on any team meetings, share the feedback reports and spot any potential issues that the teams might face. 
+
+**Communication with mentors and product owners**, we have created a general channel. Private messages are possible, to reach out to specific mentors when help is needed for their team. 
