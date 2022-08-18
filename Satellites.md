@@ -25,7 +25,7 @@ You are the main link between the project team and deploy(impact)'s core team. M
 
 - During the program, you are assigned to one project team and will be responsible to review the team's retrospective exercise after every sprint. 
 
-- You will analyze the team's retrospective and provide a [feedback report](https://app.nuclino.com/womenplusplus/deploy-impact-2022/Teams-retrospective-Feedback-flow-04ed698e-177d-421c-8d92-cd796eccab35) with further action points to solve issues during every sprint.
+- You will analyze the team's retrospective and provide a feedback report with further action points to solve issues during every sprint.
 
 - As part of the feedback report, you will act as the mediator to ensure the issues (external and internal) are being solved. This includes suggesting the right person (women++ core team or mentors) to follow through for issues that need external support to the team.
 
