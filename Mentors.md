@@ -27,8 +27,6 @@ Minimum of 1hr/week for 6 weeks from October 8 (Opening ceremony) till November 
 
 - A participant might need mentoring which matches the skills of a mentor, it could be interesting to pair them for as long as required (including the full duration of the program), to see their development. Support would be given during your mentor’s dedicated time slots, on a weekly basis.
 
-# ⏳ How to use TeamUp
-
 # 💬 How to stay in touch with the teams/participants
 
 Participants and mentors will have access to a dedicated slack space during deploy(impact), as the main communication channel. 
@@ -38,3 +36,10 @@ When participants have any questions about a specific topic, they can submit the
 - 1 channel per team,
 - 2 collective channels per project,
 - "ask" channels: collective for all teams and mentors
+
+## Individual sessions
+
+These sessions are scheduled individually between you and a team to cover a predefined topic. This session can be of 30 min to 1 hr, depending on what's agreed with the team. 
+
+# ⏳ How to use TeamUp
+
