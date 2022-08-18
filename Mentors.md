@@ -7,21 +7,15 @@ women++ wants to ensure that deploy(impact)'s participants have enough resources
 
 ## Role Description
 
-Mentors help participants with their projects on a weekly basis, bringing expertise particularly relevant to the process of an agile tech development program within their own areas of expertise. These competencies include the following roles assigned to participants, but needn't be limited to:
-
-Software development: front-end dev (main focus for the projects, mobile dev, back-end dev (when required), ML (depending on the solution’s functionalities).
-
-Tech project management: agile methodology, project lead/ tech projects experience, business, sales.
-
-UI/UX design
+Mentors help participants with their projects on a weekly basis, bringing expertise particularly relevant to the process of an agile tech development program within their own areas of expertise. These competencies include the following roles assigned to participants.
 
 ## Your Responsibilities
 
 Minimum of 1hr/week for 6 weeks from October 8 (Opening ceremony) till November 19 (Project presentations & Award ceremony)
 
-**The mentoring can take place in the following forms:**
+**The mentoring can take place in several forms:**
 
-- Throughout the 6-week sprints, there will be a biweekly Product Owner Feedback Session with each individual team and their product owner (InZone or Kona Connect). Participants’ questions from each of these sessions will be documented and made available for mentors to review in their own dedicated weekly time slots.
+- Throughout the 6-week sprints, there will be a biweekly Product Owner Feedback Session with each individual team and their product owners. Participants’ questions from each of these sessions will be documented and made available for mentors to review in their own dedicated weekly time slots.
 
 - Ad hoc follow-ups with a specific project team, through the centralized communication platform (Agorize’s chat) during your dedicated time slots.
 
@@ -29,13 +23,9 @@ Minimum of 1hr/week for 6 weeks from October 8 (Opening ceremony) till November 
 
 # 💬 How to stay in touch with the teams/participants
 
-Participants and mentors will have access to a dedicated slack space during deploy(impact), as the main communication channel. 
+You can stay in touch with participants via a dedicated slack space during deploy(impact), as the main communication channel. 
 
-When participants have any questions about a specific topic, they can submit them through the relevant channel. Experienced mentors on the topic will be added to the channel and will be able to follow up on a rolling basis. 
-
-- 1 channel per team,
-- 2 collective channels per project,
-- "ask" channels: collective for all teams and mentors
+When participants have any questions about a specific topic, they can submit them through the relevant channel and you will be able to follow up on a rolling basis. 
 
 ## Individual sessions
 
