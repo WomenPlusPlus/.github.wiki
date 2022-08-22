@@ -45,6 +45,8 @@ You are the main link between the project team and deploy(impact)'s core team. M
 
 - As part of the feedback report, you will act as the mediator to ensure the issues (external and internal) are being solved. This includes suggesting the right person (women++ core team or mentors) follow through for issues that need external support to the team.
 
+**Satellite guidance**: The satellite needs to guide participants, by making sure to spot issues that the team considers "possible to fix internally" but are repeated throughout more than two sprints. As a satellite, you can "challenge" your team's decision and suggest getting help from women++ or a mentor. And vice versa, teams could require external help for many things, especially at the beginning. Always consider trying and fixing any issues internally - if possible.
+
 # ⏳ How to use TeamUp
 
 ## General Information
