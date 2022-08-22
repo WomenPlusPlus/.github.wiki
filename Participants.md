@@ -41,15 +41,15 @@ As Scrum teams gain more experience, their definition of “done” will evolve,
 
 While the agendas for sprint retrospective meetings can vary, they generally cover these common steps:
 
-Setting the goal—Establish the objectives of the meeting up front, such as aiming to improve daily Scrum stand-ups, enhance communication with stakeholders or product owners, change operating rules, or something else.
+* **Setting the goal** — Establish the objectives of the meeting up front, such as aiming to improve daily Scrum stand-ups, enhance communication with stakeholders or product owners, change operating rules, or something else.
 
-**Gathering essential data** — Draw on everyone’s experience and perspective to create a shared body of information.
+* **Gathering essential data** — Draw on everyone’s experience and perspective to create a shared body of information.
 
-**Developing insights** — From the amassed data, identify useful patterns and see the big picture, always asking why things happened the way they did.
+* **Developing insights** — From the amassed data, identify useful patterns and see the big picture, always asking why things happened the way they did.
 
-Deciding on the next steps—Identify the issues and challenges the team will tackle, and put in place a concrete plan of how to achieve success for each one.
+* **Deciding on the next steps** — Identify the issues and challenges the team will tackle, and put in place a concrete plan of how to achieve success for each one.
 
-**Closing the retrospective** — Clarify and summarize the meeting, thank participants, and consider how future retrospectives could be improved.
+* **Closing the retrospective** — Clarify and summarize the meeting, thank participants, and consider how future retrospectives could be improved.
 
 ## How to share the sprint retrospective and take action (if needed)
 
@@ -83,6 +83,6 @@ If the assigned w++ member (Chris & Giada for Technical and Product related ques
 
 Teams' actions to solve the issues must be taken asap (during the sprint!)
 
-Satellite guidance: The satellite needs to guide participants, by making sure to spot issues that the team considers "possible to fix internally" but are repeated throughout more than 2 sprints. Then the satellite can "challenge" their decision and suggest getting help from women++ or a mentor. And vice versa, teams could require external help for many things, especially at the beginning. Consider suggesting they try and fix it internally - if possible.
+**Satellite guidance**: The satellite needs to guide participants, by making sure to spot issues that the team considers "possible to fix internally" but are repeated throughout more than two sprints. Then the satellite can "challenge" their decision and suggest getting help from women++ or a mentor. And vice versa, teams could require external help for many things, especially at the beginning. Always consider trying and fixing any issues internally - if possible.
 
 # 📖 Share your knowledge by organising a learning lunch break
