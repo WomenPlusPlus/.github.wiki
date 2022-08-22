@@ -1,7 +1,7 @@
 # ✨ Welcome to deploy(impact) 2022
 # ⏳ Save the dates
 # 📆 How to use TeamUp
-# 🏓 Retrospective and Feedback flow
+# 🏓 Sprint Retrospective and Feedback flow
 
 As we are working in an agile environment we strongly suggest having a sprint retrospective at the end of each sprint. 
 
@@ -37,20 +37,6 @@ During each Agile sprint retrospective, the development team focuses on increasi
 
 As Scrum teams gain more experience, their definition of “done” will evolve, including more demanding criteria for higher-quality results.
 
-## How to share the sprint retrospective and take action (if needed)
-
-The Sprint Review is the moment where teams have to discuss if there are any issues moving forward to the next sprint. Teams should use this exercise to define collectively or individually:
-
-* Current problems
-
-* Discussion between the team on current issues
-
-* set action plan to solve defined issues and 
-
-* Differentiate between external and internal help
-
-* Communicate whether they need support from the women++ team
-
 ## Agenda
 
 While the agendas for sprint retrospective meetings can vary, they generally cover these common steps:
@@ -65,7 +51,20 @@ Deciding on the next steps—Identify the issues and challenges the team will ta
 
 **Closing the retrospective** — Clarify and summarize the meeting, thank participants, and consider how future retrospectives could be improved.
 
-## Feedback flow after each team's retrospective
+## How to share the sprint retrospective and take action (if needed)
+
+The Sprint Review is the moment where teams have to discuss if there are any issues moving forward to the next sprint. Teams should use this exercise to define collectively or individually:
+
+* Current problems
+
+* Discussion between the team on current issues
+
+* set action plan to solve defined issues and 
+
+* Differentiate between external and internal help
+
+* Communicate whether they need support from the women++ team
+
 
 * Teams will share on slack their retrospectives after each sprint. 
 * The deadline will be every **Monday at 13:00**.
