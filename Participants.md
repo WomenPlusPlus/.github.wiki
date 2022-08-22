@@ -3,7 +3,7 @@
 # 📆 How to use TeamUp
 # 🏓 Sprint Retrospective and Feedback flow
 
-As we are working in an agile environment we strongly suggest having a sprint retrospective at the end of each sprint. 
+As we are working in an agile environment we strongly suggest having a sprint retrospective at the end of each sprint. In order to perform the Sprint Retrospective, you can use the board we are providing.
 
 ## What is a sprint retrospective?
 
@@ -55,34 +55,26 @@ While the agendas for sprint retrospective meetings can vary, they generally cov
 
 The Sprint Review is the moment where teams have to discuss if there are any issues moving forward to the next sprint. Teams should use this exercise to define collectively or individually:
 
-* Current problems
+* Discussion between your team members on current issues
 
-* Discussion between the team on current issues
-
-* set action plan to solve defined issues and 
+* Set an action plan to solve defined issues 
 
 * Differentiate between external and internal help
 
-* Communicate whether they need support from the women++ team
+* Communicate whether you need support from the women++ team
 
+### Feedback flow after each team's retrospective
 
-* Teams will share on slack their retrospectives after each sprint. 
-* The deadline will be every **Monday at 13:00**.
-* They can decide whether they have this as a team meeting with the satellite for guidance.
+* Your team will share on slack the retrospective (you can simply share the link of your board) after each sprint
+* The deadline will be every **Monday at 13:00**
+* You can decide whether you will have this as a team meeting with the satellite for guidance
 
-Asking for external help: 
-
-Teams should make visible any issues that require support from the women++ team (and can not be fixed by them internally as a team): 
-
-if you need our help they will put a red sticky on the issue
+**Asking for external help**: You should make visible any issues that require support from the women++ team (and can not be fixed by them internally as a team). If you need our help you can put a **red sticky** on the issue.
 
 **Satellite support**: Satellites will have 24hrs to review, create an action plan (what to solve internal + external - challenge the team if they are missing something), and assign the open issues to the responsible w++ member. 
 
-**Feedback / Action plan**: The team's satellite will give this action plan as feedback to the team based on the team's anchors, reefs, and issues that require external attention. As part of the action plan, satellites will get in touch with the respective women++ member that can support.
-If the assigned w++ member (Chris & Giada for Technical and Product related questions | Luisa for Team questions) is not able to solve the issue, they will have to ask a mentor/PO to follow up with the team asap. 
+**Feedback / Action plan**: The team's satellite will give this action plan as feedback to the team based on the team's anchors, reefs, and issues that require external attention. As part of the action plan, satellites will get in touch with the respective women++ member that can support. If the assigned w++ member (Chris & Giada for Technical and Product related questions | Luisa for Team questions) is not able to solve the issue, they will have to ask a mentor/PO to follow up with the team asap. 
 
 Teams' actions to solve the issues must be taken asap (during the sprint!)
-
-**Satellite guidance**: The satellite needs to guide participants, by making sure to spot issues that the team considers "possible to fix internally" but are repeated throughout more than two sprints. Then the satellite can "challenge" their decision and suggest getting help from women++ or a mentor. And vice versa, teams could require external help for many things, especially at the beginning. Always consider trying and fixing any issues internally - if possible.
 
 # 📖 Share your knowledge by organising a learning lunch break
