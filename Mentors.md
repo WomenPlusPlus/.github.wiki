@@ -47,9 +47,8 @@ There are five different calendars:
 
 ## Create an event
 
-In order to create a Learning Lunch, you can use your own link. 
-- Simply schedule a meeting, preferably during the lunch break ~(12 - 13:30)
-- Remember to click the "options" button inside the event in order to enable the "Sign Up" option. In this way, participants will have the chance to register for your event!
-- Share the link of the event in our general channel in Slack, so everyone will know (TeamUp is already synced with Slack, but in this way you will let everyone knows how about is your learning lunch and you can officially invite everyone!)
+In order to create a meeting with teams, you can use your own link
+- Simply schedule a meeting (you can choose to set up different events or simply the one decided with the team)
+- Remember to click the "options" button inside the event in order to enable the "Sign Up" option. In this way, participants will have the chance to register.
 
-For any useful suggestion on how to use TeamUp, you can read [this guide](https://calendar.teamup.com/kb-categories/working-with-events/).
+For any useful suggestions on how to use TeamUp, you can read [this guide](https://calendar.teamup.com/kb-categories/working-with-events/).
