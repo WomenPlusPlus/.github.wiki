@@ -1,5 +1,10 @@
 # ✨ Welcome to deploy(impact) 2022
 # ⏳ Save the dates
+
+# 📖 Share your knowledge by organizing a learning lunch break
+
+This year we want the focus to be on learning from and with others. We, therefore, invite you, whenever you like, to organize a learning lunch break of about 30 minutes to share with all participants what you have learned by researching and implementing solutions during the various days of the program.
+
 # 📆 How to use TeamUp
 
 This year we are going TeamUp as a tool to manage the events or simply schedule meetings.
@@ -98,4 +103,3 @@ The Sprint Review is the moment where teams have to discuss if there are any iss
 
 Teams' actions to solve the issues must be taken asap (during the sprint!)
 
-# 📖 Share your knowledge by organising a learning lunch break
