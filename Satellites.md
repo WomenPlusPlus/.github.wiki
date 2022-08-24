@@ -14,7 +14,8 @@ With the above link, you can access the calendar as a reader.
 
 Here is the list of the major events we will have during the whole program. 
 * Don't forget to check the real calendar do not miss anything. 
-* Stay in touch with your team for all the Agile ceremonies you can attend 
+* Stay in touch with your team for all the Agile ceremonies you can attend
+
 ![deployimpact-calendar-2022-08-22-13-04-51](https://user-images.githubusercontent.com/6500513/185928352-814bba7e-ee5c-414f-8bfa-a24d58eec861.png)
 
 # 🧑‍🎨 Your role
@@ -49,17 +50,17 @@ You are the main link between the project team and deploy(impact)'s core team. M
 
 # ⏳ How to use TeamUp
 
-## General Information
-
 This year we are going TeamUp as a tool to manage the events or simply schedule meetings.
+
+## General Information
 
 There are five different calendars:
 
-- **Collective Workshops**: This calendar brings together all the collective workshops in which teams can participate. 
-- **deploy(impact) events**: Get Together, Opening and Closing Ceremony
-- **Individual mentor's sessions**: This calendar will be used by mentors to create the necessary meetings to support the various teams. 
-- **Participants Learning Lunch**: This timetable will be used by participants to schedule times for sharing knowledge with other participants. Preferably during the lunch break and lasting about 30 minutes.
-- **Wikimedia Sessions**: This is the calendar with all scheduled sessions with project owners or users.
+- **Mentors > Workshops**: This calendar brings together all the collective workshops in which teams can participate.
+- **General events**: Get Together, Opening and Closing Ceremony
+- **Mentors > Individual Sessions**: This calendar will be used by mentors to create the necessary meetings to support the various teams.
+- **Participants > Learning Lunch**: This timetable will be used by participants to schedule times for sharing knowledge with other participants. Preferably during the lunch break and lasting about 30 minutes.
+- **Wikimedia > Collective Sessions / Individual Sessions**: Those are the calendars with all scheduled sessions with project owners or users.
 
 # Feedback flow after each team's retrospective
 
