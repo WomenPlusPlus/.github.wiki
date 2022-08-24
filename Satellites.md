@@ -33,7 +33,7 @@ As a supporting role to a deploy(impact)'s project team, you are welcome to atte
 
 ## Role Description
 
-As a team satellite, you are part of your assigned team, however, you do not have to solve the issues or develop the solution. You help spot early when a team needs support and help them get the right mentor/resource available. You are the elongated arm of the women++ organisation, sharing information about your assigned team with the rest of women++ and vice versa. In addition, you are in close contact with each team's satellite, being able to share your experience and support each other with questions that participants might have.
+As a team satellite, you are part of your assigned team, however, you do not have to solve the issues or develop the solution. You help spot early when a team needs support and help them get the right mentor/resource available. You are the elongated arm of the women++ organization, sharing information about your assigned team with the rest of women++ and vice versa. In addition, you are in close contact with each team's satellite, being able to share your experience and support each other with questions that participants might have.
 
 ## Satellite responsibilities
 
@@ -55,11 +55,26 @@ This year we are going TeamUp as a tool to manage the events or simply schedule 
 
 There are five different calendars:
 
-- Collective Workshops: This calendar brings together all the collective workshops in which teams can participate. 
+- **Collective Workshops**: This calendar brings together all the collective workshops in which teams can participate. 
 - **deploy(impact) events**: Get Together, Opening and Closing Ceremony
 - **Individual mentor's sessions**: This calendar will be used by mentors to create the necessary meetings to support the various teams. 
 - **Participants Learning Lunch**: This timetable will be used by participants to schedule times for sharing knowledge with other participants. Preferably during the lunch break and lasting about 30 minutes.
-- **Wikimedia Session**s: This is the calendar with all scheduled sessions with project owners or users.
+- **Wikimedia Sessions**: This is the calendar with all scheduled sessions with project owners or users.
+
+# Feedback flow after each team's retrospective
+
+1. Teams will share on slack their retrospectives after each sprint. The deadline will be every Monday at 13:00.They can decide whether they have this as a team meeting with your guidance.
+
+2. Asking for external help: Teams should make visible any issues that require support from the women++ team (and can not be fixed by them internally as a team): if they need our help they will put a red sticky on the issue
+
+3. Satellite support: You will have 24hrs to review, create an action plan (what to solve internal + external - challenge the team if they are missing something), and assign the open issues to the responsible w++ member. 
+
+4. Feedback / Action plan: The team's satellite will give this action plan as feedback to the team based on the team's anchors, reefs, and issues that require external attention. As part of the action plan, satellites will get in touch with the respective women++ member that can support.
+If the assigned w++ member (Chris & Giada for Technical and Product related questions | Luisa for Team questions) is not able to solve the issue, they will have to ask a mentor/PO to follow up with the team asap. 
+
+5. Teams' actions to solve the issues must be taken asap (during the sprint!)
+
+6. Satellite guidance: You will guide participants, by making sure to spot issues that the team considers "possible to fix internally" but are repeated throughout more than 2 sprints. Then the satellite can "challenge" their decision and suggest getting help from women++ or a mentor. And vice versa, teams could require external help for many things, especially at the beginning. Consider suggesting they try and fix it internally - if possible.
 
 # 💬 How to stay in touch with the teams/participants
 
