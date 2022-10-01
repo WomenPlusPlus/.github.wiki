@@ -39,7 +39,7 @@ Registration for and participation in the Challenge is free, with no purchase or
 
 This Challenge is open and offered solely to: 
 
-Individual Participant. Individuals aged eighteen (18) years and/or with full legal capacity at the time of registration. Each Individual Participant may only participate once in each Challenge.
+**Individual Participant**. Individuals aged eighteen (18) years and/or with full legal capacity at the time of registration. Each Individual Participant may only participate once in each Challenge.
 
 All the documents that may confirm the Participant’s eligibility may be required prior to awarding any Awards (e.g. identity document, student card, etc.). 
 
@@ -51,7 +51,7 @@ This Challenge is void in countries where it is prohibited or restricted by law.
 
 Participation in the Challenge must be as a team
 
-**Teams. ** The sponsor will form a team (“Team”) of 5 to 8 members maximum. Each Team member must accept these Rules, by clicking a hyperlink through Step 1, "Onboarding" deliverable. The sponsor may disqualify any Team (and all its members) in the case where any member has not accepted or violates these Rules.
+**Teams**. The sponsor will form a team (“Team”) of 5 to 8 members maximum. Each Team member must accept these Rules, by clicking a hyperlink through Step 1, "Onboarding" deliverable. The sponsor may disqualify any Team (and all its members) in the case where any member has not accepted or violates these Rules.
 
 The goal of the Challenge is for Participants to submit contributions (or projects) meeting the requirements determined by the Sponsor in the Challenge brief and timeline, and that are formalized by deliverables. The Timeline includes information regarding the Challenge steps, deliverables, Kick-off event, and Project presentations, with the various deadlines (the "Timeline"). The Challenge brief includes details of the Awards, Sponsor requirements, Resources etc. (the “Brief”). The Brief is accessible through the Challenge website. 
 
