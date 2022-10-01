@@ -3,7 +3,7 @@
 Wikimedia CH is an officially recognized non-profit organization and the official Swiss Chapter by the Wikimedia Foundation. Wikimedia exists to promote the free dissemination of knowledge in Switzerland and beyond. The aim is to support and promote Wikimedia projects, such as the free online Encyclopedia [Wikipedia](https://www.wikipedia.org/), the multimedia database [Wikimedia Commons](http://commons.wikimedia.org/), the offline version of Wikipedia [Kiwix](https://www.kiwix.org/) and many more open-source projects.
 
 
-# Project A - Product name: Wikimini
+# Project A - Wikimini
 
 [MIRO BOARD](https://miro.com/app/board/uXjVPSDNJY0=/)
 
@@ -15,8 +15,7 @@ A user-friendly web encyclopedia that allows children to consult educational mat
 
 **Project focus: Web development**
 
-# Project B - Product name: OpenEdu
-
+# Project B - OpenEdu
 
 [MIRO BOARD](https://miro.com/app/board/uXjVPS9shuU=/)
 
