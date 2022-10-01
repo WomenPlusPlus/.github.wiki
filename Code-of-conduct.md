@@ -15,8 +15,7 @@ The aim of these Rules is to set out the terms and conditions governing your par
 
 ## 1. TERM
 
-This Challenge begins on 4 October 2021 at 8:00 CEST and ends on 27 November at 14:00 CET. The Challenge will be accessible 24 hours a day on the dedicated Challenge website operated by Agorize at https://microsoft-we-innovate.agorize.com/womenplusplus-deploy-impact (“the Challenge website”), subject to possible IT maintenance operations and malfunctions. Dates and times in these Rules refer to Central European Summer Time (CEST) and Central European Time (CET) where appropriate. 
-
+This Challenge begins on 2 October 2022 and ends on 19 November.
 
 ## 2. AGREEING TO THE RULES
 
