@@ -1,13 +1,8 @@
-### Rules
+## Rules
 
-### women++ | deploy(impact)
+**women++ | deploy(impact) (the “Challenge”)**
 
-### (the “Challenge”)
-
-### CHALLENGE RULES
-
-### (the “Rules”)
-
+**CHALLENGE RULES (the “Rules”)**
 
 This Challenge is sponsored by women++, Wasserfurrenstr. 15 8600 Dübendorf Switzerland (the “Sponsor”). 
 
