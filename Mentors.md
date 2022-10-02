@@ -15,13 +15,12 @@ Minimum of 1hr/week for 6 weeks from October 8 (Opening ceremony) till November 
 
 **The mentoring can take place in several forms:**
 
-- Collective session. In every sprint, you will find a collective workshop with a specific topic relevant to the development of the solution. All 6 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
+- 👥 Collective session. In every sprint, you will find a collective workshop with a specific topic relevant to the development of the solution. All 6 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
 
-See agenda here (link to Teamup mentor calendar - [how to use links](https://blog.teamup.com/2018/10/01/10-best-practices-for-shared-calendar-links/))
 
 - 💬 Slack channels for ad hoc mentorship support. You can stay in touch with participants via a dedicated slack space during deploy(impact), as the main communication channel. When participants have any questions about a specific topic, they can submit them through the relevant channel and you will be able to follow up on a rolling basis. When participants have any questions about a specific topic, they can submit them through the relevant channel.
 
-- Individual feedback session. These sessions are scheduled individually between you and a team to cover a predefined topic. Once you agree to meet with a team, the team will fill in a [form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) to help you understand the issue. 
+- 👤 Individual feedback session. These sessions are scheduled individually between you and a team to cover a predefined topic. Once you agree to meet with a team, the team will fill in a [form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) to help you understand the issue. 
 
 After reading the form you will be able to set up a meeting with the team  [via TeamUp](https://teamup.com/kskvi3ftxor2u2sjb9), this session can be of 30 min to 1 hr, depending on what's agreed with the mentor. 
 
