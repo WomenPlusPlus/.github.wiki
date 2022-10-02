@@ -6,7 +6,7 @@ This year we want the focus to be on learning from and with others. We, therefor
 
 Join if you wish to share something you learned in the past sprint. When everyone in your team joins at least one leaning lunch session and shares 1 learning with anyone present, your team will earn one point towards the "learning criteria" (see section on Judging Criteria below).
 
-# 📆 How to use TeamUp
+## 📆 How to use TeamUp
 
 This year we are going [TeamUp](https://teamup.com/c/7xf5cr/deployimpact-calendar) as a tool to manage the events or simply schedule meetings.
 
@@ -19,7 +19,7 @@ There are five different calendars:
 - **Participants > Learning Lunch**: This timetable will be used by participants to schedule times for sharing knowledge with other participants. Preferably during the lunch break and lasting about 30 minutes.
 - **Wikimedia > Collective Sessions / Individual Sessions**: Those are the calendars with all scheduled sessions with project owners or users.
 
-## Create an event
+### Create an event
 
 In order to create a Learning Lunch, you can use your own link. 
 - Simply schedule a meeting, preferably during the lunch break ~(12 - 13:30)
@@ -104,25 +104,25 @@ The Sprint Review is the moment where teams have to discuss if there are any iss
 
 Teams' actions to solve the issues must be taken asap (during the sprint!)
 
-# Judging criteria deploy(impact) 2022
+# 🥇 Judging criteria deploy(impact) 2022
 
 The women++ team and Wikimedia (Project owner) will evaluate the following criteria based on the team's development throughout the whole program. Teams with higher scores in this section will receive a special prize.
 
-**10 - Implementation -** How is the application? Is there documentation? Which services/technologies are being used and are they well suited? Were the requirements met? Evaluation is based on the whole program, not on the project presentation.
+**10 - 👩‍💻 Implementation -** How is the application? Is there documentation? Which services/technologies are being used and are they well suited? Were the requirements met? Evaluation is based on the whole program, not on the project presentation.
 
-**10 - Learnings -** (Development plan form to fill during the demo sprint + on the 5th sprint). Did team members explore other roles, play with new technologies, or explore new ideas during the project? Evaluation is based on the whole program, not on the project presentation.
+**10 - 📚 Learnings -** (Development plan form to fill during the demo sprint + on the 5th sprint). Did team members explore other roles, play with new technologies, or explore new ideas during the project? Evaluation is based on the whole program, not on the project presentation.
 
 > **+2 extra points** - Teamwork and collaboration How the team presents themselves and adapts to changes they have encountered during the whole project. The points will be awarded to those teams that complete 2 team-building activities suggested during the demo sprint & when all members of the team join (at least) one Learning Lunch session to share something they have learned in one of the sprints. Evaluation is based on the whole program, not on the project presentation.
 
 The jury panel will evaluate the following criteria based on your team's final presentation during the closing ceremony and will give 1 prize per project to the higher-rated solution:
 
-**10 - Pitch -** Selling the product. The presentation showcases their final solution. It includes a demo of the product: this demo doesn't have to be production-ready and can be a progression of screenshots.
+**10 - 🗣️ Pitch -** Selling the product. The presentation showcases their final solution. It includes a demo of the product: this demo doesn't have to be production-ready and can be a progression of screenshots.
 
-**10 - Product -** The presented product (MVP) and the product roadmap. The functionality: does the product fulfill the purpose of what is needed, the intention of the PO.
+**10 - 📦 Product -** The presented product (MVP) and the product roadmap. The functionality: does the product fulfill the purpose of what is needed, the intention of the PO.
 
-**10 - Design -** Look and feel but also UX, does it fit with the platforms it is intended for? Is the overall user experience intuitive? Does the flow make sense?
+**10 - 🎨 Design -** Look and feel but also UX, does it fit with the platforms it is intended for? Is the overall user experience intuitive? Does the flow make sense?
 
-**10 -Innovation-** Improvement of a solution based on the known needs of the Project Owner. The uniqueness of the product. Unique design and /or features. Has it confronted a new problem? Does the final product have a sustainable lifecycle? Are there opportunities for collaboration?
+**10 - 🔍 Innovation -** Improvement of a solution based on the known needs of the Project Owner. The uniqueness of the product. Unique design and /or features. Has it confronted a new problem? Does the final product have a sustainable lifecycle? Are there opportunities for collaboration?
 
 Note: _Achievement with respect to the skill level - when evaluating, judges will take into account the number of contributors in each team, as well as their skill level._
 
