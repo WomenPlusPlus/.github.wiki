@@ -1,5 +1,4 @@
 # ✨ Welcome to deploy(impact) 2022
-# ⏳ Save the dates
 
 # 📖 Share your knowledge by organizing a learning lunch break
 
@@ -7,7 +6,7 @@ This year we want the focus to be on learning from and with others. We, therefor
 
 # 📆 How to use TeamUp
 
-This year we are going TeamUp as a tool to manage the events or simply schedule meetings.
+This year we are going [TeamUp](https://teamup.com/c/7xf5cr/deployimpact-calendar) as a tool to manage the events or simply schedule meetings.
 
 ## General Information
 There are five different calendars:
