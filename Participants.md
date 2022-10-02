@@ -4,7 +4,7 @@
 
 This year we want the focus to be on learning from and with others. We, therefore, invite you, whenever you like, to organize a learning lunch break of about 30 minutes to share with all participants what you have learned by researching and implementing solutions during the various days of the program.
 
-Join if you wish to share something you learned in the past sprint. When everyone in your team joins at least one leaning lunch session and shares 1 learning with anyone present, your team will earn one point towards the "learning criteria" (see section on Judging Criteria).
+Join if you wish to share something you learned in the past sprint. When everyone in your team joins at least one leaning lunch session and shares 1 learning with anyone present, your team will earn one point towards the "learning criteria" (see section on Judging Criteria below).
 
 # 📆 How to use TeamUp
 
