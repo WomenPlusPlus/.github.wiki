@@ -129,7 +129,7 @@ Note: _Achievement with respect to the skill level - when evaluating, judges wi
 
 ### Assignment of Points (Total of 80)
 
-**Pitch**
+🗣️ **Pitch**
 
 0-2: Single person speaking but following the slides word for word, limited 'presentation power'. 
 
@@ -141,7 +141,7 @@ Note: _Achievement with respect to the skill level - when evaluating, judges wi
 
 9-10: The whole team is involved in something unique from a standard presentation (even if the solution is not completed or implemented). The presentation style is either exceptional and in the standard format or a successful attempt at a different format.
 
-**Product**
+📦 **Product**
 
 0-2: No demo was made or the demo failed to work. No plan for the product or clear presentation of the final solution. 
 
@@ -153,7 +153,7 @@ Note: _Achievement with respect to the skill level - when evaluating, judges wi
 
 9-10: Successful demo with a clear walkthrough made with a detailed plan for the product. 
 
-**Design**
+🎨 **Design**
 
 0-2: Unstyled and/or zero consideration for user interaction.
 
@@ -165,7 +165,7 @@ Note: _Achievement with respect to the skill level - when evaluating, judges wi
 
 9-10: Unique and interesting design with consideration for interaction AND even accessibility.
 
-**Innovation **
+🔍 **Innovation**
 
 0-2: The final solution presented doesn't consider unique paths to solving existing needs.
 
