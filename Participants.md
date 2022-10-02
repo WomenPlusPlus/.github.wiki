@@ -104,13 +104,11 @@ The Sprint Review is the moment where teams have to discuss if there are any iss
 
 Teams' actions to solve the issues must be taken asap (during the sprint!)
 
-# :help Mentorship support
+# 🆘 Mentorship support
 
 ## Collective session
 
 In every sprint, you will find a collective workshop with a specific topic relevant to the development of the solution. All 6 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
-
-See agenda here (link to Teamup mentor calendar - [how to use links](https://blog.teamup.com/2018/10/01/10-best-practices-for-shared-calendar-links/))
 
 ## Slack channels for ad hoc mentorship support
 
