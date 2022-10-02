@@ -4,6 +4,8 @@
 
 This year we want the focus to be on learning from and with others. We, therefore, invite you, whenever you like, to organize a learning lunch break of about 30 minutes to share with all participants what you have learned by researching and implementing solutions during the various days of the program.
 
+Join if you wish to share something you learned in the past sprint. When everyone in your team joins at least one leaning lunch session and shares 1 learning with anyone present, your team will earn one point towards the "learning criteria" (see section on Judging Criteria).
+
 # 📆 How to use TeamUp
 
 This year we are going [TeamUp](https://teamup.com/c/7xf5cr/deployimpact-calendar) as a tool to manage the events or simply schedule meetings.
@@ -102,3 +104,79 @@ The Sprint Review is the moment where teams have to discuss if there are any iss
 
 Teams' actions to solve the issues must be taken asap (during the sprint!)
 
+# Judging criteria deploy(impact) 2022
+
+The women++ team and Wikimedia (Project owner) will evaluate the following criteria based on the team's development throughout the whole program. Teams with higher scores in this section will receive a special prize.
+
+**10 - Implementation -** How is the application? Is there documentation? Which services/technologies are being used and are they well suited? Were the requirements met? Evaluation is based on the whole program, not on the project presentation.
+
+**10 - Learnings -** (Development plan form to fill during the demo sprint + on the 5th sprint). Did team members explore other roles, play with new technologies, or explore new ideas during the project? Evaluation is based on the whole program, not on the project presentation.
+
+> **+2 extra points** - Teamwork and collaboration How the team presents themselves and adapts to changes they have encountered during the whole project. The points will be awarded to those teams that complete 2 team-building activities suggested during the demo sprint & when all members of the team join (at least) one Learning Lunch session to share something they have learned in one of the sprints. Evaluation is based on the whole program, not on the project presentation.
+
+The jury panel will evaluate the following criteria based on your team's final presentation during the closing ceremony and will give 1 prize per project to the higher-rated solution:
+
+**10 - Pitch -** Selling the product. The presentation showcases their final solution. It includes a demo of the product: this demo doesn't have to be production-ready and can be a progression of screenshots.
+
+**10 - Product -** The presented product (MVP) and the product roadmap. The functionality: does the product fulfill the purpose of what is needed, the intention of the PO.
+
+**10 - Design -** Look and feel but also UX, does it fit with the platforms it is intended for? Is the overall user experience intuitive? Does the flow make sense?
+
+**10 -Innovation-** Improvement of a solution based on the known needs of the Project Owner. The uniqueness of the product. Unique design and /or features. Has it confronted a new problem? Does the final product have a sustainable lifecycle? Are there opportunities for collaboration?
+
+Note: _Achievement with respect to the skill level - when evaluating, judges will take into account the number of contributors in each team, as well as their skill level._
+
+
+### Assignment of Points (Total of 80)
+
+**Pitch**
+
+0-2: Single person speaking but following the slides word for word, limited 'presentation power'. 
+
+3-4: Slides with more than just blocks of text or images read ad verbatim.
+
+5-6: Structured presentation with a clear message and coherent transitions between topics.
+
+7-8: Engaging and interesting presentation with clear points and above-average presentation style.
+
+9-10: The whole team is involved in something unique from a standard presentation (even if the solution is not completed or implemented). The presentation style is either exceptional and in the standard format or a successful attempt at a different format.
+
+**Product**
+
+0-2: No demo was made or the demo failed to work. No plan for the product or clear presentation of the final solution. 
+
+3-4: Some attempt at a demo was made. The presented solution gives a blurry idea of what the final solution looks like.
+
+5-6: A clear walkthrough plan was tried but the demo had clear issues.
+
+7-8: Demo was successful (or with minor issues) and the product is clear.
+
+9-10: Successful demo with a clear walkthrough made with a detailed plan for the product. 
+
+**Design**
+
+0-2: Unstyled and/or zero consideration for user interaction.
+
+3-4: Limited design or only partially styled.
+
+5-6: Using standard design frameworks with little variation.
+
+7-8: Variation/modification from the normal design frameworks and consideration for usability.
+
+9-10: Unique and interesting design with consideration for interaction AND even accessibility.
+
+**Innovation **
+
+0-2: The final solution presented doesn't consider unique paths to solving existing needs.
+
+3-4: The team presents a solution that considers a unique path to solving existing needs.
+
+5-6: Final solution includes new paths to solving existing needs.
+
+7-8: Unique idea or unique technologies to tackle existing needs or future developments.
+
+9-10: A unique combination/application of ideas to known needs and future requirements.
+
+**Achievement w.r.t. skill level**
+
+The program is designed to help people upskill and thus the solutions will be judged, taking into account the background of the participants. The judging panel reserves the right to add max. 10 extra points to the overall score in appreciation of their progress. 
