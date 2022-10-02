@@ -104,6 +104,26 @@ The Sprint Review is the moment where teams have to discuss if there are any iss
 
 Teams' actions to solve the issues must be taken asap (during the sprint!)
 
+# :help Mentorship support
+
+## Collective session
+
+In every sprint, you will find a collective workshop with a specific topic relevant to the development of the solution. All 6 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
+
+See agenda here (link to Teamup mentor calendar - [how to use links](https://blog.teamup.com/2018/10/01/10-best-practices-for-shared-calendar-links/))
+
+## Slack channels for ad hoc mentorship support
+
+Participants and mentors will have access to a dedicated slack space during deploy(impact), as the main communication channel. 
+
+When participants have any questions about a specific topic, they can submit them through the relevant channel [via this form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) (please create a copy for each different topic you need help with ). Experienced mentors on the topic will be added to the channel and will be able to follow up on a rolling basis. 
+
+## Individual feedback session
+
+These sessions are scheduled individually between a team and a mentor to cover a predefined topic. (Consider creating here the feedback request form).
+
+Once you agree to meet with a mentor, fill in the feedback request form and send it to the mentor. This session can be of 30 min to 1 hr, depending on what's agreed with the mentor.
+
 # 🥇 Judging criteria deploy(impact) 2022
 
 The women++ team and Wikimedia (Project owner) will evaluate the following criteria based on the team's development throughout the whole program. Teams with higher scores in this section will receive a special prize.
