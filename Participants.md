@@ -8,7 +8,7 @@ Join if you wish to share something you learned in the past sprint. When everyon
 
 ## 📆 How to use TeamUp
 
-This year we are going [TeamUp](https://teamup.com/c/7xf5cr/deployimpact-calendar) as a tool to manage the events or simply schedule meetings.
+This year we are going [TeamUp](https://teamup.com/ks49fpqsi16xopj9nw) as a tool to manage the events or simply schedule meetings.
 
 ## General Information
 There are five different calendars:
