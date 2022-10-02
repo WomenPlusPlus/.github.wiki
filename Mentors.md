@@ -1,5 +1,5 @@
 # ✨ Welcome to deploy(impact) 2022
-# 📆 Save the dates
+
 # 🧑‍🎨 Your role
 
 ## Role motivation
@@ -15,21 +15,15 @@ Minimum of 1hr/week for 6 weeks from October 8 (Opening ceremony) till November 
 
 **The mentoring can take place in several forms:**
 
-- Throughout the 6-week sprints, there will be a biweekly Product Owner Feedback Session with each individual team and their product owners. Participants’ questions from each of these sessions will be documented and made available for mentors to review in their own dedicated weekly time slots.
+- Collective session. In every sprint, you will find a collective workshop with a specific topic relevant to the development of the solution. All 6 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
 
-- Ad hoc follow-ups with a specific project team, through the centralized communication platform (Agorize’s chat) during your dedicated time slots.
+See agenda here (link to Teamup mentor calendar - [how to use links](https://blog.teamup.com/2018/10/01/10-best-practices-for-shared-calendar-links/))
 
-- A participant might need mentoring which matches the skills of a mentor, it could be interesting to pair them for as long as required (including the full duration of the program), to see their development. Support would be given during your mentor’s dedicated time slots, on a weekly basis.
+- 💬 Slack channels for ad hoc mentorship support. You can stay in touch with participants via a dedicated slack space during deploy(impact), as the main communication channel. When participants have any questions about a specific topic, they can submit them through the relevant channel and you will be able to follow up on a rolling basis. When participants have any questions about a specific topic, they can submit them through the relevant channel.
 
-# 💬 How to stay in touch with the teams/participants
+- Individual feedback session. These sessions are scheduled individually between you and a team to cover a predefined topic. Once you agree to meet with a team, the team will fill in a [form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) to help you understand the issue. 
 
-You can stay in touch with participants via a dedicated slack space during deploy(impact), as the main communication channel. 
-
-When participants have any questions about a specific topic, they can submit them through the relevant channel and you will be able to follow up on a rolling basis. 
-
-## Individual sessions
-
-These sessions are scheduled individually between you and a team to cover a predefined topic. This session can be of 30 min to 1 hr, depending on what's agreed with the team. 
+After reading the form you will be able to set up a meeting with the team  [via TeamUp](https://teamup.com/kskvi3ftxor2u2sjb9), this session can be of 30 min to 1 hr, depending on what's agreed with the mentor. 
 
 # ⏳ How to use TeamUp
 
