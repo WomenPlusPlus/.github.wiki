@@ -22,12 +22,12 @@ Minimum of 1hr/week for 6 weeks from October 8 (Opening ceremony) till November 
 
 Slack topic channels:
 
-#Architectural design
-#Data Science
-#Pitch
-#Project management
-#Software development
-#UX/UI design
+#Architectural design<br>
+#Data Science<br>
+#Pitch<br>
+#Project management<br>
+#Software development<br>
+#UX/UI design<br>
 
 - 👤 Individual feedback session. These sessions are scheduled individually between a team and a mentor to cover a predefined topic. You might have reached out directly to the mentor via slack because they suggested following up during a collective session Q&A section, or because they mentioned they could support you via slack after [submitting your request for support via this form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) in a slack channel for ad hoc mentorship support. 
 
