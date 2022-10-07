@@ -17,6 +17,8 @@ Minimum of 1hr/week for 6 weeks from October 8 (Opening ceremony) till November 
 
 - 👥 Collective session. In every sprint, you will find a collective workshop with a specific topic relevant to the development of the solution. All 6 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
 
+See agenda here [link to Teamup mentor calendar](https://teamup.com/kskvi3ftxor2u2sjb9)
+
 
 - 💬 Slack channels for ad hoc mentorship support. Participants and mentors will have access to a dedicated slack space during deploy(impact), as the main communication channel. When participants have any questions about a specific topic, they can submit them through the relevant channel [via this form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) (please create a copy for each different topic you need help with ). Experienced mentors on the topic will be added to the channel and will be able to follow up on a rolling basis. 
 
