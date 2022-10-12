@@ -145,7 +145,7 @@ The jury panel will evaluate the following criteria based on your team's final p
 Note: _Achievement with respect to the skill level - when evaluating, judges will take into account the number of contributors in each team, as well as their skill level._
 
 
-### Assignment of Points (Total of 80)
+### Assignment of Points (Total of 62)
 
 🗣️ **Pitch**
 
