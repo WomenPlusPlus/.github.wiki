@@ -106,11 +106,11 @@ Teams' actions to solve the issues must be taken asap (during the sprint!)
 
 # 🆘 Mentorship support
 
-## Collective session
+## Collective session 1/3
 
 In every sprint, you will find a collective workshop with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/ksopg8t246e6gt76tx). All 6 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
 
-## Slack channels for ad hoc mentorship support - More chances to receive support when asking via the topic slack channels
+## Slack channels for ad hoc mentorship support 2/3 - More chances to receive support when asking via the topic slack channels
 
 Participants and mentors will have access to a dedicated slack space during deploy(impact), as the main communication channel. 
 
@@ -124,17 +124,64 @@ The different topics/slack channels available to request support:
 * #[project-management](https://deployimpact.slack.com/archives/C03JJULF4L8)
 * #[ux-ui design](https://deployimpact.slack.com/archives/C03SKQPUSL9)
 
-## Individual feedback session - Only if you have already been in contact with a mentor and you wish to follow up
+## Individual feedback session 3/3 - Only if you have already been in contact with a mentor and you wish to follow up
 
 These sessions are scheduled individually between a team and a mentor to cover a predefined topic. Request the session directly with the mentor via slack, by filling in the feedback request form [this form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) and sending it to the mentor.
 
 Please agree with the mentor directly about the duration of this session (30 min to 1 hr), the date & time and the meeting link.
 
+
+# 🧠 Mentors at deploy(impact) 2022
+
+![Mentors, speakers and moderator opening ceremony](https://user-images.githubusercontent.com/54502020/196198692-bc3b3a9e-201c-4cc4-9f85-4afbe6de46ac.png)
+* **Name:** Jennifer Gisoldo
+* **Company:** Accenture
+* **Title:** Software & Cloud Architect by Accenture
+* **Specialties:** Requirements Engineering, Agile Methodology, Software & Cloud Architecture, Frontend Development, Project Management, Team Lead experience
+* **About:** Jennifer works as a Software Engineering Specialist in the AWS Business Group and Liquid Studio at Accenture Zurich. In the fast-paced world of Liquid Studio, she drives projects from proposal to delivery. She is passionate about innovative, user-friendly, and intelligent solutions.
+
+![Mentors, speakers and moderator opening ceremony (1)](https://user-images.githubusercontent.com/54502020/196199097-a687583e-8d87-419f-8fa6-720fc22e0f5b.png)
+* **Name:** Beatrice Malova
+* **Company:** Accenture
+* **Title:** Agile Coach / Cloud Advisory by Accenture
+* **Specialties:** Business Agilist, Agile Transformation Consultant, Agile Master, Agile Coach, Product Owner, Digital Transformation Consultant, Business Value Creator
+
+![Mentors, speakers and moderator opening ceremony (2)](https://user-images.githubusercontent.com/54502020/196200142-c125fedc-3291-4f5e-b900-c12256a877e2.png)
+* **Name:** Martin Rusch
+* **Company:** Migros
+* **Title:** Head Product Management Digital Commerce
+* **Specialties:** Product Management, Project Management – Financials etc
+* **About:** Hi I am Martin, 47, father of two 2 Girls. I have been with Migro since almost 10 years in different positions ranging from PO, PM, and People Developer. Fishing and Hiking are my hobbies.
+
+![Mentors, speakers and moderator opening ceremony (3)](https://user-images.githubusercontent.com/54502020/196200694-9853d027-5263-480b-9f9c-fac2fa0cb4ac.png)
+* **Name:** Jennifer Hallfahrt
+* **Company:** Migros
+* **Title:** Product Owner Digital Commerce
+* **Specialties:** Product Owner-related topics, how to manage projects, how to manage Product Managers etc.
+* **About:** Hello, my name is Jenny. I am 32 years old and have been working for Migros-Genossenschafts-Bund for almost 7 years. As a product owner, I take care of all topics related to after-sales and services. As a balance to my job, I like doing sports, travel around and I have also a passion for good food and a healthy lifestyle.
+
+![Mentors, speakers and moderator opening ceremony (4)](https://user-images.githubusercontent.com/54502020/196202745-7e63fca6-cb5e-4fa7-b2f4-a109185a2017.png)
+* **Name:** Franziska Schait
+* **Company:** Migros
+* **Title:** Head of Development Digital Commerce
+* **Specialties:** People Development, helping people be able to work, Agile Methodologies
+* **About:** I have been working in IT for 18 years as a Software Engineer, Product Owner, Project Manager, and Head of Product, and currently as Head of Development in eCommerce at Migros for 1.5 years. Outdoors person in summer & winter and very passionate about dancing and singing.
+
+![Mentors, speakers and moderator opening ceremony (5)](https://user-images.githubusercontent.com/54502020/196203028-e4a611e9-9a73-4143-993e-8ebbe5190980.png)
+* **Name:** Dominic Grau
+* **Company:** Migros
+* **Title:** Head Digital Strategy & Experience
+* **Specialties:** UX & UI, digital strategy
+* **About:** Hi, I am Dominic Grau. I am 38 years old and my hobbies are cycling, squash and judo.  In fact, most of my time is actually dedicated to my family, specifically to our two boys. For two years I am part of Migros as Head of Digital Strategy & Experience. We consult and support companies within the Migors Group from an early idea to roll out in the area of Digital Business, Customer Experience, and Connected Customer Journeys.
+
+
+
+
 # 🥇 Judging criteria deploy(impact) 2022
 
 The women++ team and Wikimedia (Project owner) will evaluate the following criteria based on the team's development throughout the whole program. Teams with higher scores in this section will receive a special prize.
 
-**10 - 👩‍💻 Implementation -** How is the application? Is there documentation? Which services/technologies are being used and are they well suited? Were the requirements met? Evaluation is based on the whole program, not on the project presentation.
+**10 - 👩‍💻 Implementation -** How is the application? Is there documentation? Which services/technologies are being used and are they well-suited? Were the requirements met? Evaluation is based on the whole program, not on the project presentation.
 
 **10 - 📚 Learnings -** ([Development plan form to fill during the demo sprint](https://docs.google.com/document/d/1UZEekaND4PH0NYf7cMQpR-iUA_3POs3kwEEBAo_MXLo/edit?usp=sharing) + [on the 5th sprint](https://docs.google.com/document/d/1UZEekaND4PH0NYf7cMQpR-iUA_3POs3kwEEBAo_MXLo/edit?usp=sharing)). Did team members explore other roles, play with new technologies, or explore new ideas during the project? Evaluation is based on the whole program, not on the project presentation.
 
