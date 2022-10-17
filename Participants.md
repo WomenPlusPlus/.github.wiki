@@ -174,6 +174,31 @@ Please agree with the mentor directly about the duration of this session (30 min
 * **Specialties:** UX & UI, digital strategy
 * **About:** Hi, I am Dominic Grau. I am 38 years old and my hobbies are cycling, squash and judo.  In fact, most of my time is actually dedicated to my family, specifically to our two boys. For two years I am part of Migros as Head of Digital Strategy & Experience. We consult and support companies within the Migors Group from an early idea to roll out in the area of Digital Business, Customer Experience, and Connected Customer Journeys.
 
+![Mentors, speakers and moderator opening ceremony (6)](https://user-images.githubusercontent.com/54502020/196218359-1287e332-057e-4924-b1a8-758c19dd7871.png)
+* **Name:** Fabrizio Grillone
+* **Company:** Migros
+* **Title:** Backend Lead Digital Commerce
+* **Specialties:** Software Development, Software Architecture & Design
+* **About:** Passionate Software Developer for more than 10 years. Racquet sports enthusiast! Loves the outdoors & travel. Dog person.
+
+* **Name:** Waiying Teng
+* **Company:** Microsoft
+* **Title:** Senior Sales Specialist at Microsoft
+* **Specialties:** Pitching, project management, business, and sales.
+* **About:** International IT professional with 17+ years’ experience in driving digital transformation agenda for Manufacturing, CPG, Telco and FSI customers. Adept at orchestrating global cross-functional teams to drive digital transformation and accelerate innovation. Trusted advisor with proficient technology and business acumen to help customers adopt technology to solve business challenges and unlock greater potential. 
+
+* **Name:** Florian Georg
+* **Company:** Microsoft
+* **Title:** Developer Audience Lead at Microsoft
+* **Specialties:** Technical leadership, Azure, Cloud Computing, Data Science, Software development, Solutions Architect.
+* **About:** Technical leader, consultant and architecture strategist experienced in different areas around sales, marketing and technical business development. I have worked with global accounts as well as startups, ISVs and SMB customer across different industries. Passionate about software-driven innovation, modern architectures, learning machines, art and humanism. 
+
+* **Name:** Martin A.
+* **Company:** Microsoft
+* **Title:** Cloud Solution Architect at Microsoft
+* **Specialties:** Azure Cloud Specialist, Solution Architect, Technical Consultant and Software Developer: Azure, DevOps, GitHub, .Net Development, Node.js, Dynamics AX / Dynamics 365 Finance, and Operations solution design, development, and maintenance.
+* **About:** Extensive experience with Azure application development and full Dynamics AX / Dynamics 365 Finance and Operations implementation lifecycle (development, migrations, upgrades, training technical staff and technical advisory, customization on all versions since Damgaard Axapta 2.1). 
+
 
 
 
