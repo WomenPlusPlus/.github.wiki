@@ -209,17 +209,24 @@ Please agree with the mentor directly about the duration of this session (30 min
 * **Specialties:** Teaching Python, DS Toolkit, Deep Learning, Supervision of Machine Learning and Deep Learning industrial projects
 * **About:** PhD graduate (Fluid Dynamics) currently working in Data Science. Having background in academia helps me to understand the data and apply both analytical and creative approaches. I love to implement challenging projects in a team as well as independently, try new techniques and provide ideas.
 
+![Mentors, speakers and moderator opening ceremony (11)](https://user-images.githubusercontent.com/54502020/196221906-1acba9a7-2bb0-4288-bcc8-0b898c817168.png)
 * **Name:** Claudia Schulz
 * **Company:** Thomson Reuters Labs
 * **Title:** Applied Research Scientist (Natural Language Processing)
 * **Specialties:** AI Scientist and Software Engineer | NLP, KR, ML, Data Science
 * **About:** I am Research Scientist and Software Engineer in AI with a background in both logic-based AI and Natural Language Processing / Machine Learning. I love challenges and solving problems.
 * **My interests and experience include:**
-* * Natural Language Processing (Sentiment Analysis, Classification, Clustering, NER, etc.)
-* * Computational Argumentation, Argumentation Theory, and Argumentation Mining
-* * Ontologies and the Semantic Web
-* * Machine Learning
-* * Logic Programming and Non-monotonic Reasoning
+`* Natural Language Processing (Sentiment Analysis, Classification, Clustering, NER, etc.)`
+`* Computational Argumentation, Argumentation Theory, and Argumentation Mining`
+`* Ontologies and the Semantic Web`
+`* Machine Learning`
+`* Logic Programming and Non-monotonic Reasoning`
+
+![Mentors, speakers and moderator opening ceremony (12)](https://user-images.githubusercontent.com/54502020/196222608-da8635db-cfc8-469f-ab2e-3a598edf80ab.png)
+* **Name:** Jyotsna Budideti
+* **women++ community mentor**
+* **Title:** CEO & Co-Founder at SpaceSense.ai
+* **Specialties:** Project Management, Organization, Product Management (specialty AI, big data & space), Go-to-Market Strategy, Agile Planning, Leadership, Business Development, and Machine learning.
 
 
 # 🥇 Judging criteria deploy(impact) 2022
