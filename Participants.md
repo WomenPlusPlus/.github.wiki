@@ -202,7 +202,24 @@ Please agree with the mentor directly about the duration of this session (30 min
 * **Specialties:** Azure Cloud Specialist, Solution Architect, Technical Consultant and Software Developer: Azure, DevOps, GitHub, .Net Development, Node.js, Dynamics AX / Dynamics 365 Finance, and Operations solution design, development, and maintenance.
 * **About:** Extensive experience with Azure application development and full Dynamics AX / Dynamics 365 Finance and Operations implementation lifecycle (development, migrations, upgrades, training technical staff and technical advisory, customization on all versions since Damgaard Axapta 2.1). 
 
+![Mentors, speakers and moderator opening ceremony (10)](https://user-images.githubusercontent.com/54502020/196221224-703534da-54af-4d8f-921c-513d17e95515.png)
+* **Name:** Ekaterina Butyugina
+* **Company:** SIT Learning
+* **Title:** Data Science Program Manager & Instructor
+* **Specialties:** Teaching Python, DS Toolkit, Deep Learning, Supervision of Machine Learning and Deep Learning industrial projects
+* **About:** PhD graduate (Fluid Dynamics) currently working in Data Science. Having background in academia helps me to understand the data and apply both analytical and creative approaches. I love to implement challenging projects in a team as well as independently, try new techniques and provide ideas.
 
+* **Name:** Claudia Schulz
+* **Company:** Thomson Reuters Labs
+* **Title:** Applied Research Scientist (Natural Language Processing)
+* **Specialties:** AI Scientist and Software Engineer | NLP, KR, ML, Data Science
+* **About:** I am Research Scientist and Software Engineer in AI with a background in both logic-based AI and Natural Language Processing / Machine Learning. I love challenges and solving problems.
+* **My interests and experience include:**
+* * Natural Language Processing (Sentiment Analysis, Classification, Clustering, NER, etc.)
+* * Computational Argumentation, Argumentation Theory, and Argumentation Mining
+* * Ontologies and the Semantic Web
+* * Machine Learning
+* * Logic Programming and Non-monotonic Reasoning
 
 
 # 🥇 Judging criteria deploy(impact) 2022
