@@ -108,19 +108,27 @@ Teams' actions to solve the issues must be taken asap (during the sprint!)
 
 ## Collective session
 
-In every sprint, you will find a collective workshop with a specific topic relevant to the development of the solution. All 6 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
+In every sprint, you will find a collective workshop with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/ksopg8t246e6gt76tx). All 6 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
 
-## Slack channels for ad hoc mentorship support
+## Slack channels for ad hoc mentorship support - More chances to receive support when asking via the topic slack channels
 
 Participants and mentors will have access to a dedicated slack space during deploy(impact), as the main communication channel. 
 
 When participants have any questions about a specific topic, they can submit them through the relevant channel [via this form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) (please create a copy for each different topic you need help with ). Experienced mentors on the topic will be added to the channel and will be able to follow up on a rolling basis. 
+The different topics/slack channels available to request support: 
+* #[architectural-design](https://deployimpact.slack.com/archives/C03SKQB8R7B)
+* #[backend-development](https://deployimpact.slack.com/archives/C04756X9G1X)
+* #[data-science](https://deployimpact.slack.com/archives/C046VV102E4)
+* #[frontend-development](https://deployimpact.slack.com/archives/C046V3XRSGL)
+* #[pitch](https://deployimpact.slack.com/archives/C03HKCG08CV)
+* #[project-management](https://deployimpact.slack.com/archives/C03JJULF4L8)
+* #[ux-ui design](https://deployimpact.slack.com/archives/C03SKQPUSL9)
 
-## Individual feedback session
+## Individual feedback session - Only if you have already been in contact with a mentor and you wish to follow up
 
-These sessions are scheduled individually between a team and a mentor to cover a predefined topic. (Consider creating here the feedback request form).
+These sessions are scheduled individually between a team and a mentor to cover a predefined topic. Request the session directly with the mentor via slack, by filling in the feedback request form [this form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) and sending it to the mentor.
 
-Once you agree to meet with a mentor, fill in the feedback request form and send it to the mentor. This session can be of 30 min to 1 hr, depending on what's agreed with the mentor.
+Please agree with the mentor directly about the duration of this session (30 min to 1 hr), the date & time and the meeting link.
 
 # 🥇 Judging criteria deploy(impact) 2022
 
