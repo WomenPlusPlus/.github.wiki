@@ -31,7 +31,7 @@ In your position, you’ll analyze client requirements and advise them on techni
 
 [Link](https://www.accenture.com/ch-en/careers/jobdetails?id=R00116215_en&title=Frontend+Engineer+(part-time+possible%2c+all+genders))
 
-**Want to learn more about the position? **Get in touch with a recruiter: recruiting.ch@accenture.com
+**Get in touch with a recruiter:** recruiting.ch@accenture.com
 
 # Aiven
 ![Sponsor announcements_ Aiven22](https://user-images.githubusercontent.com/54502020/196205483-c9099268-8c48-44a6-9673-b9ac25cb90ab.png)
