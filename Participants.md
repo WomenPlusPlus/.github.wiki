@@ -181,18 +181,21 @@ Please agree with the mentor directly about the duration of this session (30 min
 * **Specialties:** Software Development, Software Architecture & Design
 * **About:** Passionate Software Developer for more than 10 years. Racquet sports enthusiast! Loves the outdoors & travel. Dog person.
 
+![Mentors, speakers and moderator opening ceremony (8)](https://user-images.githubusercontent.com/54502020/196220589-9e99ea13-be2f-4da6-a744-8bd0cad64778.png)
 * **Name:** Waiying Teng
 * **Company:** Microsoft
 * **Title:** Senior Sales Specialist at Microsoft
 * **Specialties:** Pitching, project management, business, and sales.
 * **About:** International IT professional with 17+ years’ experience in driving digital transformation agenda for Manufacturing, CPG, Telco and FSI customers. Adept at orchestrating global cross-functional teams to drive digital transformation and accelerate innovation. Trusted advisor with proficient technology and business acumen to help customers adopt technology to solve business challenges and unlock greater potential. 
 
+![Mentors, speakers and moderator opening ceremony (7)](https://user-images.githubusercontent.com/54502020/196220628-307a730b-a909-44b1-807b-34e116f1e2c0.png)
 * **Name:** Florian Georg
 * **Company:** Microsoft
 * **Title:** Developer Audience Lead at Microsoft
 * **Specialties:** Technical leadership, Azure, Cloud Computing, Data Science, Software development, Solutions Architect.
 * **About:** Technical leader, consultant and architecture strategist experienced in different areas around sales, marketing and technical business development. I have worked with global accounts as well as startups, ISVs and SMB customer across different industries. Passionate about software-driven innovation, modern architectures, learning machines, art and humanism. 
 
+![Mentors, speakers and moderator opening ceremony (9)](https://user-images.githubusercontent.com/54502020/196220677-c8e62296-0826-48b7-bc12-cd81b9fb5abb.png)
 * **Name:** Martin A.
 * **Company:** Microsoft
 * **Title:** Cloud Solution Architect at Microsoft
