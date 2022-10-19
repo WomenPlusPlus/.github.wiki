@@ -20,7 +20,7 @@ A user-friendly web encyclopedia that allows children to consult educational mat
 ## **The PO**
 ![Mentors, speakers and moderator opening ceremony (13)](https://user-images.githubusercontent.com/54502020/196736847-80e8d566-de7b-4e3c-becd-6ff6fb09b253.png)
 
-**Lavinia Jane Malo **: Lavinia recently joined Wikimedia Switzerland and holds a Master's degree in educational sciences with a professional background involving teacher training and class analysis. She understood the groundwork before going into the meta base, worked in linguistics digital tools in classrooms, and expanded her perspectives abroad. Wikimedia combines her passion for education as well as technology. 
+**Lavinia Jane Malo**: Lavinia recently joined Wikimedia Switzerland and holds a Master's degree in educational sciences with a professional background involving teacher training and class analysis. She understood the groundwork before going into the meta base, worked in linguistics digital tools in classrooms, and expanded her perspectives abroad. Wikimedia combines her passion for education as well as technology. 
 
 
 # Project B - OpenEdu
