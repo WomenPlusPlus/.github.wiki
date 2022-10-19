@@ -106,13 +106,13 @@ Teams' actions to solve the issues must be taken asap (during the sprint!)
 
 # 🆘 Mentorship support
 
-## Collective session 1/3
+## 1/3 Collective session
 
 In every sprint, you will find a collective workshop with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/ksopg8t246e6gt76tx). All 6 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
 
-## Slack channels for ad hoc mentorship support 2/3 - More chances to receive support when asking via the topic slack channels
+## 2/3 Slack channels for ad hoc mentorship support 
 
-Participants and mentors will have access to a dedicated slack space during deploy(impact), as the main communication channel. 
+Participants and mentors will be part of deploy(impact)'s slack workspace as the main communication channel. 
 
 When participants have any questions about a specific topic, they can submit them through the relevant channel [via this form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) (please create a copy for each different topic you need help with ). Experienced mentors on the topic will be added to the channel and will be able to follow up on a rolling basis. 
 The different topics/slack channels available to request support: 
@@ -128,7 +128,8 @@ The different topics/slack channels available to request support:
 
 These sessions are scheduled individually between a team and a mentor to cover a predefined topic. Request the session directly with the mentor via slack, by filling in the feedback request form [this form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) and sending it to the mentor.
 
-Please agree with the mentor directly about the duration of this session (30 min to 1 hr), the date & time and the meeting link.
+
+**IMPORTANT!** Availability to meet with a mentor: you filled in the form above to request support and shared it via the relevant slack channel. A mentor offered to help, then you can agree with the mentor directly about the duration of this session (30 min to 1 hr), the date & time, and the meeting link.
 
 
 # 🧠 Mentors at deploy(impact) 2022
