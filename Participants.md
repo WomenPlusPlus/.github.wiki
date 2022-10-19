@@ -33,7 +33,18 @@ For any useful suggestions on how to use TeamUp, you can read [this guide](https
 
 # 🏓 Sprint Retrospective and Feedback flow
 
-As we are working in an agile environment we strongly suggest having a sprint retrospective at the end of each sprint. In order to perform the Sprint Retrospective, you can use the board we are providing.
+As we are working in an agile environment we strongly suggest having a sprint retrospective at the end of each sprint. As such your satellite will be collecting your team's retrospective after every sprint. 
+
+Deadlines to return your retrospective to your satellite via your team slack channel: 
+* Sprint 1: ends on Monday, Oct 17 at 13:00
+* Sprint 2: ends on Monday, Oct 24 at 13:00
+* Sprint 3: ends on Monday, Oct 31 at 13:00
+* Sprint 4: ends on Monday, Nov 7 at 13:00
+* Sprint 5: ends on Monday, Nov 14  at 13:00
+* Sprint 6: ends on Monday, Nov 18 at 21:00 (Since the project presentations and awards ceremony will be on Saturday, Nov 19)
+
+In order to perform the Sprint Retrospective, you can use the template provided in your Miro team board that looks like this:
+![Retro   action plan](https://user-images.githubusercontent.com/54502020/196727839-e4fafe58-fc11-4313-bf62-d0f3f8f4b3c8.PNG)
 
 ## What is a sprint retrospective?
 
@@ -95,15 +106,15 @@ The Sprint Review is the moment where teams have to discuss if there are any iss
 
 ### Feedback flow after each team's retrospective
 
-* Your team will share on slack the retrospective (you can simply share the link of your board) after each sprint
-* The deadline will be every **Monday at 13:00**
-* You can decide whether you will have this as a team meeting with the satellite for guidance
+* Your team will share on slack the retrospective with your satellite (you can simply share the link of your board) after each sprint
+* The deadline will be every **Monday at 13:00** except for sprint 6 which ends on Friday, Nov 19 at 21:00.
+* You can decide whether you will have this as a team meeting **with the satellite** for guidance
 
-**Asking for external help**: You should make visible any issues that require support from the women++ team (and can not be fixed by them internally as a team). If you need our help you can put a **red sticky** on the issue.
+**Asking for external help**: You should make visible any issues that require support from the women++ team (and can not be fixed by the team internally). If you need our help you can put a **red sticky** on the issue.
 
-**Satellite support**: Satellites will have 24hrs to review, create an action plan (what to solve internal + external - challenge the team if they are missing something), and assign the open issues to the responsible w++ member. 
+**Satellite support**: Satellites will have around 24hrs to review, create an action plan (what to solve internal + external - challenge the team if they are missing something), and assign the open issues to the responsible w++ member. 
 
-**Feedback / Action plan**: The team's satellite will give this action plan as feedback to the team based on the team's anchors, reefs, and issues that require external attention. As part of the action plan, satellites will get in touch with the respective women++ member that can support. If the assigned w++ member (Chris & Giada for Technical and Product related questions | Luisa for Team questions) is not able to solve the issue, they will have to ask a mentor/PO to follow up with the team asap. 
+**Feedback / Action plan**: The team's satellite will give this action plan as feedback to the team based on the team's anchors, reefs, and issues that require external attention. As part of the action plan, satellites will get in touch with the respective women++ member that can support them. If the assigned w++ member (Chris, Giada and Namrata for Technical and Product related questions | Luisa for Team questions) is not able to solve the issue, they will have to ask a mentor/PO to follow up with the team asap. 
 
 Teams' actions to solve the issues must be taken asap (during the sprint!)
 
