@@ -122,13 +122,13 @@ Teams' actions to solve the issues must be taken asap (during the sprint!)
 
 ## 👥 1/2 Collective session
 
-In every sprint, you will find a collective workshop with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/ksopg8t246e6gt76tx). All 6 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
+In every sprint, you will find a **collective workshop** with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/ksopg8t246e6gt76tx). As a participant from one of the 9 teams, you are welcome to join any of the sessions! A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
 
 ## 💬 2/2 Slack channels for ad hoc mentorship support 
 
 Participants and mentors will be part of deploy(impact)'s slack workspace as the main communication channel. 
 
-When participants have any questions about a specific topic, they can submit them through the relevant channel [via this form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) (please create a copy for each different topic you need help with ). Experienced mentors on the topic will be added to the channel and will be able to follow up on a rolling basis. The mentor available to support will respond to the inquiry and follow up.
+When you have any questions about a specific topic, you are welcome to submit them through the relevant channel [via this form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) (please fill in a different form for each topic you need help with). Experienced mentors on the topic are part of the channels and will be able to follow up on a rolling basis. The mentor available to support will respond to the inquiry and follow up directly.
 The different topics/slack channels available to request support: 
 * #[architectural-design](https://deployimpact.slack.com/archives/C03SKQB8R7B)
 * #[backend-development](https://deployimpact.slack.com/archives/C04756X9G1X)
