@@ -10,7 +10,7 @@ Please create your learning lunch break with TeamUp [using this link](https://te
 
 ## 📆 How to use TeamUp
 
-This year we are using [TeamUp](https://teamup.com/ks49fpqsi16xopj9nw) as a tool to manage the events or simply schedule meetings.
+This year we are using [TeamUp](https://teamup.com/ksopg8t246e6gt76tx) as the official deploy(impact)'s calendar, and as a tool to manage the events and simply schedule meetings.
 
 ## General Information
 There are five different calendars:
