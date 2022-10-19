@@ -2,13 +2,15 @@
 
 # 📖 Share your knowledge by organizing a learning lunch break
 
-This year we want the focus to be on learning from and with others. We, therefore, invite you, whenever you like, to organize a learning lunch break of about 30 minutes to share with all participants what you have learned by researching and implementing solutions during the various days of the program.
+This year's deploy(impact) program focus is on learning from and with others. We, therefore, invite you to organize a learning lunch break of about 30 minutes to share with all participants what you have learned by researching and implementing solutions throughout the various days of the program. These sessions are intended to share learnings not only inside your assigned team but **across all teams**. 
 
-Join if you wish to share something you learned in the past sprint. When everyone in your team joins at least one leaning lunch session and shares 1 learning with anyone present, your team will earn one point towards the "learning criteria" (see section on Judging Criteria below).
+Join if you wish to share something you learned in the past sprint. When everyone in your team joins at least one learning lunch session and shares 1 learning with anyone present, your team will earn **one point towards the "learning criteria"** (see Judging Criteria here).
+
+Please create your learning lunch break with TeamUp [using this link](https://teamup.com/ks49fpqsi16xopj9nw). See instructions in the "How to use TeamUp section" --> "Create a learning lunch break meeting".
 
 ## 📆 How to use TeamUp
 
-This year we are going [TeamUp](https://teamup.com/ks49fpqsi16xopj9nw) as a tool to manage the events or simply schedule meetings.
+This year we are using [TeamUp](https://teamup.com/ks49fpqsi16xopj9nw) as a tool to manage the events or simply schedule meetings.
 
 ## General Information
 There are five different calendars:
@@ -16,15 +18,16 @@ There are five different calendars:
 - **Mentors > Workshops**: This calendar brings together all the collective workshops in which teams can participate.
 - **General events**: Get Together, Opening and Closing Ceremony
 - **Mentors > Individual Sessions**: This calendar will be used by mentors to create the necessary meetings to support the various teams.
-- **Participants > Learning Lunch**: This timetable will be used by participants to schedule times for sharing knowledge with other participants. Preferably during the lunch break and lasting about 30 minutes.
+- **Participants > Learning Lunch**: **_This timetable will be used by participants to schedule times for sharing knowledge with other participants. Preferably during the lunch break and lasting about 30 minutes._**
 - **Wikimedia > Collective Sessions / Individual Sessions**: Those are the calendars with all scheduled sessions with project owners or users.
 
-### Create an event
+### Create a learning lunch break meeting
 
-In order to create a Learning Lunch, you can use your own link. 
-- Simply schedule a meeting, preferably during the lunch break ~(12 - 13:30)
+You can easily create the meeting with TeamUp, [using this link](https://teamup.com/ks49fpqsi16xopj9nw).
+- Simply schedule a meeting, preferably during the lunch break from Monday to Friday ~(12 - 13:30)
 - Remember to click the "options" button inside the event in order to enable the "Sign Up" option. In this way, participants will have the chance to register for your event!
-- Share the link of the event in our general channel in Slack, so everyone will know (TeamUp is already synced with Slack, but in this way, you will let everyone knows how about your learning lunch and you can officially invite everyone!)
+- You will need to add your preferred video conferencing tool. If you don't have one, ask @Giada or @Luisa on slack for a Google Meet link, we can quickly provide you with one.
+- Share the link of the event in our [#general](https://deployimpact.slack.com/archives/C03HGNMKV27) channel in Slack, so everyone will know (TeamUp is already synced with Slack, but in this way, you will let everyone know about your learning lunch and officially invite them to join!)
 
 For any useful suggestions on how to use TeamUp, you can read [this guide](https://calendar.teamup.com/kb-categories/working-with-events/).
 
