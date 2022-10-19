@@ -120,11 +120,11 @@ Teams' actions to solve the issues must be taken asap (during the sprint!)
 
 # 🆘 Mentorship support
 
-## 1/2 Collective session
+## 👥 1/2 Collective session
 
 In every sprint, you will find a collective workshop with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/ksopg8t246e6gt76tx). All 6 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
 
-## 2/2 Slack channels for ad hoc mentorship support 
+## 💬 2/2 Slack channels for ad hoc mentorship support 
 
 Participants and mentors will be part of deploy(impact)'s slack workspace as the main communication channel. 
 
