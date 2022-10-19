@@ -238,6 +238,35 @@ The different topics/slack channels available to request support:
 * **Title:** CEO & Co-Founder at SpaceSense.ai
 * **Specialties:** Project Management, Organization, Product Management (specialty AI, big data & space), Go-to-Market Strategy, Agile Planning, Leadership, Business Development, and Machine learning.
 
+# Important roles at deploy(impact)
+
+## 🦸 🦸‍♂️ The role of the PO
+To support your learning experience during deploy(impact) we are simulating an industry project as much as possible. External product owners are common in industry projects. In our projects, therefore there is one external PO for all the teams working on the same project and they are not part of your team. 
+
+### PO Feedback Sessions
+As part of the program's guidelines, teams will meet on a **bi-weekly basis** with their respective PO to share their progress and receive feedback to steer their product accordingly. Please [find on TeamUp](https://teamup.com/ksopg8t246e6gt76tx) the official PO feedback sessions for all 9 teams, which will be held on the following dates:
+* Saturday, Oct 15 
+* Saturday, Oct 29
+* Saturday, Nov 12
+
+Our recommendations:
+* We encourage teams to explore the information they have and make assumptions about what they don't know to keep advancing on their project. 
+* Preparing the PO feedback sessions is key. remember to track your progress or development until the bi-weekly feedback session and have all questions ready to get the most out of the PO feedback session.
+* If a team member is not able to join a PO feedback session, do not worry: we advise them to share their own questions prior to the meeting so that you can still cover them during the session. The PO feedback sessions will be recorded, so anyone that is not able to attend can get up to speed afterward.
+
+Whenever teams wish to share their progress with their PO in between sessions, they can:
+* Share a document with their progress directly with their PO via slack - Important: it's up to the PO to give feedback. If they can't follow up outside of the official feedback sessions, it should not be a reason to stop the project's progress.
+* Share specific questions or start a discussion via the project channel ([#openedu-project](https://deployimpact.slack.com/archives/C044Q0V640N) / [#wikimini-project](https://deployimpact.slack.com/archives/C04598DK8BT)). By sharing via the project channel, a mentor might jump in and give their own feedback, promoting collaboration!
+
+Find the PO for each project in the [Project's page](https://github.com/WomenPlusPlus/.github/wiki/Projects)
+
+## 🧙‍♀️ The role of the Team Satellites
+* They will support your team as the communication link between your team and the women++ team.
+* They will provide feedback after every retrospective. See more on the [Retrospective's page](https://github.com/WomenPlusPlus/.github/wiki/Participants#-sprint-retrospective-and-feedback-flow)
+
+### The Satellites 
+
+
 
 
 # 🥇 Judging criteria deploy(impact) 2022
