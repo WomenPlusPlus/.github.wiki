@@ -34,7 +34,7 @@ The different topics/slack channels available to request support:
 
 **IMPORTANT!** Availability to meet with a mentor: participants will fill in the form above to request support and share it via the relevant slack channel. If the request is relevant to your expertise and you are willing to help, you can decide how you prefer to follow up. It can be directly via slack or scheduling a 30min to 1hr video call. When you schedule a video call, please set up directly with the participant/team the date and time when you are all available and the meeting link you will use. 
 
-We suggest using teamup to schedule the session inside deploy(impact)'s calendar, giving the possibility to share it with other teams that might have the same question [via TeamUp](https://teamup.com/kskvi3ftxor2u2sjb9)
+We suggest using teamup to schedule the session inside deploy(impact)'s calendar [via TeamUp](https://teamup.com/kskvi3ftxor2u2sjb9). This will allow you to share it with other teams that might have the same questions you will cover.  
 
 # ⏳ How to use TeamUp
 
@@ -46,7 +46,7 @@ There are five different calendars:
 
 - **Mentors > Workshops**: This calendar brings together all the collective workshops in which teams can participate.
 - **General events**: Get Together, Opening and Closing Ceremony
-- **Mentors > Individual Sessions**: **Mentors will use this calendar to create the necessary meetings to support the various teams.**
+- **Mentors > Individual Sessions**: _**Mentors will use this calendar to create the necessary meetings to support the various teams.**_
 - **Participants > Learning Lunch**: This timetable will be used by participants to schedule times for sharing knowledge with other participants. Preferably during the lunch break and lasting about 30 minutes.
 - **Wikimedia > Collective Sessions / Individual Sessions**: Those are the calendars with all scheduled sessions with project owners or users.
 
@@ -55,6 +55,7 @@ There are five different calendars:
 In order to create a meeting with the teams asking for support, [you can use this link](https://teamup.com/kskvi3ftxor2u2sjb9) 
 - Simply schedule a meeting inside of Teamup (you can choose to set up different events or simply the one decided with the team)
 - Remember to click the "options" button inside the event in order to enable the "Sign Up" option. In this way, participants will have the chance to register.
-- Once you have the meeting setup (you will need to add your own video conferencing link), share it via the same slack channel where the help was requested.
+- Also remember to add your preferred video conferencing link in order to create the meeting.
+- Once you have the meeting set up on TeamUp, share it via the same slack channel where the help was requested. This way, other participants might join and learn from your session.
 
 For useful suggestions on using TeamUp, you can read [this guide](https://calendar.teamup.com/kb-categories/working-with-events/).
