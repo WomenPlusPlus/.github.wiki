@@ -239,6 +239,7 @@ The different topics/slack channels available to request support:
 * **Specialties:** Project Management, Organization, Product Management (specialty AI, big data & space), Go-to-Market Strategy, Agile Planning, Leadership, Business Development, and Machine learning.
 
 
+
 # 🥇 Judging criteria deploy(impact) 2022
 
 The women++ team and Wikimedia (Project owner) will evaluate the following criteria based on the team's development throughout the whole program. Teams with higher scores in this section will receive a special prize.
