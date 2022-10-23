@@ -120,7 +120,7 @@ Teams' actions to solve the issues must be taken asap (during the sprint!)
 
 #  🦸🦸‍♂️ Important roles at deploy(impact)
 
-## The role of the PO (Main Stakeholder)
+## 1. The role of the PO (Main Stakeholder) 
 To support your learning experience during deploy(impact) we are simulating an industry project as much as possible. External product owners are common in industry projects. In our projects, therefore there is one external PO for all the teams working on the same project and they are not part of your team. 
 
 ### PO Feedback Sessions
@@ -140,7 +140,7 @@ As part of the program's guidelines, teams will meet on a **bi-weekly basis** wi
 
 Find the PO for each project on the [Project's page](https://github.com/WomenPlusPlus/.github/wiki/Projects)
 
-## The role of the Team Satellites
+## 2. The role of the Team Satellites
 One Satellite will be assigned to your team from the start until the end of the program. Some of them are part of the women++ community wanting to contribute to the cause of increasing diversity in tech. Some are past participants of deploy(impact) wanting to give back to improve the participant's experience. They all have an interest in tech and most are working in the STEM fields.
 
 ### Role motivation
@@ -151,62 +151,64 @@ One Satellite will be assigned to your team from the start until the end of the 
 * They will support your team as the communication link between your team and women++.
 * They will provide feedback after every retrospective. See more on the [Retrospective's page](https://github.com/WomenPlusPlus/.github/wiki/Participants#-sprint-retrospective-and-feedback-flow)
 
-### The Satellites 
-Wikimini project 
+### Satellites: Wikimini Project Teams (Software Development project)
+
 ![Alex](https://user-images.githubusercontent.com/54502020/197383145-b83136bc-17fc-4444-af5e-0b0e31f0611c.png)
 
-[Alexandra Bødtker](http://www.linkedin.com/in/alexboedtker) is a full-stack developer based in Zürich with Venezuelan and Norwegian roots. She is a career switcher, who worked in Sales, prior to learning to code. Now she spends her days finding creative & pragmatic solutions to complex global employment problems at a remote startup called Oyster HR. In her free time, she can be found diving in Caves or with Sharks.
+Wikimini A: [Alexandra Bødtker](http://www.linkedin.com/in/alexboedtker) is a full-stack developer based in Zürich with Venezuelan and Norwegian roots. She is a career switcher, who worked in Sales, prior to learning to code. Now she spends her days finding creative & pragmatic solutions to complex global employment problems at a remote startup called Oyster HR. In her free time, she can be found diving in Caves or with Sharks.
 
 She was also a participant in the first year of deploy(impact) and really enjoyed the projects as well as meeting like-minded and interesting team members. She gained a significant amount of knowledge from working with her team and this year is excited about giving back to the program in a different way, as a Team Satellite.
 
 ![26](https://user-images.githubusercontent.com/54502020/197383421-8fc49848-211e-419a-91f7-14158ab3c40a.png)
 
-[Beatrice Neacsu](https://www.linkedin.com/in/beatriceneacsu/) is a UX/Product Designer currently contributing with her skills to making the internet a safer place. She works at Detectify, a #cybersecurity company with offices in Stockholm and Boston. She holds a master’s degree in Digital Design and has a background in communication and customer support for SaaS. She started her journey in design three years ago, when she decided to switch careers and went back to school to learn UX design.
+Wikimini B (The Wiki Factory): [Beatrice Neacsu](https://www.linkedin.com/in/beatriceneacsu/) is a UX/Product Designer currently contributing with her skills to making the internet a safer place. She works at Detectify, a #cybersecurity company with offices in Stockholm and Boston. She holds a master’s degree in Digital Design and has a background in communication and customer support for SaaS. She started her journey in design three years ago, when she decided to switch careers and went back to school to learn UX design.
 
 When she wrapped up her studies, she applied to participate in the first edition of deploy(impact). The experience was a lot more than what she expected — she got to be part of a cross-functional, collaborative, and super-motivated team, and together, they shaped a solution intended to help vulnerable people find the support they needed. She is still in contact with the NGO she worked with during deploy(impact) and now, she decided to join the second edition as a team satellite. Her motivation this time is to give back the support and knowledge she received in a moment that was so important in her career.
 
 ![27](https://user-images.githubusercontent.com/54502020/197383500-121cf8cf-e7eb-4c9f-a95e-f405e1a34417.png)
 
-[Renu Y. Simek](https://www.linkedin.com/in/renu-y-simek-30507b6a) works as an Assistant Teacher at ICS and freelances as IT Tester performing small projects for Utest & Passbrain Pvt Ltd. She acquired experience in IT Support, Customer Success, Sales & Marketing, and Business Management when she worked for Accenture/IBM and during her time as Technical Educator for INTEL. She is a motivated and successful business leader who is passionate about IT and customer success relationship management.
+Wikimini C: [Renu Y. Simek](https://www.linkedin.com/in/renu-y-simek-30507b6a) works as an Assistant Teacher at ICS and freelances as IT Tester performing small projects for Utest & Passbrain Pvt Ltd. She acquired experience in IT Support, Customer Success, Sales & Marketing, and Business Management when she worked for Accenture/IBM and during her time as Technical Educator for INTEL. She is a motivated and successful business leader who is passionate about IT and customer success relationship management.
 
 Renu is currently going through a career change process and feels this is the best platform to gain knowledge and support as a first step. At the same time, she is also very happy to support and share her knowledge with her deploy(impact) assigned team.
 
 ![28](https://user-images.githubusercontent.com/54502020/197383524-72fa4641-f106-4396-ac17-b79955bd95ac.png)
 
-[Simo Paraschi](https://www.linkedin.com/in/simoparaschi/) is a Digital Product Designer and holds an M.S. in Digital Design and in Business Management. She is on a discovery journey of how to use design & tech for social change and is continuously exploring topics at the intersection of product, design, and tech. She was one of the last year’s participants joining this year as a Team Satellite to support participants throughout the program.
+Wikimini D (EasyWiki): [Simo Paraschi](https://www.linkedin.com/in/simoparaschi/) is a Digital Product Designer and holds an M.S. in Digital Design and in Business Management. She is on a discovery journey of how to use design & tech for social change and is continuously exploring topics at the intersection of product, design, and tech. She was one of the last year’s participants joining this year as a Team Satellite to support participants throughout the program.
 
-
-OpenEdu Project (Data Science)
+### Satellites: OpenEdu Project Teams (Data Science project)
 
 ![23](https://user-images.githubusercontent.com/54502020/197383560-98aeda80-e0fa-4ec2-a309-bf18c176bac1.png)
 
-[Amy Bellis](https://www.linkedin.com/in/amy-bellis) is a System & Process Training Lead with experience in developing strategies and eLearning platforms as well as delivering training within global ERP projects. She is currently running projects to develop and implement new eLearning platform features. Her goal is to create engaging content and build an eLearning platform that enhances the learning experience.
+OpenEdu D: [Amy Bellis](https://www.linkedin.com/in/amy-bellis) is a System & Process Training Lead with experience in developing strategies and eLearning platforms as well as delivering training within global ERP projects. She is currently running projects to develop and implement new eLearning platform features. Her goal is to create engaging content and build an eLearning platform that enhances the learning experience.
 
 Amy is eager to learn and gain experience in the Agile methodology and is excited to support the project team on their journey.
 
 ![24](https://user-images.githubusercontent.com/54502020/197383575-3655e2d3-5397-42d0-97f0-71f594241c34.png)
 
-[Gilda Fernandez Concha](https://www.linkedin.com/in/gildafcj/) is a Product Manager in an NGO where human rights and technology are combined to empower people to act and eliminate social injustices. She is an Industrial Engineer with data science studies and with previous experience in corporate finance and sustainability.
+OpenEdu E: [Gilda Fernandez Concha](https://www.linkedin.com/in/gildafcj/) is a Product Manager in an NGO where human rights and technology are combined to empower people to act and eliminate social injustices. She is an Industrial Engineer with data science studies and with previous experience in corporate finance and sustainability.
 
 Gilda participated in deploy(impact) last year as a Project Manager and found the experience fascinating and enriching. The learning process and impact created were amazing and this year she would like to contribute back to the program. Overall, she wishes to contribute to a better world through technology and enjoys being involved in data science projects interacting and collaborating with people from different backgrounds.
 
 ![21](https://user-images.githubusercontent.com/54502020/197383584-c53d9679-6015-45af-8efe-e5f9dba5e5ee.png)
 
-Heba Hussein has a professional background in #datascience and #softwareengineering, and she is currently doing her Master’s in Physics at the University of Zurich. She enjoys using her #computerscience skills to solve problems and collaborate with talented people from different backgrounds.
+OpenEdu C: [Heba Hussein](https://www.linkedin.com/in/heba-hussein-aa260b135/) has a professional background in #datascience and #softwareengineering, and she is currently doing her Master’s in Physics at the University of Zurich. She enjoys using her #computerscience skills to solve problems and collaborate with talented people from different backgrounds.
 
 Heba was a participant in last year’s edition of deploy(impact), who joined remotely from her hometown. Heba, now based in Zürich, wants to relive her experience and help make it as enjoyable and fruitful as possible for this year’s participants.
 
 ![20](https://user-images.githubusercontent.com/54502020/197383612-6e9a7bc9-7887-4cce-9538-6370145fd64f.png)
 
-[Maria Giakoumelou](https://www.linkedin.com/in/mariagiakoumelou/) works as a Material and Recipe Manager in the food industry and holds a Master’s degree in Quality Management and another one in Agricultural Economics. She loves cross-functional projects, has an entrepreneurial spirit, and is always inspired by #tech.
+OpenEdu B: [Maria Giakoumelou](https://www.linkedin.com/in/mariagiakoumelou/) works as a Material and Recipe Manager in the food industry and holds a Master’s degree in Quality Management and another one in Agricultural Economics. She loves cross-functional projects, has an entrepreneurial spirit, and is always inspired by #tech.
 
 She strongly believes that different backgrounds, experiences, ages, and opinions can lead to powerful teams and considers #agilemethodology as the key to appropriate results. Maria is excited to be part of the women++ team and to support initiatives for Social Good.
 
 ![22](https://user-images.githubusercontent.com/54502020/197383619-0ffe1e9f-a41a-42fb-bdff-bbd3eb1955b6.png)
 
-Siyana Gurova is a Social Science Researcher focused on applying novel empirical methods to big questions. After completing her Ph.D. in Political Science at the University of Zurich she joined ZHAW’s Center for global competitiveness. Her research revolves around topics connected to globalization, international organizations, political risk, and firm competitiveness.
+OpenEdu A: Siyana Gurova is a Social Science Researcher focused on applying novel empirical methods to big questions. After completing her Ph.D. in Political Science at the University of Zurich she joined ZHAW’s Center for global competitiveness. Her research revolves around topics connected to globalization, international organizations, political risk, and firm competitiveness.
 
 Siyana is excited to be a part of this year’s deploy(impact) team and contribute to the amazing projects we have ahead of us. She finds that volunteering for social causes is always a very inspiring experience.
+
+## 3. women++ team
+
 
 
 # 🆘 Mentorship support
