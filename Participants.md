@@ -120,7 +120,7 @@ Teams' actions to solve the issues must be taken asap (during the sprint!)
 
 # 🆘 Mentorship support
 
-## 👥 1/2 Collective session
+## 1/2 Collective session
 
 In every sprint, you will find a **collective workshop** with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/ksopg8t246e6gt76tx). As a participant from one of the 9 teams, you are welcome to join any of the sessions! A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
 
@@ -238,9 +238,9 @@ The different topics/slack channels available to request support:
 * **Title:** CEO & Co-Founder at SpaceSense.ai
 * **Specialties:** Project Management, Organization, Product Management (specialty AI, big data & space), Go-to-Market Strategy, Agile Planning, Leadership, Business Development, and Machine learning.
 
-# Important roles at deploy(impact)
+#  🦸🦸‍♂️ Important roles at deploy(impact)
 
-## 🦸 🦸‍♂️ The role of the PO
+## The role of the PO (Main Stakeholder)
 To support your learning experience during deploy(impact) we are simulating an industry project as much as possible. External product owners are common in industry projects. In our projects, therefore there is one external PO for all the teams working on the same project and they are not part of your team. 
 
 ### PO Feedback Sessions
