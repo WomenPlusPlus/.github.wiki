@@ -361,6 +361,32 @@ The different topics/slack channels available to request support:
 * **Title:** CEO & Co-Founder at SpaceSense.ai
 * **Specialties:** Project Management, Organization, Product Management (specialty AI, big data & space), Go-to-Market Strategy, Agile Planning, Leadership, Business Development, and Machine learning.
 
+# Submiting your project - deliverables
+After successfully completing your 6 one-week sprints with your team by Friday, November 18 at 00:00, you will prepare to turn in your project. Your team will submit the following deliverables to your team satellite via your Slack team private channel by November 19 at 13:00.
+ 
+## Deliverables
+* Your project's Github repository
+* Your project's final presentation 
+* a LICENSE file that contains the text for the GPL v3 License
+* Nominate a contact person who can coordinate any further development with the product owner on behalf of your team
+
+## Requirements
+* Code must be provided in a public Github repository
+* The[ final presentation](https://share.nuclino.com/p/Presenting-Your-Project-WLq_gF7HLC61fCwnF-mdte) must be:
+* ``In the Git repository
+* ``In a PDF, HTML (offline suitable) or PPTX file
+* All supporting work and datasets must be referenced and properly attributed (this includes 3rd party libraries, code taken from forums etc.)
+* a LICENSE file that contains the text for the GPL v3 License (see [Github's recommendations](https://docs.github.com/en/rest/reference/licenses) for more information on how to apply this)
+* Instructions on running must be provided (ideally in the README or linked to)
+* The repository should be in a complete state in that it is not filled with TODOs or empty boilerplate code. Slim it down!
+* For Wikimini project teams: URL to access the wiki if it is not stored in the repository
+* Nominate a contact person who can coordinate any further development with the product owner on behalf of your team
+
+Repository Structure
+Your finished project should have the following folder structure:
+`docs/` - Any documentation that you have written (ideally in Markdown or ReStructure Text format)
+`src/`
+`- test/ `- Any Unit or End-to-End (E2E) tests should be inside this folder (instructions either in the README or docs folder)
 
 # 🥇 Judging criteria deploy(impact) 2022
 
