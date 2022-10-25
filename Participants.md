@@ -222,8 +222,12 @@ Currently working as Data Scientist at QualityMinds GmbH with a focus on compute
 ![Mentors, speakers and moderator opening ceremony (15)](https://user-images.githubusercontent.com/54502020/197800899-c9fd444b-0275-4245-af57-22d7225b1eb6.png)
 Chris Gwilliams, a computer scientist with a special interest in sensors, wearables, open source and the Internet of Things, has been a women++ board member since 2019. Since 2021 supports women++'s latest initiative "deploy(impact) as the program's architect. He currently works as a Solutions Architect at Aiven.io and is happy to help all 9 teams with any technical questions for both projects (Wikimini and OpenEdu).
 
+## 3. women++ program support
+![Mentors, speakers and moderator opening ceremony (17)](https://user-images.githubusercontent.com/54502020/197811263-9840f11d-72c0-45b5-81ac-2f9e452a1013.png)
+Maria Luisa Diaz (Malu), is joining the program to support teams with anything related to agility. She is a Computer Science Engineer with 20 years of experience in IT projects and holds several international certifications such as PMP (Project Management Professional), Certified SAFE Scrum Master, Scrum Product Owner, Professional Agile Coach, Kanban Management Professional and Kanban Coach Professional.
 
-
+![Mentors, speakers and moderator opening ceremony (16)](https://user-images.githubusercontent.com/54502020/197811281-bb3b4499-302b-4da9-a96d-7e6d9c85ee8b.png)
+Luisa Contreras is the program's project manager connecting all stakeholders together. Ask her if you have any questions about the program or if your project team is going through any changes and you need support! 
 
 
 # 🆘 Mentorship support
