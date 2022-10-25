@@ -247,7 +247,7 @@ This program is intended to be a collaborative and learning project experience, 
 
 In every sprint, you will find a **collective workshop** with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/ksopg8t246e6gt76tx). As a participant from one of the 9 teams, you are welcome to join any of the sessions! A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
 
-## 💬 2/2 Slack channels for ad hoc mentorship support 
+## 2/2 Slack channels for ad hoc mentorship support 
 
 Participants and mentors will be part of deploy(impact)'s slack workspace as the main communication channel. 
 
@@ -264,7 +264,7 @@ The different topics/slack channels available to request support:
 **IMPORTANT!** Availability to meet with a mentor: you filled in the form above to request support and shared it via the relevant slack channel. Once a mentor offers to help, you can agree with the mentor directly about the best way to follow up. It can be directly via slack or scheduling a 30min to 1hr video call. When you schedule a video call, please set up directly with the mentor the date and time when you are all available and the meeting link you will use.  
 
 
-# 🧠 Mentors at deploy(impact) 2022
+## Mentors at deploy(impact) 2022
 
 ![Mentors, speakers and moderator opening ceremony](https://user-images.githubusercontent.com/54502020/196198692-bc3b3a9e-201c-4cc4-9f85-4afbe6de46ac.png)
 * **Name:** Jennifer Gisoldo
