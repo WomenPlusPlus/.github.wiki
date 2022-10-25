@@ -153,7 +153,7 @@ One Satellite will be assigned to your team from the start until the end of the 
 
 ### Satellites: Wikimini Project Teams (Software Development project)
 
-![Alex](https://user-images.githubusercontent.com/54502020/197383145-b83136bc-17fc-4444-af5e-0b0e31f0611c.png)
+![25](https://user-images.githubusercontent.com/54502020/197803283-c3f3994e-8501-4a04-9827-410bc7fb628d.png)
 
 Wikimini A: [Alexandra Bødtker](http://www.linkedin.com/in/alexboedtker) is a full-stack developer based in Zürich with Venezuelan and Norwegian roots. She is a career switcher, who worked in Sales, prior to learning to code. Now she spends her days finding creative & pragmatic solutions to complex global employment problems at a remote startup called Oyster HR. In her free time, she can be found diving in Caves or with Sharks.
 
