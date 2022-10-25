@@ -207,7 +207,22 @@ OpenEdu A: Siyana Gurova is a Social Science Researcher focused on applying nove
 
 Siyana is excited to be a part of this year’s deploy(impact) team and contribute to the amazing projects we have ahead of us. She finds that volunteering for social causes is always a very inspiring experience.
 
-## 3. women++ team
+## 3. women++ tech leads
+
+![Mentors, speakers and moderator opening ceremony (14)](https://user-images.githubusercontent.com/54502020/197796569-e9481e24-dab1-410d-bd89-20331dae19b3.png)
+Giada Fallo, a computer scientist who joined women++ after participating in deploy(impact) 2021 to help improve the participants' experience for future editions. She is supporting the program as a project coordinator and tech lead supporting Wikimini teams when needed.
+
+Giada's ability to understand technical problems, organize teams and work together to find the best solution while getting the best out of each team member, is a rare skill-set that we value and cherish. On the personal side, Giada is a curious, friendly, and sunny person with a flair for a healthy lifestyle who strongly believes diversity is what drives projects beyond what we think is possible.
+
+![Mentors, speakers and moderator opening ceremony (13)](https://user-images.githubusercontent.com/54502020/197796639-e6002227-3d80-4759-8b7a-cdcf336f8f77.png)
+Namrata Gurung, a Physicist who transitioned to data science. Her passions: Data-Science, Physics, Neuroscience, and Social Impact. Namrata was a participant at deploy(impact) 2021 and this edition she is joining the team as a tech lead to support OpenEdu teams with their data science project. 
+
+Currently working as Data Scientist at QualityMinds GmbH with a focus on computer vision tasks in autonomous driving. Her past experiences include PostDoc in NLP (Natural Language Processing) at Bern University of Applied Sciences and NLP intern at Thomson Reuters Labs. Her educational background is Ph.D. in Condensed Matter Physics from ETH Zurich, and a Data-Science Bootcamp graduate from SIT Learning, Zurich. 
+
+![Mentors, speakers and moderator opening ceremony (15)](https://user-images.githubusercontent.com/54502020/197800899-c9fd444b-0275-4245-af57-22d7225b1eb6.png)
+Chris Gwilliams, a computer scientist with a special interest in sensors, wearables, open source and the Internet of Things, has been a women++ board member since 2019. Since 2021 supports women++'s latest initiative "deploy(impact) as the program's architect. He currently works as a Solutions Architect at Aiven.io and is happy to help all 9 teams with any technical questions for both projects (Wikimini and OpenEdu).
+
+
 
 
 
