@@ -373,8 +373,8 @@ After successfully completing your 6 one-week sprints with your team by Friday, 
 ## Requirements
 * Code must be provided in a public Github repository
 * The[ final presentation](https://share.nuclino.com/p/Presenting-Your-Project-WLq_gF7HLC61fCwnF-mdte) must be:
-``In the Git repository
-``In a PDF, HTML (offline suitable) or PPTX file`
+> `In the Git repository`
+> `In a PDF, HTML (offline suitable) or PPTX file`
 * All supporting work and datasets must be referenced and properly attributed (this includes 3rd party libraries, code taken from forums etc.)
 * a LICENSE file that contains the text for the GPL v3 License (see [Github's recommendations](https://docs.github.com/en/rest/reference/licenses) for more information on how to apply this)
 * Instructions on running must be provided (ideally in the README or linked to)
@@ -384,9 +384,9 @@ After successfully completing your 6 one-week sprints with your team by Friday, 
 
 Repository Structure
 Your finished project should have the following folder structure:
-`docs/` - Any documentation that you have written (ideally in Markdown or ReStructure Text format)
-`src/`
-`- test/ `- Any Unit or End-to-End (E2E) tests should be inside this folder (instructions either in the README or docs folder)
+* `docs/` - Any documentation that you have written (ideally in Markdown or ReStructure Text format)
+* `src/`
+* `- test/ `- Any Unit or End-to-End (E2E) tests should be inside this folder (instructions either in the README or docs folder)
 
 # 🥇 Judging criteria deploy(impact) 2022
 
