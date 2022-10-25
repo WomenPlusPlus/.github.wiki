@@ -373,8 +373,8 @@ After successfully completing your 6 one-week sprints with your team by Friday, 
 ## Requirements
 * Code must be provided in a public Github repository
 * The[ final presentation](https://share.nuclino.com/p/Presenting-Your-Project-WLq_gF7HLC61fCwnF-mdte) must be:
-* ``In the Git repository
-* ``In a PDF, HTML (offline suitable) or PPTX file
+``In the Git repository
+``In a PDF, HTML (offline suitable) or PPTX file`
 * All supporting work and datasets must be referenced and properly attributed (this includes 3rd party libraries, code taken from forums etc.)
 * a LICENSE file that contains the text for the GPL v3 License (see [Github's recommendations](https://docs.github.com/en/rest/reference/licenses) for more information on how to apply this)
 * Instructions on running must be provided (ideally in the README or linked to)
