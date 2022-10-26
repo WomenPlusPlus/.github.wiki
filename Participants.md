@@ -371,8 +371,8 @@ After successfully completing your 6 one-week sprints with your team by Friday, 
 * Nominate a contact person who can coordinate any further development with the product owner on behalf of your team
 
 ## Requirements
-* Code must be provided in a public Github repository
-* The[ final presentation](https://share.nuclino.com/p/Presenting-Your-Project-WLq_gF7HLC61fCwnF-mdte) must be:
+* Code must be provided in a public GitHub repository
+* The[ final presentation](https://share.nuclino.com/p/Presenting-Your-Project-2022-7ewdty0e2VitKKamW1Kzl_) must be:
 > `In the Git repository`
 > `In a PDF, HTML (offline suitable) or PPTX file`
 * All supporting work and datasets must be referenced and properly attributed (this includes 3rd party libraries, code taken from forums etc.)
