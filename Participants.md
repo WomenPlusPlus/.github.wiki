@@ -391,7 +391,7 @@ After successfully completing your 6 one-week sprints with your team by Friday, 
     5. `Any special features (on top of the basic requirements)`
     6. `Final slide: All team members (contact details can be included optionally, in case you would like the audience to be able to get in touch with you)`
 
-### Presenting your project - recommendations
+### Presenting your project - Guidelines and recommendations
 * Each team can decide how many team members will present. It is not a requirement to have all team members on stage
 * Prepare the pitch from sprint 5 and present it a few times before the closing ceremony to receive feedback (ask mentors!)
 * Time your presentation. On average teams tend to be 5min too long. 
