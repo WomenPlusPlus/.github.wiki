@@ -361,11 +361,11 @@ The different topics/slack channels available to request support:
 * **Title:** CEO & Co-Founder at SpaceSense.ai
 * **Specialties:** Project Management, Organization, Product Management (specialty AI, big data & space), Go-to-Market Strategy, Agile Planning, Leadership, Business Development, and Machine learning.
 
-# Submiting your project - deliverables
-After successfully completing your 6 one-week sprints with your team by Friday, November 18 at 00:00, you will prepare to turn in your project. Your team will submit the following deliverables to your team satellite via your Slack team private channel by November 19 at 13:00.
+# 📩 Submitting your project - deliverables
+After successfully completing your 6 one-week sprints with your team by Friday, November 18 at 00:00, you will prepare to turn in your project. Your team will submit the following deliverables via your Slack team private channel by November 19 at 13:00. Your satellite will collect it and share it with the women++ team for evaluation.
  
 ## Deliverables
-* Your project's Github repository
+* Your project's GitHub repository
 * Your project's final presentation 
 * a LICENSE file that contains the text for the GPL v3 License
 * Nominate a contact person who can coordinate any further development with the product owner on behalf of your team
