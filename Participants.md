@@ -379,20 +379,19 @@ After successfully completing your 6 one-week sprints with your team by Friday, 
 * Nominate a contact person who can coordinate any further development with the product owner on behalf of your team
 * For Wikimini project teams: URL to access the wiki if it is not stored in the repository
 * The final presentation must be:
-> `15 minutes presentation - live and not pre-recorded`
-> `Prepare for 5-minute of Q&A from the audience`
-> `Saved in the Git repository`
-> `Format: in a PDF, HTML (offline suitable) or PPTX file`
-> `Must cover the following topics (the order is up to the team)`:
-     * Introduction to your team and how the work was split
-     * Team learnings (team member's learnings - a summary of your team's development plan doc).
-     * Context 
-     * Walkthrough of the app (demo) - it can be live, prerecorded, and can have mockups 
-     * Any special features (on top of the basic requirements)
-     * Final slide: All team members (contact details can be included optionally, in case you would like the audience to be able to get in touch with 
-       you).
+> * 15 minutes long + 5 minutes Q&A from the audience
+> * live and not pre-recorded
+> * Saved in the Git repository
+> * Format: in a PDF, HTML (offline suitable) or PPTX file
+> * Must cover the following topics (the order is up to the team):
+    1. `Introduction to your team and how the work was split`
+    2. `Team learnings (team member's learnings - a summary of your team's development plan doc)`
+    3. `Context`
+    4. `Walkthrough of the app (demo) - it can be live, prerecorded, and can have mockups` 
+    5. `Any special features (on top of the basic requirements)`
+    6. `Final slide: All team members (contact details can be included optionally, in case you would like the audience to be able to get in touch with you)`
 
-**Presenting your project - recommendations**
+### Presenting your project - recommendations
 * Each team can decide how many team members will present. It is not a requirement to have all team members on stage
 * Prepare the pitch from sprint 5 and present it a few times before the closing ceremony to receive feedback (ask mentors!)
 * Time your presentation. On average teams tend to be 5min too long. 
@@ -400,7 +399,7 @@ After successfully completing your 6 one-week sprints with your team by Friday, 
 * Join the [Pitching workshop with Waiying Teng](https://teamup.com/event/show/id/r5V4vdbToAsnTKV3yMWsxemvUTyU3R) (Microsoft Mentor) on sprint 5 - **mandatory for at least 2 people from each team to join the workshop**. Gather questions you have regarding the pitch and bring them to the workshop.
 
  
-**Repository Structure**
+### Repository Structure
 Your finished project should have the following folder structure (you can include other folders too as long as the 3 below exist):
 * `docs/` - Any documentation that you have written (ideally in Markdown or ReStructure Text format)
 * `src/`
