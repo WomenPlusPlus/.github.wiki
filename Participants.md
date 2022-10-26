@@ -368,6 +368,7 @@ After successfully completing your 6 one-week sprints with your team by Friday, 
 * Your project's GitHub repository
 * Your project's final presentation 
 * a LICENSE file that contains the text for the GPL v3 License
+* Your team's visual - we will present your team with it during the closing ceremony
 * Nominate one contact person who can coordinate any further development with the product owner on behalf of your team.
 
 ## Requirements
@@ -378,6 +379,9 @@ After successfully completing your 6 one-week sprints with your team by Friday, 
 * The repository should be in a complete state in that it is not filled with TODOs or empty boilerplate code. Slim it down!
 * Nominate a contact person who can coordinate any further development with the product owner on behalf of your team
 * For Wikimini project teams: URL to access the wiki if it is not stored in the repository
+* Your team's visual must be: 
+> * Format: png file, horizontal, 1600 x 900 px
+> * What: it could be your presentation’s first slide, your team’s slide, or any visual you would like your project to be introduced with.
 * The final presentation must be:
 > * 15 minutes long + 5 minutes Q&A from the audience
 > * live and not pre-recorded
