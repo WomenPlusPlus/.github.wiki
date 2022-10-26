@@ -361,32 +361,51 @@ The different topics/slack channels available to request support:
 * **Title:** CEO & Co-Founder at SpaceSense.ai
 * **Specialties:** Project Management, Organization, Product Management (specialty AI, big data & space), Go-to-Market Strategy, Agile Planning, Leadership, Business Development, and Machine learning.
 
-# 📩 Submitting your project - deliverables
+# 📩 Submitting your project 
 After successfully completing your 6 one-week sprints with your team by Friday, November 18 at 00:00, you will prepare to turn in your project. Your team will submit the following deliverables via your Slack team private channel by November 19 at 13:00. Your satellite will collect it and share it with the women++ team for evaluation.
  
 ## Deliverables
 * Your project's GitHub repository
 * Your project's final presentation 
 * a LICENSE file that contains the text for the GPL v3 License
-* Nominate a contact person who can coordinate any further development with the product owner on behalf of your team
+* Nominate one contact person who can coordinate any further development with the product owner on behalf of your team.
 
 ## Requirements
 * Code must be provided in a public GitHub repository
-* The[ final presentation](https://share.nuclino.com/p/Presenting-Your-Project-2022-7ewdty0e2VitKKamW1Kzl_) must be:
-> `In the Git repository`
-> `In a PDF, HTML (offline suitable) or PPTX file`
 * All supporting work and datasets must be referenced and properly attributed (this includes 3rd party libraries, code taken from forums etc.)
 * a LICENSE file that contains the text for the GPL v3 License (see [Github's recommendations](https://docs.github.com/en/rest/reference/licenses) for more information on how to apply this)
 * Instructions on running must be provided (ideally in the README or linked to)
 * The repository should be in a complete state in that it is not filled with TODOs or empty boilerplate code. Slim it down!
-* For Wikimini project teams: URL to access the wiki if it is not stored in the repository
 * Nominate a contact person who can coordinate any further development with the product owner on behalf of your team
+* For Wikimini project teams: URL to access the wiki if it is not stored in the repository
+* The final presentation must be:
+> `15 minutes presentation - live and not pre-recorded`
+> `Prepare for 5-minute of Q&A from the audience`
+> `Saved in the Git repository`
+> `Format: in a PDF, HTML (offline suitable) or PPTX file`
+> `Must cover the following topics (the order is up to the team)`:
+     * Introduction to your team and how the work was split
+     * Team learnings (team member's learnings - a summary of your team's development plan doc).
+     * Context 
+     * Walkthrough of the app (demo) - it can be live, prerecorded, and can have mockups 
+     * Any special features (on top of the basic requirements)
+     * Final slide: All team members (contact details can be included optionally, in case you would like the audience to be able to get in touch with 
+       you).
 
-Repository Structure
-Your finished project should have the following folder structure:
+**Presenting your project - recommendations**
+* Each team can decide how many team members will present. It is not a requirement to have all team members on stage
+* Prepare the pitch from sprint 5 and present it a few times before the closing ceremony to receive feedback (ask mentors!)
+* Time your presentation. On average teams tend to be 5min too long. 
+* Make sure you test all pre-recorded videos (like the demo) to make sure you won't have technical issues on the day.
+* Join the [Pitching workshop with Waiying Teng](https://teamup.com/event/show/id/r5V4vdbToAsnTKV3yMWsxemvUTyU3R) (Microsoft Mentor) on sprint 5 - **mandatory for at least 2 people from each team to join the workshop**. Gather questions you have regarding the pitch and bring them to the workshop.
+
+ 
+**Repository Structure**
+Your finished project should have the following folder structure (you can include other folders too as long as the 3 below exist):
 * `docs/` - Any documentation that you have written (ideally in Markdown or ReStructure Text format)
 * `src/`
 * `- test/ `- Any Unit or End-to-End (E2E) tests should be inside this folder (instructions either in the README or docs folder)
+
 
 # 🥇 Judging criteria deploy(impact) 2022
 
