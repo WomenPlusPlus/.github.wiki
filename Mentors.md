@@ -14,6 +14,7 @@ Mentors help participants with their projects on a weekly basis, bringing expert
 Minimum of 1hr/week for 6 weeks from September 23 (Opening ceremony) till November 4 (Project presentations & Award ceremony)
 
 **The mentoring can take place in several forms:**
+
 ## 👥 1/2 Collective session
 
 In every sprint, participants will find a collective workshop with a specific topic relevant to the development of the solution in the program's calendar (TBC). All teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. 
