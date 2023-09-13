@@ -1,4 +1,5 @@
-<img width="1301" alt="deploy(impact)2022" src="https://user-images.githubusercontent.com/6500513/185393523-719e9313-f8cd-4be0-964f-ae5c681c19bf.png">
+<img width="1050" alt="image" src="https://github.com/WomenPlusPlus/.github/assets/6500513/868bc914-a3e1-40a7-b7dc-6344c7c913a5">
+
 
 # THE CONCEPT
  
