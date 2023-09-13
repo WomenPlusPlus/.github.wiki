@@ -36,12 +36,12 @@ For any useful suggestions on how to use TeamUp, you can read [this guide](https
 As we are working in an agile environment we strongly suggest having a sprint retrospective at the end of each sprint. As such your satellite will be collecting your team's retrospective after every sprint. 
 
 Deadlines to return your retrospective to your satellite via your team slack channel: 
-* Sprint 1: ends on Monday, Oct 17 at 13:00
-* Sprint 2: ends on Monday, Oct 24 at 13:00
-* Sprint 3: ends on Monday, Oct 31 at 13:00
-* Sprint 4: ends on Monday, Nov 7 at 13:00
-* Sprint 5: ends on Monday, Nov 14  at 13:00
-* Sprint 6: ends on Monday, Nov 18 at 21:00 `(Since the project presentations and awards ceremony will be held on Saturday, Nov 19)`
+* Sprint 1: ends on Monday, Oct 2 at 13:00
+* Sprint 2: ends on Monday, Oct 9 at 13:00
+* Sprint 3: ends on Monday, Oct 16 at 13:00
+* Sprint 4: ends on Monday, Nov 23 at 13:00
+* Sprint 5: ends on Monday, Oct 30  at 13:00
+* Sprint 6: ends on Frida, Nov 3 at 21:00 `(Since the project presentations and awards ceremony will be held on Saturday, Nov 4)`
 
 In order to perform the Sprint Retrospective, you can use the template provided in your Miro team board that looks like this:
 ![Retro   action plan](https://user-images.githubusercontent.com/54502020/196727839-e4fafe58-fc11-4313-bf62-d0f3f8f4b3c8.PNG)
