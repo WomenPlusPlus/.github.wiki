@@ -16,7 +16,7 @@ Here is the list of the major events we will have during the whole program.
 * Don't forget to check the real calendar to not miss anything. 
 * Stay in touch with your team for all the Agile ceremonies you can attend
 
-![deployimpact-calendar-2022-08-22-13-04-51](https://user-images.githubusercontent.com/6500513/185928352-814bba7e-ee5c-414f-8bfa-a24d58eec861.png)
+![deployimpact-calendar-2022-08-22-13-04-51]()
 
 # 🧑‍🎨 Your role
 
