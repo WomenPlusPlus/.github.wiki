@@ -399,7 +399,7 @@ After successfully completing your 6 one-week sprints with your team by Friday, 
 * Prepare the pitch from sprint 5 and present it a few times before the closing ceremony to receive feedback (ask mentors!)
 * Time your presentation. On average teams tend to be 5min too long. 
 * Make sure you test all pre-recorded videos (like the demo) to make sure you won't have technical issues on the day.
-* Join the [Pitching workshop with Waiying Teng](https://teamup.com/event/show/id/r5V4vdbToAsnTKV3yMWsxemvUTyU3R) (Microsoft Mentor) on sprint 5 - **mandatory for at least 2 people from each team to join the workshop**. Gather questions you have regarding the pitch and bring them to the workshop.
+* Join the [Pitching workshop with Waiying Teng]() (Mentor) on sprint 5 - **mandatory for at least 2 people from each team to join the workshop**. Gather questions you have regarding the pitch and bring them to the workshop.
 
  
 ### Repository Structure
@@ -409,7 +409,7 @@ Your finished project should have the following folder structure (you can includ
 * `- test/ `- Any Unit or End-to-End (E2E) tests should be inside this folder (instructions either in the README or docs folder)
 
 
-# 🥇 Judging criteria deploy(impact) 2022
+# 🥇 Judging criteria deploy(impact) 2023
 
 The women++ team and Wikimedia (Project owner) will evaluate the following criteria based on the team's development throughout the whole program. Teams with higher scores in this section will receive a special prize.
 
