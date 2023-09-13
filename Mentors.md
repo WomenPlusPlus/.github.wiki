@@ -36,7 +36,7 @@ The different topics/slack channels available to request support:
 
 We suggest using teamup to schedule the session inside deploy(impact)'s calendar [via TeamUp](https://teamup.com/kstjgq4ykzmfnqf2rf). This will allow you to share it with other teams that might have the same questions you will cover.  
 
-💬 3/3 Mentoring 1 assigned team from project kick-off to project pitch.
+## 💬 3/3 Mentoring 1 assigned team from project kick-off to project pitch.
 
 The mentor is assigned to 1 team starting with the first sprint planning during **the on-site project kick-off (Sep 23)**. The mentor and team can decide the way they can follow up throughout the 6 weeks. For example, setting up recurrent sprint reviews after the team has planned their sprint and they might have open questions. It is up to the mentor to offer in-depth technical support or simply guide participants to the right support, for example, additional resources, other mentors, the women++ team, etc. 
 
