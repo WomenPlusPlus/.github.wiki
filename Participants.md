@@ -124,10 +124,9 @@ Teams' actions to solve the issues must be taken asap (during the sprint!)
 To support your learning experience during deploy(impact) we are simulating an industry project as much as possible. External product owners are common in industry projects. In our projects, therefore there is one external PO for all the teams working on the same project and they are not part of your team. 
 
 ### PO Feedback Sessions
-As part of the program's guidelines, teams will meet on a **bi-weekly basis** with their respective PO to share their progress and receive feedback to steer their product accordingly. Please [find on TeamUp](https://teamup.com/ksopg8t246e6gt76tx) the official PO feedback sessions for all 9 teams, which will be held on the following dates:
-* Saturday, Oct 15 
-* Saturday, Oct 29
-* Saturday, Nov 12
+As part of the program's guidelines, teams will meet on a **bi-weekly basis** with their respective PO to share their progress and receive feedback to steer their product accordingly. Please [find on TeamUp](https://teamup.com/ksx89efu641znqjimt) the official PO feedback sessions for all 9 teams, which will be held on the following dates:
+* Saturday, Oct 7
+* Saturday, Oct 21
 
 ### Our recommendations
 * We encourage teams to explore the information they have and make assumptions about what they don't know to keep advancing on their project. 
@@ -136,7 +135,7 @@ As part of the program's guidelines, teams will meet on a **bi-weekly basis** wi
 
 ### Important! Whenever teams wish to share their progress with their PO in between sessions, they can:
 * Share a document with their progress directly with their PO via slack - Important: it's up to the PO to give feedback. If they can't follow up outside of the official feedback sessions, it should not be a reason to stop the project's progress.
-* Share specific questions or start a discussion via the project channel ([#openedu-project](https://deployimpact.slack.com/archives/C044Q0V640N) / [#wikimini-project](https://deployimpact.slack.com/archives/C04598DK8BT)). By sharing via the project channel, a mentor might jump in and give their own feedback, promoting collaboration!
+* Share specific questions or start a discussion via the project channel ([#shift-project](https://women-4gs1079.slack.com/archives/C05S7MJH51P) / [#kpi-app-project](https://women-4gs1079.slack.com/archives/C05RV36FSHG)). By sharing via the project channel, a mentor might jump in and give their own feedback, promoting collaboration!
 
 Find the PO for each project on the [Project's page](https://github.com/WomenPlusPlus/.github/wiki/Projects)
 
