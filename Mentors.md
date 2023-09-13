@@ -55,7 +55,8 @@ There are five different calendars:
 - **General events**: Get Together, Opening and Closing Ceremony
 - **Mentors > Individual Sessions**: _**Mentors will use this calendar to create the necessary meetings to support the various teams.**_
 - **Participants > Learning Lunch**: This timetable will be used by participants to schedule times for sharing knowledge with other participants. Preferably during the lunch break and lasting about 30 minutes.
-- **Wikimedia > Collective Sessions / Individual Sessions**: Those are the calendars with all scheduled sessions with project owners or users.
+- **ProJuventute > Collective Sessions / Individual Sessions**: Those are the calendars with all scheduled sessions with project owners or users.
+- ** PowerCoders & Women++ > Collective Sessions / Individual Sessions**: Those are the calendars with all scheduled sessions with project owners or users.
 
 ## Create an event
 
