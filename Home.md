@@ -7,17 +7,16 @@ deploy(impact) is a hands-on software development program for social good.
 ​
 Learn how to develop a product from A to Z following an agile methodology of a product's full life-cycle: from business requirements definition to proof-of-concept together with the product owner.
 ​
-Running remotely, for a duration of six weeks (part-time), 30-40 participants will form interdisciplinary teams to work on tech projects for social good. Selected solutions can directly benefit a social cause and will be guided in the technical implementation phase.
+Running remotely, for a duration of six weeks (part-time), participants will form interdisciplinary teams to work on tech projects for social good. Selected solutions can directly benefit a social cause and will be guided in the technical implementation phase.
 
 
 # PRIORITIZING LEARNING VS. COMPETITION
 
 The main focus of deploy(impact) is to give participants the opportunity to gain real-life experience in the full life cycle of software development projects in a supportive and safe space.
 ​
-​
 ## 📚 Workshops & mentorship support during the program
 Mentors will introduce key concepts and methodologies in the sprint relevant to the development of the project, as well as provide feedback to project teams throughout the 6 sprints. Topics include agile workflow, project management, project architecture, UX design, pitch design, critique/feedback sessions and other project-related tech topics.
- 
+
 ## 🏗️ Develop project management and team-building skills
 Teams are not expected to deliver a fully running solution with all features implemented, but to deliver an MVP solution. To facilitate successful project completion, project teams receive mentorship on project management and team-building topics from the very beginning. 
  
