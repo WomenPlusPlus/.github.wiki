@@ -24,17 +24,17 @@ Participants and mentors will be part of deploy(impact)'s slack workspace as the
 
 When participants have any questions about a specific topic, they can submit them through the relevant channel [via this form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) (please create a copy for each different topic you need help with ). Experienced mentors on the topic will be added to the channel and will be able to follow up on a rolling basis. The mentor available to support will respond to the inquiry and follow up.
 The different topics/slack channels available to request support: 
-* #[architectural-design](https://deployimpact.slack.com/archives/C03SKQB8R7B)
-* #[backend-development](https://deployimpact.slack.com/archives/C04756X9G1X)
-* #[data-science](https://deployimpact.slack.com/archives/C046VV102E4)
-* #[frontend-development](https://deployimpact.slack.com/archives/C046V3XRSGL)
-* #[pitch](https://deployimpact.slack.com/archives/C03HKCG08CV)
-* #[project-management](https://deployimpact.slack.com/archives/C03JJULF4L8)
-* #[ux-ui design](https://deployimpact.slack.com/archives/C03SKQPUSL9)
+* #[architectural-design]()
+* #[backend-development]()
+* #[data-science]()
+* #[frontend-development]()
+* #[pitch]()
+* #[project-management]()
+* #[ux-ui design]()
 
 **IMPORTANT!** Availability to meet with a mentor: participants will fill in the form above to request support and share it via the relevant slack channel. If the request is relevant to your expertise and you are willing to help, you can decide how you prefer to follow up. It can be directly via slack or scheduling a 30min to 1hr video call. When you schedule a video call, please set up directly with the participant/team the date and time when you are all available and the meeting link you will use. 
 
-We suggest using teamup to schedule the session inside deploy(impact)'s calendar [via TeamUp](https://teamup.com/kskvi3ftxor2u2sjb9). This will allow you to share it with other teams that might have the same questions you will cover.  
+We suggest using teamup to schedule the session inside deploy(impact)'s calendar [via TeamUp](https://teamup.com/kstjgq4ykzmfnqf2rf. This will allow you to share it with other teams that might have the same questions you will cover.  
 
 # ⏳ How to use TeamUp
 
@@ -52,7 +52,7 @@ There are five different calendars:
 
 ## Create an event
 
-In order to create a meeting with the teams asking for support, [you can use this link](https://teamup.com/kskvi3ftxor2u2sjb9) 
+In order to create a meeting with the teams asking for support, [you can use this link](https://teamup.com/kstjgq4ykzmfnqf2rf) 
 - Simply schedule a meeting inside of Teamup (you can choose to set up different events or simply the one decided with the team)
 - Remember to click the "options" button inside the event in order to enable the "Sign Up" option. In this way, participants will have the chance to register.
 - Also remember to add your preferred video conferencing link in order to create the meeting.
