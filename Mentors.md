@@ -11,14 +11,14 @@ Mentors help participants with their projects on a weekly basis, bringing expert
 
 ## Mentorship support 
 
-Minimum of 1hr/week for 6 weeks from October 8 (Opening ceremony) till November 19 (Project presentations & Award ceremony)
+Minimum of 1hr/week for 6 weeks from September 23 (Opening ceremony) till November 4 (Project presentations & Award ceremony)
 
 **The mentoring can take place in several forms:**
 ## 👥 1/2 Collective session
 
 In every sprint, participants will find a collective workshop with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/kstjgq4ykzmfnqf2rf). All 9 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
 
-## 💬 2/2 Slack channels for ad hoc mentorship support 
+## 💬 2/3 Slack channels for ad hoc mentorship support 
 
 Participants and mentors will be part of deploy(impact)'s slack workspace as the main communication channel. 
 
@@ -35,6 +35,13 @@ The different topics/slack channels available to request support:
 **IMPORTANT!** Availability to meet with a mentor: participants will fill in the form above to request support and share it via the relevant slack channel. If the request is relevant to your expertise and you are willing to help, you can decide how you prefer to follow up. It can be directly via slack or scheduling a 30min to 1hr video call. When you schedule a video call, please set up directly with the participant/team the date and time when you are all available and the meeting link you will use. 
 
 We suggest using teamup to schedule the session inside deploy(impact)'s calendar [via TeamUp](https://teamup.com/kstjgq4ykzmfnqf2rf). This will allow you to share it with other teams that might have the same questions you will cover.  
+
+💬 3/3 Mentoring 1 assigned team from project kick-off to project pitch.
+
+The mentor is assigned to 1 team starting with the first sprint planning during **the on-site project kick-off (Sep 23)**. The mentor and team can decide the way they can follow up throughout the 6 weeks. For example, setting up recurrent sprint reviews after the team has planned their sprint and they might have open questions. It is up to the mentor to offer in-depth technical support or simply guide participants to the right support, for example, additional resources, other mentors, the women++ team, etc. 
+
+Note: This mentorship modality doesn't demand supporting teams hands-on in all areas of product development, but to advise teams throughout their process (sharing their experience). The teams will be the ones doing the hands-on development, mentors can support them with feedback, giving them the right guidance into the next steps, and solving specific blockages during their progress in the 6 weeks. 
+
 
 # ⏳ How to use TeamUp
 
