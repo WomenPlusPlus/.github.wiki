@@ -34,7 +34,7 @@ The different topics/slack channels available to request support:
 
 **IMPORTANT!** Availability to meet with a mentor: participants will fill in the form above to request support and share it via the relevant slack channel. If the request is relevant to your expertise and you are willing to help, you can decide how you prefer to follow up. It can be directly via slack or scheduling a 30min to 1hr video call. When you schedule a video call, please set up directly with the participant/team the date and time when you are all available and the meeting link you will use. 
 
-We suggest using teamup to schedule the session inside deploy(impact)'s calendar [via TeamUp](https://teamup.com/kstjgq4ykzmfnqf2rf. This will allow you to share it with other teams that might have the same questions you will cover.  
+We suggest using teamup to schedule the session inside deploy(impact)'s calendar [via TeamUp](https://teamup.com/kstjgq4ykzmfnqf2rf). This will allow you to share it with other teams that might have the same questions you will cover.  
 
 # ⏳ How to use TeamUp
 
