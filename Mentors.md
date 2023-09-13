@@ -16,7 +16,7 @@ Minimum of 1hr/week for 6 weeks from October 8 (Opening ceremony) till November 
 **The mentoring can take place in several forms:**
 ## 👥 1/2 Collective session
 
-In every sprint, participants will find a collective workshop with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/ksopg8t246e6gt76tx). All 9 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
+In every sprint, participants will find a collective workshop with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/kstjgq4ykzmfnqf2rf). All 9 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
 
 ## 💬 2/2 Slack channels for ad hoc mentorship support 
 
