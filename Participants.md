@@ -6,11 +6,11 @@ This year's deploy(impact) program focus is on learning from and with others. We
 
 Join if you wish to share something you learned in the past sprint. When everyone in your team joins at least one learning lunch session and shares 1 learning with anyone present, your team will earn **one point towards the "learning criteria"** (see Judging Criteria here).
 
-Please create your learning lunch break with TeamUp [using this link](https://teamup.com/ks49fpqsi16xopj9nw). See instructions in the "How to use TeamUp section" --> "Create a learning lunch break meeting".
+Please create your learning lunch break with TeamUp [using this link](https://teamup.com/ksfcyycqjhyexyaipq). See instructions in the "How to use TeamUp section" --> "Create a learning lunch break meeting".
 
 ## 📆 How to use TeamUp
 
-This year we are using [TeamUp](https://teamup.com/ksopg8t246e6gt76tx) as the official deploy(impact)'s calendar, and as a tool to manage the events and simply schedule meetings.
+This year we are using [TeamUp](https://teamup.com/ksfcyycqjhyexyaipq) as the official deploy(impact)'s calendar, and as a tool to manage the events and simply schedule meetings.
 
 ## General Information
 There are five different calendars:
@@ -23,11 +23,11 @@ There are five different calendars:
 
 ### Create a learning lunch break meeting
 
-You can easily create the meeting with TeamUp, [using this link](https://teamup.com/ks49fpqsi16xopj9nw).
+You can easily create the meeting with TeamUp, [using this link](https://teamup.com/ksfcyycqjhyexyaipq).
 - Simply schedule a meeting, preferably during the lunch break from Monday to Friday ~(12 - 13:30)
 - Remember to click the "options" button inside the event in order to enable the "Sign Up" option. In this way, participants will have the chance to register for your event!
 - You will need to add your preferred video conferencing tool. If you don't have one, ask @Giada or @Luisa on slack for a Google Meet link, we can quickly provide you with one.
-- Share the link of the event in our [#general](https://deployimpact.slack.com/archives/C03HGNMKV27) channel in Slack, so everyone will know (TeamUp is already synced with Slack, but in this way, you will let everyone know about your learning lunch and officially invite them to join!)
+- Share the link of the event in our [#general]() channel in Slack, so everyone will know (TeamUp is already synced with Slack, but in this way, you will let everyone know about your learning lunch and officially invite them to join!)
 
 For any useful suggestions on how to use TeamUp, you can read [this guide](https://calendar.teamup.com/kb-categories/working-with-events/).
 
