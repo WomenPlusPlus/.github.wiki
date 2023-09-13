@@ -16,7 +16,31 @@ Minimum of 1hr/week for 6 weeks from September 23 (Opening ceremony) till Novemb
 **The mentoring can take place in several forms:**
 ## 👥 1/2 Collective session
 
-In every sprint, participants will find a collective workshop with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/kstjgq4ykzmfnqf2rf). All 9 teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
+In every sprint, participants will find a collective workshop with a specific topic relevant to the development of the solution in the program's calendar (TBC). All teams will be invited to take part. A mentor(s) specialized in the topic will hold the session. 
+
+### Workshop format: 
+
+**Format:** These sessions will usually start with a presentation of the topic followed by a Q&A session so that participants can interact and get their questions solved. 
+
+**When:** Mentors interested in holding collective workshops can do so from Monday to Thursday.
+
+**Times:** Based on the mentor's availability, we recommend after working hours (starting at any time from 17 to 19). 
+
+**Duration:** These remote sessions usually last 1 to 2 hrs, depending on the topic. 
+
+**Set-up:** Before the program kicks off (Sep 23), mentors will agree with women++ on the workshop topic and sprint they wish to cover, in order to schedule them in advance in the program's calendar ([see example from the 2022 calendar](https://teamup.com/ksopg8t246e6gt76tx)). women++ will be in charge of setting up the workshop virtual link (google meet) and invite participants via the calendar. The mentor will receive a google meet invitation to their calendar to block the time in advance. 
+
+Example of a previous edition workshop: 
+
+In 2022 a project requirement included ML functionalities, so one of the sponsoring companies suggested a mentor to hold a workshop on "Natural Language Processing (NLP)". The project would benefit from the following topics, which were covered during the workshop on sprint 3/6:
+
+Document classification and tagging
+
+Document similarity and deduplication
+
+Summarization
+
+Translation
 
 ## 💬 2/3 Slack channels for ad hoc mentorship support 
 
