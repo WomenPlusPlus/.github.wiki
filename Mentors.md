@@ -49,13 +49,13 @@ Participants and mentors will be part of deploy(impact)'s slack workspace as the
 
 When participants have any questions about a specific topic, they can submit them through the relevant channel [via this form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) (please create a copy for each different topic you need help with ). Experienced mentors on the topic will be added to the channel and will be able to follow up on a rolling basis. The mentor available to support will respond to the inquiry and follow up.
 The different topics/slack channels available to request support: 
-* #[architectural-design]()
-* #[backend-development]()
-* #[data-science]()
-* #[frontend-development]()
-* #[pitch]()
-* #[project-management]()
-* #[ux-ui design]()
+* #[architectural-design](https://join.slack.com/share/enQtNTkwNzg4NTk1MTQ3NC1lMDg0ZDk5NjU0MGUxZWI2ZmJhMWNmNDA2OTc2OWY3NDFkYTc3NGY1Y2ZlNDMxYjE0NTY5MmRkOTQzODJhZDBk)
+* #[backend-development](https://join.slack.com/share/enQtNTkyMDUzNDI1Njk3Ny02NDk1NGNiZGMxYThkYzhlNjgzYTMxZDA2OWE1MTM1OGEyYTZlM2I0NWE3NTJmMzQzNzI4OGMyNzQxZDdkZWZl)
+* #[data-science](https://join.slack.com/share/enQtNTkwNDk3NDU1ODM1Ny1hYzVmNGI2NjhkNDY1YTc0MGY1YmRiMDc5NzVjOTRiZWQ3MzVkYjg3MjE3ZmUxMTg4NWUzNTA2ZTgyZjcxNjg5)
+* #[frontend-development](https://join.slack.com/share/enQtNTkxMDM0NTkwNjA4NC0yNjQwOGE0YTNiMTUxMWFkYzI5ZDkzZDI5NDNjYTI0YWFiYmY1NzUzNjdhNjU0OGI2NWFiYzZiYzQxNTFiMjMy)
+* #[pitch](https://join.slack.com/share/enQtNTkwNzg5NjExODU0Ni1iNDliNDU1OTVkMzk0NzA5NjVkZjcyODk0NmNlZjRjOTI0MGI4Yjg4OWFlNDBjZDMyYTFkMTI4ZWJmMGMwZGM2)
+* #[project-management](https://join.slack.com/share/enQtNTkwNDk3NTcxNjExNy00ZmYxNmZmYTMwMGU1ZTZmNWJiODRmZmM3OWEzZmJiM2ZhZWY0M2M3ODczZDExMjAxYjJlNDZhNTIxM2U5NTcz)
+* #[ux-ui design](https://join.slack.com/share/enQtNTkxMDM0NjMxOTg3Ni0yNDk3MDBhOTk4OWI0OGY4YjA4ODMwNGNlODA5MTAyODIyOWQyNThmODllNDU1ZjRkZDU4NGNmZWQ2YTZjZmY3)
 
 **IMPORTANT!** Availability to meet with a mentor: participants will fill in the form above to request support and share it via the relevant slack channel. If the request is relevant to your expertise and you are willing to help, you can decide how you prefer to follow up. It can be directly via slack or scheduling a 30min to 1hr video call. When you schedule a video call, please set up directly with the participant/team the date and time when you are all available and the meeting link you will use. 
 
