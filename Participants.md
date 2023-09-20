@@ -299,11 +299,11 @@ One Satellite will be assigned to your team from the start until the end of the 
 * They will support your team as the communication link between your team and women++.
 * They will provide feedback after every retrospective. See more on the [Retrospective's page](https://github.com/WomenPlusPlus/.github/wiki/Participants#-sprint-retrospective-and-feedback-flow)
 
-### Team satellites will be released on Saturday, Sep 23.
+**Note: **Team satellites will be released on Saturday, Sep 23.
 
 ## 3. women++ tech leads
 
-### women++ tech leads will be released on Saturday, Sep 23.
+**Note: **women++ tech leads will be released on Saturday, Sep 23.
 
 
 ## 4. women++ program support
@@ -361,4 +361,4 @@ This year this is a new modality! 1 mentor will be assigned to 1 team to follow 
 Note: This mentorship modality doesn't demand supporting teams hands-on in all areas of product development, but to advise teams throughout their process (sharing their experience). The teams will be the ones doing the hands-on development, mentors can support them with feedback, giving them the right guidance into the next steps, and solving specific blockages during their progress in the 6 weeks. 
 ## Mentors at deploy(impact) 2023
 
-### women++ tech leads will be released on Saturday, Sep 23.
+**Note: **women++ mentors will be released on Saturday, Sep 23.
