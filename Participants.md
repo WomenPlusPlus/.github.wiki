@@ -87,12 +87,12 @@ The program is designed to help people upskill and thus the solutions will be ju
 # 📩 Sprint deliverables
 Every sprint your team will submit deliverables which will be evaluated throughout the 6 sprints and will count as part of the judging criteria.
 
-**How to turn in sprint deliverables: **
+## How to turn in sprint deliverables:
 The PM or Scrum Master in your team submits the **sprint deliverable form** before the deadline and lets the Team Satellite know via Slack (your team's private channel). Find the sprint deliverable form in your team drive folder in the folder "deliverables".
 
 Satellites will share deliverables with women++ tech leads for evaluation and feedback. Satellites will come back to your team with feedback no later than 48hrs after submission of deliverables. 
 
-**Deliverables deadlines: **
+## Deliverables deadlines:
 * Sprint 1: ends on Monday, Oct 2 at 13:00
 * Sprint 2: ends on Monday, Oct 9 at 13:00
 * Sprint 3: ends on Monday, Oct 16 at 13:00
@@ -257,13 +257,11 @@ The Sprint Review is the moment where teams have to discuss if there are any iss
 
 ### Feedback flow after each team's retrospective
 
-* Your team will share on slack the retrospective with your satellite (you can simply share the link of your board) after each sprint
-* The deadline will be every **Monday at 13:00** except for sprint 6 which ends on Friday, Nov 19 at 21:00.
-* You can decide whether you will have this as a team meeting **with the satellite** for guidance
+* Your team will turn in the retrospective as part of the sprint deliverables form and notify your satellite. **Advice:** consider inviting your team satellite to your retrospective team meeting.
 
 **Asking for external help**: You should make visible any issues that require support from the women++ team (and can not be fixed by the team internally). If you need our help you can put a **red sticky** on the issue.
 
-**Satellite support**: Satellites will have around 24hrs to review, create an action plan (what to solve internal + external - challenge the team if they are missing something), and assign the open issues to the responsible w++ member. 
+**Satellite support**: Satellites will have a maximum of 48hrs to review and come back to the team with an action plan. 
 
 **Feedback / Action plan**: The team's satellite will give this action plan as feedback to the team based on the team's anchors, reefs, and issues that require external attention. As part of the action plan, satellites will get in touch with the respective women++ member that can support them. If the assigned w++ member (Chris, Giada and Namrata for Technical and Product related questions | Luisa for Team questions) is not able to solve the issue, they will have to ask a mentor/PO to follow up with the team asap. 
 
@@ -301,26 +299,21 @@ One Satellite will be assigned to your team from the start until the end of the 
 * They will support your team as the communication link between your team and women++.
 * They will provide feedback after every retrospective. See more on the [Retrospective's page](https://github.com/WomenPlusPlus/.github/wiki/Participants#-sprint-retrospective-and-feedback-flow)
 
-Team satellites will be released on Saturday, Sep 23.
+### Team satellites will be released on Saturday, Sep 23.
 
 ## 3. women++ tech leads
 
+### women++ tech leads will be released on Saturday, Sep 23.
+
+
+## 4. women++ program support
 ![Mentors, speakers and moderator opening ceremony (14)](https://user-images.githubusercontent.com/54502020/197796569-e9481e24-dab1-410d-bd89-20331dae19b3.png)
 Giada Fallo, a computer scientist who joined women++ after participating in deploy(impact) 2021 to help improve the participants' experience for future editions. She is supporting the program as a project coordinator and tech lead supporting Wikimini teams when needed.
 
 Giada's ability to understand technical problems, organize teams and work together to find the best solution while getting the best out of each team member, is a rare skill-set that we value and cherish. On the personal side, Giada is a curious, friendly, and sunny person with a flair for a healthy lifestyle who strongly believes diversity is what drives projects beyond what we think is possible.
 
-![Mentors, speakers and moderator opening ceremony (13)](https://user-images.githubusercontent.com/54502020/197796639-e6002227-3d80-4759-8b7a-cdcf336f8f77.png)
-Namrata Gurung, a Physicist who transitioned to data science. Her passions: Data-Science, Physics, Neuroscience, and Social Impact. Namrata was a participant at deploy(impact) 2021 and this edition she is joining the team as a tech lead to support OpenEdu teams with their data science project. 
-
-Currently working as Data Scientist at QualityMinds GmbH with a focus on computer vision tasks in autonomous driving. Her past experiences include PostDoc in NLP (Natural Language Processing) at Bern University of Applied Sciences and NLP intern at Thomson Reuters Labs. Her educational background is Ph.D. in Condensed Matter Physics from ETH Zurich, and a Data-Science Bootcamp graduate from SIT Learning, Zuri
-
 ![Mentors, speakers and moderator opening ceremony (15)](https://user-images.githubusercontent.com/54502020/197800899-c9fd444b-0275-4245-af57-22d7225b1eb6.png)
 Chris Gwilliams, a computer scientist with a special interest in sensors, wearables, open source and the Internet of Things, has been a women++ board member since 2019. Since 2021 supports women++'s latest initiative "deploy(impact) as the program's architect. He currently works as a Solutions Architect at Aiven.io and is happy to help all 9 teams with any technical questions for both projects (Wikimini and OpenEdu).
-
-## 4. women++ program support
-![Mentors, speakers and moderator opening ceremony (17)](https://user-images.githubusercontent.com/54502020/197811263-9840f11d-72c0-45b5-81ac-2f9e452a1013.png)
-Maria Luisa Diaz (Malu), is joining the program to support teams with anything related to agility. She is a Computer Science Engineer with 20 years of experience in IT projects and holds several international certifications such as PMP (Project Management Professional), Certified SAFE Scrum Master, Scrum Product Owner, Professional Agile Coach, Kanban Management Professional and Kanban Coach Professional.
 
 ![Mentors, speakers and moderator opening ceremony (16)](https://user-images.githubusercontent.com/54502020/197811281-bb3b4499-302b-4da9-a96d-7e6d9c85ee8b.png)
 Luisa Contreras is the program's project manager connecting all stakeholders together. Ask her if you have any questions about the program or if your project team is going through any changes and you need support! 
@@ -332,9 +325,11 @@ Mentors help participants with their projects on a weekly basis, bringing expert
 * Data science
 * Tech project management
 * UI/UX design
+* Strategy
+* Pitching
 
 ### Role motivation
-This program is intended to be a collaborative and learning project experience, therefore [the sponsoring companies] (https://github.com/WomenPlusPlus/.github/wiki/Sponsoring-companies-&-Job-openings) are supporting the program hands-on bringing their industry know-how in specific areas to help participants develop their solutions. Mentors help us ensure that deploy(impact)'s participants have enough resources/ support that allows them to learn and develop their skills in tech further.
+This program is intended to be a collaborative and learning project experience, therefore the sponsoring companies are supporting the program hands-on bringing their industry know-how in specific areas to help participants develop their solutions. Mentors help us ensure that deploy(impact)'s participants have enough resources/ support that allows them to learn and develop their skills in tech further.
 
 
 # 🆘 Mentorship support
@@ -347,7 +342,7 @@ In every sprint, you will find a **collective workshop** with a specific topic r
 
 Participants and mentors will be part of deploy(impact)'s slack workspace as the main communication channel. 
 
-When you have any questions about a specific topic, you are welcome to submit them through the relevant channel [via this form](https://docs.google.com/document/d/1QSPLTP90TQramWIJQaslJMg75tkQ0kd6ltdZz3K9Dns/edit?usp=sharing) (please fill in a different form for each topic you need help with). Experienced mentors on the topic are part of the channels and will be able to follow up on a rolling basis. The mentor available to support will respond to the inquiry and follow up directly.
+When you have any questions about a specific topic, you are welcome to submit them through the relevant channel [via this form](https://docs.google.com/document/d/1Ae_zWf6bvbFpD8NZfm7KaWxmLtW1R4xPXax0g5wI9EQ/edit?usp=sharing) (please copy the form template and fill in a different form for each topic you need help with). Experienced mentors on the topic are part of the channels and will be able to follow up on a rolling basis. The mentor available to support will respond to the inquiry and follow up directly.
 The different topics/slack channels available to request support: 
 * #[architectural-design](https://deployimpact.slack.com/archives/C03SKQB8R7B)
 * #[backend-development](https://deployimpact.slack.com/archives/C04756X9G1X)
@@ -359,103 +354,11 @@ The different topics/slack channels available to request support:
 
 **IMPORTANT!** Availability to meet with a mentor: you filled in the form above to request support and shared it via the relevant slack channel. Once a mentor offers to help, you can agree with the mentor directly about the best way to follow up. It can be directly via slack or scheduling a 30min to 1hr video call. When you schedule a video call, please set up directly with the mentor the date and time when you are all available and the meeting link you will use.  
 
+## 3/3 Mentoring 1 assigned team from project kick-off to project pitch.
 
-## Mentors at deploy(impact) 2022
+This year this is a new modality! 1 mentor will be assigned to 1 team to follow their progress throughout the 6 sprints. The mentor and team can decide the way they can follow up throughout the 6 weeks. For example, setting up recurrent sprint reviews after the team has planned their sprint and they might have open questions. It is up to the mentor to offer in-depth technical support or simply guide participants to the right support, for example, additional resources, other mentors, the women++ team, etc. 
 
-![Mentors, speakers and moderator opening ceremony](https://user-images.githubusercontent.com/54502020/196198692-bc3b3a9e-201c-4cc4-9f85-4afbe6de46ac.png)
-* **Name:** Jennifer Gisoldo
-* **Company:** Accenture
-* **Title:** Software & Cloud Architect by Accenture
-* **Specialties:** Requirements Engineering, Agile Methodology, Software & Cloud Architecture, Frontend Development, Project Management, Team Lead experience
-* **About:** Jennifer works as a Software Engineering Specialist in the AWS Business Group and Liquid Studio at Accenture Zurich. In the fast-paced world of Liquid Studio, she drives projects from proposal to delivery. She is passionate about innovative, user-friendly, and intelligent solutions.
+Note: This mentorship modality doesn't demand supporting teams hands-on in all areas of product development, but to advise teams throughout their process (sharing their experience). The teams will be the ones doing the hands-on development, mentors can support them with feedback, giving them the right guidance into the next steps, and solving specific blockages during their progress in the 6 weeks. 
+## Mentors at deploy(impact) 2023
 
-![Mentors, speakers and moderator opening ceremony (1)](https://user-images.githubusercontent.com/54502020/196199097-a687583e-8d87-419f-8fa6-720fc22e0f5b.png)
-* **Name:** Beatrice Malova
-* **Company:** Accenture
-* **Title:** Agile Coach / Cloud Advisory by Accenture
-* **Specialties:** Business Agilist, Agile Transformation Consultant, Agile Master, Agile Coach, Product Owner, Digital Transformation Consultant, Business Value Creator
-
-![Mentors, speakers and moderator opening ceremony (2)](https://user-images.githubusercontent.com/54502020/196200142-c125fedc-3291-4f5e-b900-c12256a877e2.png)
-* **Name:** Martin Rusch
-* **Company:** Migros
-* **Title:** Head Product Management Digital Commerce
-* **Specialties:** Product Management, Project Management – Financials etc
-* **About:** Hi I am Martin, 47, father of two 2 Girls. I have been with Migro since almost 10 years in different positions ranging from PO, PM, and People Developer. Fishing and Hiking are my hobbies.
-
-![Mentors, speakers and moderator opening ceremony (3)](https://user-images.githubusercontent.com/54502020/196200694-9853d027-5263-480b-9f9c-fac2fa0cb4ac.png)
-* **Name:** Jennifer Hallfahrt
-* **Company:** Migros
-* **Title:** Product Owner Digital Commerce
-* **Specialties:** Product Owner-related topics, how to manage projects, how to manage Product Managers etc.
-* **About:** Hello, my name is Jenny. I am 32 years old and have been working for Migros-Genossenschafts-Bund for almost 7 years. As a product owner, I take care of all topics related to after-sales and services. As a balance to my job, I like doing sports, travel around and I have also a passion for good food and a healthy lifestyle.
-
-![Mentors, speakers and moderator opening ceremony (4)](https://user-images.githubusercontent.com/54502020/196202745-7e63fca6-cb5e-4fa7-b2f4-a109185a2017.png)
-* **Name:** Franziska Schait
-* **Company:** Migros
-* **Title:** Head of Development Digital Commerce
-* **Specialties:** People Development, helping people be able to work, Agile Methodologies
-* **About:** I have been working in IT for 18 years as a Software Engineer, Product Owner, Project Manager, and Head of Product, and currently as Head of Development in eCommerce at Migros for 1.5 years. Outdoors person in summer & winter and very passionate about dancing and singing.
-
-![Mentors, speakers and moderator opening ceremony (5)](https://user-images.githubusercontent.com/54502020/196203028-e4a611e9-9a73-4143-993e-8ebbe5190980.png)
-* **Name:** Dominic Grau
-* **Company:** Migros
-* **Title:** Head Digital Strategy & Experience
-* **Specialties:** UX & UI, digital strategy
-* **About:** Hi, I am Dominic Grau. I am 38 years old and my hobbies are cycling, squash and judo.  In fact, most of my time is actually dedicated to my family, specifically to our two boys. For two years I am part of Migros as Head of Digital Strategy & Experience. We consult and support companies within the Migors Group from an early idea to roll out in the area of Digital Business, Customer Experience, and Connected Customer Journeys.
-
-![Mentors, speakers and moderator opening ceremony (6)](https://user-images.githubusercontent.com/54502020/196218359-1287e332-057e-4924-b1a8-758c19dd7871.png)
-* **Name:** Fabrizio Grillone
-* **Company:** Migros
-* **Title:** Backend Lead Digital Commerce
-* **Specialties:** Software Development, Software Architecture & Design
-* **About:** Passionate Software Developer for more than 10 years. Racquet sports enthusiast! Loves the outdoors & travel. Dog person.
-
-![Mentors, speakers and moderator opening ceremony (8)](https://user-images.githubusercontent.com/54502020/196220589-9e99ea13-be2f-4da6-a744-8bd0cad64778.png)
-* **Name:** Waiying Teng
-* **Company:** Microsoft
-* **Title:** Senior Sales Specialist at Microsoft
-* **Specialties:** Pitching, project management, business, and sales.
-* **About:** International IT professional with 17+ years’ experience in driving digital transformation agenda for Manufacturing, CPG, Telco and FSI customers. Adept at orchestrating global cross-functional teams to drive digital transformation and accelerate innovation. Trusted advisor with proficient technology and business acumen to help customers adopt technology to solve business challenges and unlock greater potential. 
-
-![Mentors, speakers and moderator opening ceremony (7)](https://user-images.githubusercontent.com/54502020/196220628-307a730b-a909-44b1-807b-34e116f1e2c0.png)
-* **Name:** Florian Georg
-* **Company:** Microsoft
-* **Title:** Developer Audience Lead at Microsoft
-* **Specialties:** Technical leadership, Azure, Cloud Computing, Data Science, Software development, Solutions Architect.
-* **About:** Technical leader, consultant and architecture strategist experienced in different areas around sales, marketing and technical business development. I have worked with global accounts as well as startups, ISVs and SMB customer across different industries. Passionate about software-driven innovation, modern architectures, learning machines, art and humanism. 
-
-![Mentors, speakers and moderator opening ceremony (9)](https://user-images.githubusercontent.com/54502020/196220677-c8e62296-0826-48b7-bc12-cd81b9fb5abb.png)
-* **Name:** Martin A.
-* **Company:** Microsoft
-* **Title:** Cloud Solution Architect at Microsoft
-* **Specialties:** Azure Cloud Specialist, Solution Architect, Technical Consultant and Software Developer: Azure, DevOps, GitHub, .Net Development, Node.js, Dynamics AX / Dynamics 365 Finance, and Operations solution design, development, and maintenance.
-* **About:** Extensive experience with Azure application development and full Dynamics AX / Dynamics 365 Finance and Operations implementation lifecycle (development, migrations, upgrades, training technical staff and technical advisory, customization on all versions since Damgaard Axapta 2.1). 
-
-![Mentors, speakers and moderator opening ceremony (10)](https://user-images.githubusercontent.com/54502020/196221224-703534da-54af-4d8f-921c-513d17e95515.png)
-* **Name:** Ekaterina Butyugina
-* **Company:** SIT Learning
-* **Title:** Data Science Program Manager & Instructor
-* **Specialties:** Teaching Python, DS Toolkit, Deep Learning, Supervision of Machine Learning and Deep Learning industrial projects
-* **About:** PhD graduate (Fluid Dynamics) currently working in Data Science. Having background in academia helps me to understand the data and apply both analytical and creative approaches. I love to implement challenging projects in a team as well as independently, try new techniques and provide ideas.
-
-![Mentors, speakers and moderator opening ceremony (11)](https://user-images.githubusercontent.com/54502020/196221906-1acba9a7-2bb0-4288-bcc8-0b898c817168.png)
-* **Name:** Claudia Schulz
-* **Company:** Thomson Reuters Labs
-* **Title:** Applied Research Scientist (Natural Language Processing)
-* **Specialties:** AI Scientist and Software Engineer | NLP, KR, ML, Data Science
-* **About:** I am Research Scientist and Software Engineer in AI with a background in both logic-based AI and Natural Language Processing / Machine Learning. I love challenges and solving problems.
-* **My interests and experience include:**
-`* Natural Language Processing (Sentiment Analysis, Classification, Clustering, NER, etc.)`
-`* Computational Argumentation, Argumentation Theory, and Argumentation Mining`
-`* Ontologies and the Semantic Web`
-`* Machine Learning`
-`* Logic Programming and Non-monotonic Reasoning`
-
-![Mentors, speakers and moderator opening ceremony (12)](https://user-images.githubusercontent.com/54502020/196222608-da8635db-cfc8-469f-ab2e-3a598edf80ab.png)
-* **Name:** Jyotsna Budideti
-* **women++ community mentor**
-* **Title:** CEO & Co-Founder at SpaceSense.ai
-* **Specialties:** Project Management, Organization, Product Management (specialty AI, big data & space), Go-to-Market Strategy, Agile Planning, Leadership, Business Development, and Machine learning.
-
-
-
+### women++ tech leads will be released on Saturday, Sep 23.
