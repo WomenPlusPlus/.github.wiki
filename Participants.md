@@ -12,7 +12,7 @@ Each team will work together to deliver an MVP within 6 weeks or 6 sprints, foll
 
 **10 - 👩‍💻 Implementation -** How is the application? Is there documentation? Which services/technologies are being used and are they well-suited? Were the requirements met? Evaluation is based on the whole program, not on the project presentation. See sprint deliverables here.
 
-**10 - 📚 Learnings -** ([Development plan form to fill during the demo sprint](https://docs.google.com/document/d/1UZEekaND4PH0NYf7cMQpR-iUA_3POs3kwEEBAo_MXLo/edit?usp=sharing) + [on the 5th sprint](https://docs.google.com/document/d/1UZEekaND4PH0NYf7cMQpR-iUA_3POs3kwEEBAo_MXLo/edit?usp=sharing)). Did team members explore other roles, play with new technologies, or explore new ideas during the project? Evaluation is based on the whole program, not on the project presentation.
+**10 - 📚 Learnings -** Did team members explore other roles, play with new technologies, or explore new ideas during the project? Evaluation is based on the whole program, not on the project presentation.
 
 > **+2 extra points** - Teamwork and collaboration How the team presents themselves and adapts to changes they have encountered during the whole project. The points will be awarded to those teams that complete 2 team-building activities suggested during the demo sprint & when all members of the team join (at least) one Learning Lunch session to share something they have learned in one of the sprints. Evaluation is based on the whole program, not on the project presentation.
 
