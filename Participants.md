@@ -16,10 +16,11 @@ This year we are using [TeamUp](https://teamup.com/ksfcyycqjhyexyaipq) as the of
 There are five different calendars:
 
 - **Mentors > Workshops**: This calendar brings together all the collective workshops in which teams can participate.
-- **General events**: Get Together, Opening and Closing Ceremony
+- **General events**: Get Together, Opening and Closing Ceremonies.
 - **Mentors > Individual Sessions**: This calendar will be used by mentors to create the necessary meetings to support the various teams.
 - **Participants > Learning Lunch**: **_This timetable will be used by participants to schedule times for sharing knowledge with other participants. Preferably during the lunch break and lasting about 30 minutes._**
-- **Wikimedia > Collective Sessions / Individual Sessions**: Those are the calendars with all scheduled sessions with project owners or users.
+- **Shift> Collective Sessions / Individual Sessions**: Those are the calendars with all scheduled sessions with project owners or users.
+- **KPI App> Collective Sessions / Individual Sessions**: Those are the calendars with all scheduled sessions with project owners or users.
 
 ### Create a learning lunch break meeting
 
