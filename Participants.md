@@ -1,16 +1,22 @@
 # ✨ Welcome to deploy(impact) 2023
 
+There are 10 teams at deploy(impact) 2023, split into 2 projects: 
+* 5 teams are working towards the project "SHIFT" (Powercoders & women++) and 
+* 5 teams are work towards the project "SHIFT" (Powercoders & women++)
+
+Each team will work together to deliver an MVP within 6 weeks or 6 sprints, following the agile methodology, starting on Saturday, September 23. By the end of the 6 sprints, teams will present their projects at the closing ceremony on Saturday, Nov 4. The jury panel will evaluate the team's sprint deliverables and final presentation and will reward the best solution per project with an award. 
+
 # 🥇 Judging criteria deploy(impact) 2023
 
-The women++ team and Wikimedia (Project owner) will evaluate the following criteria based on the team's development throughout the whole program. Teams with higher scores in this section will receive a special prize.
+**The women++ team** will evaluate the following criteria based on each team's development throughout the whole program (6 weeks/sprints).
 
-**10 - 👩‍💻 Implementation -** How is the application? Is there documentation? Which services/technologies are being used and are they well-suited? Were the requirements met? Evaluation is based on the whole program, not on the project presentation.
+**10 - 👩‍💻 Implementation -** How is the application? Is there documentation? Which services/technologies are being used and are they well-suited? Were the requirements met? Evaluation is based on the whole program, not on the project presentation. See sprint deliverables here.
 
 **10 - 📚 Learnings -** ([Development plan form to fill during the demo sprint](https://docs.google.com/document/d/1UZEekaND4PH0NYf7cMQpR-iUA_3POs3kwEEBAo_MXLo/edit?usp=sharing) + [on the 5th sprint](https://docs.google.com/document/d/1UZEekaND4PH0NYf7cMQpR-iUA_3POs3kwEEBAo_MXLo/edit?usp=sharing)). Did team members explore other roles, play with new technologies, or explore new ideas during the project? Evaluation is based on the whole program, not on the project presentation.
 
 > **+2 extra points** - Teamwork and collaboration How the team presents themselves and adapts to changes they have encountered during the whole project. The points will be awarded to those teams that complete 2 team-building activities suggested during the demo sprint & when all members of the team join (at least) one Learning Lunch session to share something they have learned in one of the sprints. Evaluation is based on the whole program, not on the project presentation.
 
-The jury panel will evaluate the following criteria based on your team's final presentation during the closing ceremony and will give 1 prize per project to the higher-rated solution:
+The jury panel will evaluate the following criteria based on your team's final presentation during the closing ceremony (Nov 4):
 
 **10 - 🗣️ Pitch -** Selling the product. The presentation showcases their final solution. It includes a demo of the product: this demo doesn't have to be production-ready and can be a progression of screenshots.
 
@@ -77,33 +83,66 @@ Note: _Achievement with respect to the skill level - when evaluating, judges wi
 
 The program is designed to help people upskill and thus the solutions will be judged, taking into account the background of the participants. The judging panel reserves the right to add max. 10 extra points to the overall score in appreciation of their progress. 
 
-# 📩 Submitting your project 
-After successfully completing your 6 one-week sprints with your team by Friday, November 18 at 00:00, you will prepare to turn in your project. Your team will submit the following deliverables via your Slack team private channel by November 19 at 13:00. Your satellite will collect it and share it with the women++ team for evaluation.
- 
-## Deliverables
-* Your project's GitHub repository
-* Your project's final presentation 
-* a LICENSE file that contains the text for the GPL v3 License
-* Your team's visual - we will present your team with it during the closing ceremony
-* Nominate one contact person who can coordinate any further development with the product owner on behalf of your team.
 
-## Requirements
-* Code must be provided in a public GitHub repository
-* All supporting work and datasets must be referenced and properly attributed (this includes 3rd party libraries, code taken from forums etc.)
+# 📩 Sprint deliverables
+Every sprint your team will submit deliverables which will be evaluated throughout the 6 sprints and will count as part of the judging criteria.
+
+How to turn in sprint deliverables: 
+The PM or Scrum Master in your team submits the **sprint deliverable form** before the deadline and lets the Team Satellite know via Slack (your team's private channel). Find the sprint deliverable form in your team drive folder in the folder "deliverables".
+
+Satellites will share deliverables with women++ tech leads for evaluation and feedback. Satellites will come back to your team with feedback no later than 48hrs after submission of deliverables. 
+
+Deliverables deadlines: 
+* Sprint 1: ends on Monday, Oct 2 at 13:00
+* Sprint 2: ends on Monday, Oct 9 at 13:00
+* Sprint 3: ends on Monday, Oct 16 at 13:00
+* Sprint 4: ends on Monday, Nov 23 at 13:00
+* Sprint 5: ends on Monday, Oct 30  at 13:00
+* Sprint 6: ends on Friday, Nov 3 at 21:00 `(Since the project presentations and awards ceremony will be held on Saturday, Nov 4)`
+
+### Deliverables Sprint 1 - 4
+* Team retrospective - Team to complete the sprint 1 retrospective in your Miro board 
+* Individual learnings (from each team member) - In your folder “[Individual Learnings]”, each team member to make a copy of “TEMPLATE - Sprint X Individual Learnings” doc - ,and save substituting the word “TEMPLATE” for your full name.
+
+### Deliverables Sprint 5
+ After sprint 5, your team will turn in your project for evaluation by Monday, October 30 at 12:00 CET.
+* Your project's GitHub repository (see repository requirements & structure below)
+* a LICENSE file that contains the text for the GPL v3 License
+* Team retrospective - Team to complete the sprint 1 retrospective in your Miro board
+* Individual learnings (from each team member) - In your folder “[Individual Learnings]”, each team member to make a copy of “TEMPLATE - Sprint X Individual Learnings” doc - ,and save substituting the word “TEMPLATE” for your full name.
+
+→ Repository Requirements 
+* Code must be provided in a public Github repository
+* All supporting work and datasets must be referenced and properly attributed (this includes 3rd party libraries, code taken from forums etc)
 * a LICENSE file that contains the text for the GPL v3 License (see [Github's recommendations](https://docs.github.com/en/rest/reference/licenses) for more information on how to apply this)
 * Instructions on running must be provided (ideally in the README or linked to)
 * The repository should be in a complete state in that it is not filled with TODOs or empty boilerplate code. Slim it down!
-* Nominate a contact person who can coordinate any further development with the product owner on behalf of your team
-* For Wikimini project teams: URL to access the wiki if it is not stored in the repository
-* Your team's visual must be: 
+
+→ Repository Structure
+Your finished project should have the following folder structure:
+* docs/ - Any documentation that you have written (ideally in Markdown or ReStructure Text format)
+* src/
+*        test/ - Any Unit or End-to-End (E2E) tests should be inside this folder (instructions either in the README or docs folder)
+
+### Deliverables Sprint 6
+
+In preparation to presenting your project, your final deliverable is due by Friday, Nov 3 at 20:00 CET.
+1. Your project's final presentation (see presentation requirements below).
+2. Your team's visual for your final presentation (see team's visual requirements).
+3. Nominate a contact person who can coordinate any further development with the product owner on behalf of your team after program's end (Nov 4).
+4. Team retrospective - Team to complete the sprint 1 retrospective in your Miro board
+5. Individual learnings (from each team member) - In your folder “[Individual Learnings](https://drive.google.com/drive/folders/1cfSggdVyNNbyMfbmpOJE3GLpos6CX15L?usp=drive_link)”, each team member to make a copy of “TEMPLATE - Sprint X Individual Learnings” doc - ,and save substituting the word “TEMPLATE” for your full name.
+
+→  Team visual Requirements:
 > * Format: png file, horizontal, 1600 x 900 px
-> * What: it could be your presentation’s first slide, your team’s slide, or any visual you would like your project to be introduced with.
-* The final presentation must be:
-> * 15 minutes long + 5 minutes Q&A from the audience
-> * live and not pre-recorded
-> * Saved in the Git repository
-> * Format: in a PDF, HTML (offline suitable) or PPTX file
-> * Must cover the following topics (the order is up to the team):
+> * What: it could be your presentation’s first slide, your team’s slide, or any visual you would like your 
+
+→  Presentation Requirements:
+* 8 minutes long + 2 min Q&A Max.
+* live and not pre-recorded
+* Saved in the Git repository
+* Format: in a PDF, HTML (offline suitable) or PPTX file
+* Must cover the following topics (the order is up to the team):
     1. `Introduction to your team and how the work was split`
     2. `Team learnings (team member's learnings - a summary of your team's development plan doc)`
     3. `Context`
@@ -117,13 +156,6 @@ After successfully completing your 6 one-week sprints with your team by Friday, 
 * Time your presentation. On average teams tend to be 5min too long. 
 * Make sure you test all pre-recorded videos (like the demo) to make sure you won't have technical issues on the day.
 * Join the [Pitching workshop with Waiying Teng]() (Mentor) on sprint 5 - **mandatory for at least 2 people from each team to join the workshop**. Gather questions you have regarding the pitch and bring them to the workshop.
-
- 
-### Repository Structure
-Your finished project should have the following folder structure (you can include other folders too as long as the 3 below exist):
-* `docs/` - Any documentation that you have written (ideally in Markdown or ReStructure Text format)
-* `src/`
-* `- test/ `- Any Unit or End-to-End (E2E) tests should be inside this folder (instructions either in the README or docs folder)
 
 
 # 📖 Share your knowledge by organizing a learning lunch break
@@ -160,15 +192,7 @@ For any useful suggestions on how to use TeamUp, you can read [this guide](https
 
 # 🏓 Sprint Retrospective and Feedback flow
 
-As we are working in an agile environment we strongly suggest having a sprint retrospective at the end of each sprint. As such your satellite will be collecting your team's retrospective after every sprint. 
-
-Deadlines to return your retrospective to your satellite via your team slack channel: 
-* Sprint 1: ends on Monday, Oct 2 at 13:00
-* Sprint 2: ends on Monday, Oct 9 at 13:00
-* Sprint 3: ends on Monday, Oct 16 at 13:00
-* Sprint 4: ends on Monday, Nov 23 at 13:00
-* Sprint 5: ends on Monday, Oct 30  at 13:00
-* Sprint 6: ends on Frida, Nov 3 at 21:00 `(Since the project presentations and awards ceremony will be held on Saturday, Nov 4)`
+As we are working in an agile environment we strongly suggest having a sprint retrospective at the end of each sprint. This retrospective is part of your sprint deliverables. 
 
 In order to perform the Sprint Retrospective, you can use the template provided in your Miro team board that looks like this:
 ![Retro   action plan](https://user-images.githubusercontent.com/54502020/196727839-e4fafe58-fc11-4313-bf62-d0f3f8f4b3c8.PNG)
@@ -277,61 +301,7 @@ One Satellite will be assigned to your team from the start until the end of the 
 * They will support your team as the communication link between your team and women++.
 * They will provide feedback after every retrospective. See more on the [Retrospective's page](https://github.com/WomenPlusPlus/.github/wiki/Participants#-sprint-retrospective-and-feedback-flow)
 
-### Satellites: Wikimini Project Teams (Software Development project)
-
-![25](https://user-images.githubusercontent.com/54502020/197803283-c3f3994e-8501-4a04-9827-410bc7fb628d.png)
-
-Wikimini A: [Alexandra Bødtker](http://www.linkedin.com/in/alexboedtker) is a full-stack developer based in Zürich with Venezuelan and Norwegian roots. She is a career switcher, who worked in Sales, prior to learning to code. Now she spends her days finding creative & pragmatic solutions to complex global employment problems at a remote startup called Oyster HR. In her free time, she can be found diving in Caves or with Sharks.
-
-She was also a participant in the first year of deploy(impact) and really enjoyed the projects as well as meeting like-minded and interesting team members. She gained a significant amount of knowledge from working with her team and this year is excited about giving back to the program in a different way, as a Team Satellite.
-
-![26](https://user-images.githubusercontent.com/54502020/197383421-8fc49848-211e-419a-91f7-14158ab3c40a.png)
-
-Wikimini B (The Wiki Factory): [Beatrice Neacsu](https://www.linkedin.com/in/beatriceneacsu/) is a UX/Product Designer currently contributing with her skills to making the internet a safer place. She works at Detectify, a #cybersecurity company with offices in Stockholm and Boston. She holds a master’s degree in Digital Design and has a background in communication and customer support for SaaS. She started her journey in design three years ago, when she decided to switch careers and went back to school to learn UX design.
-
-When she wrapped up her studies, she applied to participate in the first edition of deploy(impact). The experience was a lot more than what she expected — she got to be part of a cross-functional, collaborative, and super-motivated team, and together, they shaped a solution intended to help vulnerable people find the support they needed. She is still in contact with the NGO she worked with during deploy(impact) and now, she decided to join the second edition as a team satellite. Her motivation this time is to give back the support and knowledge she received in a moment that was so important in her career.
-
-![27](https://user-images.githubusercontent.com/54502020/197383500-121cf8cf-e7eb-4c9f-a95e-f405e1a34417.png)
-
-Wikimini C: [Renu Y. Simek](https://www.linkedin.com/in/renu-y-simek-30507b6a) works as an Assistant Teacher at ICS and freelances as IT Tester performing small projects for Utest & Passbrain Pvt Ltd. She acquired experience in IT Support, Customer Success, Sales & Marketing, and Business Management when she worked for Accenture/IBM and during her time as Technical Educator for INTEL. She is a motivated and successful business leader who is passionate about IT and customer success relationship management.
-
-Renu is currently going through a career change process and feels this is the best platform to gain knowledge and support as a first step. At the same time, she is also very happy to support and share her knowledge with her deploy(impact) assigned team.
-
-![28](https://user-images.githubusercontent.com/54502020/197383524-72fa4641-f106-4396-ac17-b79955bd95ac.png)
-
-Wikimini D (EasyWiki): [Simo Paraschi](https://www.linkedin.com/in/simoparaschi/) is a Digital Product Designer and holds an M.S. in Digital Design and in Business Management. She is on a discovery journey of how to use design & tech for social change and is continuously exploring topics at the intersection of product, design, and tech. She was one of the last year’s participants joining this year as a Team Satellite to support participants throughout the program.
-
-### Satellites: OpenEdu Project Teams (Data Science project)
-
-![23](https://user-images.githubusercontent.com/54502020/197383560-98aeda80-e0fa-4ec2-a309-bf18c176bac1.png)
-
-OpenEdu D: [Amy Bellis](https://www.linkedin.com/in/amy-bellis) is a System & Process Training Lead with experience in developing strategies and eLearning platforms as well as delivering training within global ERP projects. She is currently running projects to develop and implement new eLearning platform features. Her goal is to create engaging content and build an eLearning platform that enhances the learning experience.
-
-Amy is eager to learn and gain experience in the Agile methodology and is excited to support the project team on their journey.
-
-![24](https://user-images.githubusercontent.com/54502020/197383575-3655e2d3-5397-42d0-97f0-71f594241c34.png)
-
-OpenEdu E: [Gilda Fernandez Concha](https://www.linkedin.com/in/gildafcj/) is a Product Manager in an NGO where human rights and technology are combined to empower people to act and eliminate social injustices. She is an Industrial Engineer with data science studies and with previous experience in corporate finance and sustainability.
-
-Gilda participated in deploy(impact) last year as a Project Manager and found the experience fascinating and enriching. The learning process and impact created were amazing and this year she would like to contribute back to the program. Overall, she wishes to contribute to a better world through technology and enjoys being involved in data science projects interacting and collaborating with people from different backgrounds.
-
-![21](https://user-images.githubusercontent.com/54502020/197383584-c53d9679-6015-45af-8efe-e5f9dba5e5ee.png)
-
-OpenEdu C: [Heba Hussein](https://www.linkedin.com/in/heba-hussein-aa260b135/) has a professional background in #datascience and #softwareengineering, and she is currently doing her Master’s in Physics at the University of Zurich. She enjoys using her #computerscience skills to solve problems and collaborate with talented people from different backgrounds.
-
-Heba was a participant in last year’s edition of deploy(impact), who joined remotely from her hometown. Heba, now based in Zürich, wants to relive her experience and help make it as enjoyable and fruitful as possible for this year’s participants.
-
-![20](https://user-images.githubusercontent.com/54502020/197383612-6e9a7bc9-7887-4cce-9538-6370145fd64f.png)
-
-OpenEdu B: [Maria Giakoumelou](https://www.linkedin.com/in/mariagiakoumelou/) works as a Material and Recipe Manager in the food industry and holds a Master’s degree in Quality Management and another one in Agricultural Economics. She loves cross-functional projects, has an entrepreneurial spirit, and is always inspired by #tech.
-
-She strongly believes that different backgrounds, experiences, ages, and opinions can lead to powerful teams and considers #agilemethodology as the key to appropriate results. Maria is excited to be part of the women++ team and to support initiatives for Social Good.
-
-![22](https://user-images.githubusercontent.com/54502020/197383619-0ffe1e9f-a41a-42fb-bdff-bbd3eb1955b6.png)
-
-OpenEdu A: Siyana Gurova is a Social Science Researcher focused on applying novel empirical methods to big questions. After completing her Ph.D. in Political Science at the University of Zurich she joined ZHAW’s Center for global competitiveness. Her research revolves around topics connected to globalization, international organizations, political risk, and firm competitiveness.
-
-Siyana is excited to be a part of this year’s deploy(impact) team and contribute to the amazing projects we have ahead of us. She finds that volunteering for social causes is always a very inspiring experience.
+Team satellites will be released on Saturday, Sep 23.
 
 ## 3. women++ tech leads
 
@@ -343,7 +313,7 @@ Giada's ability to understand technical problems, organize teams and work togeth
 ![Mentors, speakers and moderator opening ceremony (13)](https://user-images.githubusercontent.com/54502020/197796639-e6002227-3d80-4759-8b7a-cdcf336f8f77.png)
 Namrata Gurung, a Physicist who transitioned to data science. Her passions: Data-Science, Physics, Neuroscience, and Social Impact. Namrata was a participant at deploy(impact) 2021 and this edition she is joining the team as a tech lead to support OpenEdu teams with their data science project. 
 
-Currently working as Data Scientist at QualityMinds GmbH with a focus on computer vision tasks in autonomous driving. Her past experiences include PostDoc in NLP (Natural Language Processing) at Bern University of Applied Sciences and NLP intern at Thomson Reuters Labs. Her educational background is Ph.D. in Condensed Matter Physics from ETH Zurich, and a Data-Science Bootcamp graduate from SIT Learning, Zurich. 
+Currently working as Data Scientist at QualityMinds GmbH with a focus on computer vision tasks in autonomous driving. Her past experiences include PostDoc in NLP (Natural Language Processing) at Bern University of Applied Sciences and NLP intern at Thomson Reuters Labs. Her educational background is Ph.D. in Condensed Matter Physics from ETH Zurich, and a Data-Science Bootcamp graduate from SIT Learning, Zuri
 
 ![Mentors, speakers and moderator opening ceremony (15)](https://user-images.githubusercontent.com/54502020/197800899-c9fd444b-0275-4245-af57-22d7225b1eb6.png)
 Chris Gwilliams, a computer scientist with a special interest in sensors, wearables, open source and the Internet of Things, has been a women++ board member since 2019. Since 2021 supports women++'s latest initiative "deploy(impact) as the program's architect. He currently works as a Solutions Architect at Aiven.io and is happy to help all 9 teams with any technical questions for both projects (Wikimini and OpenEdu).
