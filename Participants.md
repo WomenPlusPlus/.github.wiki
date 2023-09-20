@@ -1,5 +1,131 @@
 # ✨ Welcome to deploy(impact) 2023
 
+# 🥇 Judging criteria deploy(impact) 2023
+
+The women++ team and Wikimedia (Project owner) will evaluate the following criteria based on the team's development throughout the whole program. Teams with higher scores in this section will receive a special prize.
+
+**10 - 👩‍💻 Implementation -** How is the application? Is there documentation? Which services/technologies are being used and are they well-suited? Were the requirements met? Evaluation is based on the whole program, not on the project presentation.
+
+**10 - 📚 Learnings -** ([Development plan form to fill during the demo sprint](https://docs.google.com/document/d/1UZEekaND4PH0NYf7cMQpR-iUA_3POs3kwEEBAo_MXLo/edit?usp=sharing) + [on the 5th sprint](https://docs.google.com/document/d/1UZEekaND4PH0NYf7cMQpR-iUA_3POs3kwEEBAo_MXLo/edit?usp=sharing)). Did team members explore other roles, play with new technologies, or explore new ideas during the project? Evaluation is based on the whole program, not on the project presentation.
+
+> **+2 extra points** - Teamwork and collaboration How the team presents themselves and adapts to changes they have encountered during the whole project. The points will be awarded to those teams that complete 2 team-building activities suggested during the demo sprint & when all members of the team join (at least) one Learning Lunch session to share something they have learned in one of the sprints. Evaluation is based on the whole program, not on the project presentation.
+
+The jury panel will evaluate the following criteria based on your team's final presentation during the closing ceremony and will give 1 prize per project to the higher-rated solution:
+
+**10 - 🗣️ Pitch -** Selling the product. The presentation showcases their final solution. It includes a demo of the product: this demo doesn't have to be production-ready and can be a progression of screenshots.
+
+**10 - 📦 Product -** The presented product (MVP) and the product roadmap. The functionality: does the product fulfill the purpose of what is needed, the intention of the PO.
+
+**10 - 🎨 Design -** Look and feel but also UX, does it fit with the platforms it is intended for? Is the overall user experience intuitive? Does the flow make sense?
+
+**10 - 🔍 Innovation -** Improvement of a solution based on the known needs of the Project Owner. The uniqueness of the product. Unique design and /or features. Has it confronted a new problem? Does the final product have a sustainable lifecycle? Are there opportunities for collaboration?
+
+Note: _Achievement with respect to the skill level - when evaluating, judges will take into account the number of contributors in each team, as well as their skill level._
+
+
+### Assignment of Points (Total of 62)
+
+🗣️ **Pitch**
+
+0-2: Single person speaking but following the slides word for word, limited 'presentation power'. 
+
+3-4: Slides with more than just blocks of text or images read ad verbatim.
+
+5-6: Structured presentation with a clear message and coherent transitions between topics.
+
+7-8: Engaging and interesting presentation with clear points and above-average presentation style.
+
+9-10: The whole team is involved in something unique from a standard presentation (even if the solution is not completed or implemented). The presentation style is either exceptional and in the standard format or a successful attempt at a different format.
+
+📦 **Product**
+
+0-2: No demo was made or the demo failed to work. No plan for the product or clear presentation of the final solution. 
+
+3-4: Some attempt at a demo was made. The presented solution gives a blurry idea of what the final solution looks like.
+
+5-6: A clear walkthrough plan was tried but the demo had clear issues.
+
+7-8: Demo was successful (or with minor issues) and the product is clear.
+
+9-10: Successful demo with a clear walkthrough made with a detailed plan for the product. 
+
+🎨 **Design**
+
+0-2: Unstyled and/or zero consideration for user interaction.
+
+3-4: Limited design or only partially styled.
+
+5-6: Using standard design frameworks with little variation.
+
+7-8: Variation/modification from the normal design frameworks and consideration for usability.
+
+9-10: Unique and interesting design with consideration for interaction AND even accessibility.
+
+🔍 **Innovation**
+
+0-2: The final solution presented doesn't consider unique paths to solving existing needs.
+
+3-4: The team presents a solution that considers a unique path to solving existing needs.
+
+5-6: Final solution includes new paths to solving existing needs.
+
+7-8: Unique idea or unique technologies to tackle existing needs or future developments.
+
+9-10: A unique combination/application of ideas to known needs and future requirements.
+
+**Achievement w.r.t. skill level**
+
+The program is designed to help people upskill and thus the solutions will be judged, taking into account the background of the participants. The judging panel reserves the right to add max. 10 extra points to the overall score in appreciation of their progress. 
+
+# 📩 Submitting your project 
+After successfully completing your 6 one-week sprints with your team by Friday, November 18 at 00:00, you will prepare to turn in your project. Your team will submit the following deliverables via your Slack team private channel by November 19 at 13:00. Your satellite will collect it and share it with the women++ team for evaluation.
+ 
+## Deliverables
+* Your project's GitHub repository
+* Your project's final presentation 
+* a LICENSE file that contains the text for the GPL v3 License
+* Your team's visual - we will present your team with it during the closing ceremony
+* Nominate one contact person who can coordinate any further development with the product owner on behalf of your team.
+
+## Requirements
+* Code must be provided in a public GitHub repository
+* All supporting work and datasets must be referenced and properly attributed (this includes 3rd party libraries, code taken from forums etc.)
+* a LICENSE file that contains the text for the GPL v3 License (see [Github's recommendations](https://docs.github.com/en/rest/reference/licenses) for more information on how to apply this)
+* Instructions on running must be provided (ideally in the README or linked to)
+* The repository should be in a complete state in that it is not filled with TODOs or empty boilerplate code. Slim it down!
+* Nominate a contact person who can coordinate any further development with the product owner on behalf of your team
+* For Wikimini project teams: URL to access the wiki if it is not stored in the repository
+* Your team's visual must be: 
+> * Format: png file, horizontal, 1600 x 900 px
+> * What: it could be your presentation’s first slide, your team’s slide, or any visual you would like your project to be introduced with.
+* The final presentation must be:
+> * 15 minutes long + 5 minutes Q&A from the audience
+> * live and not pre-recorded
+> * Saved in the Git repository
+> * Format: in a PDF, HTML (offline suitable) or PPTX file
+> * Must cover the following topics (the order is up to the team):
+    1. `Introduction to your team and how the work was split`
+    2. `Team learnings (team member's learnings - a summary of your team's development plan doc)`
+    3. `Context`
+    4. `Walkthrough of the app (demo) - it can be live, prerecorded, and can have mockups` 
+    5. `Any special features (on top of the basic requirements)`
+    6. `Final slide: All team members (contact details can be included optionally, in case you would like the audience to be able to get in touch with you)`
+
+### Presenting your project - Guidelines and recommendations
+* Each team can decide how many team members will present. It is not a requirement to have all team members on stage
+* Prepare the pitch from sprint 5 and present it a few times before the closing ceremony to receive feedback (ask mentors!)
+* Time your presentation. On average teams tend to be 5min too long. 
+* Make sure you test all pre-recorded videos (like the demo) to make sure you won't have technical issues on the day.
+* Join the [Pitching workshop with Waiying Teng]() (Mentor) on sprint 5 - **mandatory for at least 2 people from each team to join the workshop**. Gather questions you have regarding the pitch and bring them to the workshop.
+
+ 
+### Repository Structure
+Your finished project should have the following folder structure (you can include other folders too as long as the 3 below exist):
+* `docs/` - Any documentation that you have written (ideally in Markdown or ReStructure Text format)
+* `src/`
+* `- test/ `- Any Unit or End-to-End (E2E) tests should be inside this folder (instructions either in the README or docs folder)
+
+
 # 📖 Share your knowledge by organizing a learning lunch break
 
 This year's deploy(impact) program focus is on learning from and with others. We, therefore, invite you to organize a learning lunch break of about 30 minutes to share with all participants what you have learned by researching and implementing solutions throughout the various days of the program. These sessions are intended to share learnings not only inside your assigned team but **across all teams**. 
@@ -361,128 +487,5 @@ The different topics/slack channels available to request support:
 * **Title:** CEO & Co-Founder at SpaceSense.ai
 * **Specialties:** Project Management, Organization, Product Management (specialty AI, big data & space), Go-to-Market Strategy, Agile Planning, Leadership, Business Development, and Machine learning.
 
-# 📩 Submitting your project 
-After successfully completing your 6 one-week sprints with your team by Friday, November 18 at 00:00, you will prepare to turn in your project. Your team will submit the following deliverables via your Slack team private channel by November 19 at 13:00. Your satellite will collect it and share it with the women++ team for evaluation.
- 
-## Deliverables
-* Your project's GitHub repository
-* Your project's final presentation 
-* a LICENSE file that contains the text for the GPL v3 License
-* Your team's visual - we will present your team with it during the closing ceremony
-* Nominate one contact person who can coordinate any further development with the product owner on behalf of your team.
-
-## Requirements
-* Code must be provided in a public GitHub repository
-* All supporting work and datasets must be referenced and properly attributed (this includes 3rd party libraries, code taken from forums etc.)
-* a LICENSE file that contains the text for the GPL v3 License (see [Github's recommendations](https://docs.github.com/en/rest/reference/licenses) for more information on how to apply this)
-* Instructions on running must be provided (ideally in the README or linked to)
-* The repository should be in a complete state in that it is not filled with TODOs or empty boilerplate code. Slim it down!
-* Nominate a contact person who can coordinate any further development with the product owner on behalf of your team
-* For Wikimini project teams: URL to access the wiki if it is not stored in the repository
-* Your team's visual must be: 
-> * Format: png file, horizontal, 1600 x 900 px
-> * What: it could be your presentation’s first slide, your team’s slide, or any visual you would like your project to be introduced with.
-* The final presentation must be:
-> * 15 minutes long + 5 minutes Q&A from the audience
-> * live and not pre-recorded
-> * Saved in the Git repository
-> * Format: in a PDF, HTML (offline suitable) or PPTX file
-> * Must cover the following topics (the order is up to the team):
-    1. `Introduction to your team and how the work was split`
-    2. `Team learnings (team member's learnings - a summary of your team's development plan doc)`
-    3. `Context`
-    4. `Walkthrough of the app (demo) - it can be live, prerecorded, and can have mockups` 
-    5. `Any special features (on top of the basic requirements)`
-    6. `Final slide: All team members (contact details can be included optionally, in case you would like the audience to be able to get in touch with you)`
-
-### Presenting your project - Guidelines and recommendations
-* Each team can decide how many team members will present. It is not a requirement to have all team members on stage
-* Prepare the pitch from sprint 5 and present it a few times before the closing ceremony to receive feedback (ask mentors!)
-* Time your presentation. On average teams tend to be 5min too long. 
-* Make sure you test all pre-recorded videos (like the demo) to make sure you won't have technical issues on the day.
-* Join the [Pitching workshop with Waiying Teng]() (Mentor) on sprint 5 - **mandatory for at least 2 people from each team to join the workshop**. Gather questions you have regarding the pitch and bring them to the workshop.
-
- 
-### Repository Structure
-Your finished project should have the following folder structure (you can include other folders too as long as the 3 below exist):
-* `docs/` - Any documentation that you have written (ideally in Markdown or ReStructure Text format)
-* `src/`
-* `- test/ `- Any Unit or End-to-End (E2E) tests should be inside this folder (instructions either in the README or docs folder)
 
 
-# 🥇 Judging criteria deploy(impact) 2023
-
-The women++ team and Wikimedia (Project owner) will evaluate the following criteria based on the team's development throughout the whole program. Teams with higher scores in this section will receive a special prize.
-
-**10 - 👩‍💻 Implementation -** How is the application? Is there documentation? Which services/technologies are being used and are they well-suited? Were the requirements met? Evaluation is based on the whole program, not on the project presentation.
-
-**10 - 📚 Learnings -** ([Development plan form to fill during the demo sprint](https://docs.google.com/document/d/1UZEekaND4PH0NYf7cMQpR-iUA_3POs3kwEEBAo_MXLo/edit?usp=sharing) + [on the 5th sprint](https://docs.google.com/document/d/1UZEekaND4PH0NYf7cMQpR-iUA_3POs3kwEEBAo_MXLo/edit?usp=sharing)). Did team members explore other roles, play with new technologies, or explore new ideas during the project? Evaluation is based on the whole program, not on the project presentation.
-
-> **+2 extra points** - Teamwork and collaboration How the team presents themselves and adapts to changes they have encountered during the whole project. The points will be awarded to those teams that complete 2 team-building activities suggested during the demo sprint & when all members of the team join (at least) one Learning Lunch session to share something they have learned in one of the sprints. Evaluation is based on the whole program, not on the project presentation.
-
-The jury panel will evaluate the following criteria based on your team's final presentation during the closing ceremony and will give 1 prize per project to the higher-rated solution:
-
-**10 - 🗣️ Pitch -** Selling the product. The presentation showcases their final solution. It includes a demo of the product: this demo doesn't have to be production-ready and can be a progression of screenshots.
-
-**10 - 📦 Product -** The presented product (MVP) and the product roadmap. The functionality: does the product fulfill the purpose of what is needed, the intention of the PO.
-
-**10 - 🎨 Design -** Look and feel but also UX, does it fit with the platforms it is intended for? Is the overall user experience intuitive? Does the flow make sense?
-
-**10 - 🔍 Innovation -** Improvement of a solution based on the known needs of the Project Owner. The uniqueness of the product. Unique design and /or features. Has it confronted a new problem? Does the final product have a sustainable lifecycle? Are there opportunities for collaboration?
-
-Note: _Achievement with respect to the skill level - when evaluating, judges will take into account the number of contributors in each team, as well as their skill level._
-
-
-### Assignment of Points (Total of 62)
-
-🗣️ **Pitch**
-
-0-2: Single person speaking but following the slides word for word, limited 'presentation power'. 
-
-3-4: Slides with more than just blocks of text or images read ad verbatim.
-
-5-6: Structured presentation with a clear message and coherent transitions between topics.
-
-7-8: Engaging and interesting presentation with clear points and above-average presentation style.
-
-9-10: The whole team is involved in something unique from a standard presentation (even if the solution is not completed or implemented). The presentation style is either exceptional and in the standard format or a successful attempt at a different format.
-
-📦 **Product**
-
-0-2: No demo was made or the demo failed to work. No plan for the product or clear presentation of the final solution. 
-
-3-4: Some attempt at a demo was made. The presented solution gives a blurry idea of what the final solution looks like.
-
-5-6: A clear walkthrough plan was tried but the demo had clear issues.
-
-7-8: Demo was successful (or with minor issues) and the product is clear.
-
-9-10: Successful demo with a clear walkthrough made with a detailed plan for the product. 
-
-🎨 **Design**
-
-0-2: Unstyled and/or zero consideration for user interaction.
-
-3-4: Limited design or only partially styled.
-
-5-6: Using standard design frameworks with little variation.
-
-7-8: Variation/modification from the normal design frameworks and consideration for usability.
-
-9-10: Unique and interesting design with consideration for interaction AND even accessibility.
-
-🔍 **Innovation**
-
-0-2: The final solution presented doesn't consider unique paths to solving existing needs.
-
-3-4: The team presents a solution that considers a unique path to solving existing needs.
-
-5-6: Final solution includes new paths to solving existing needs.
-
-7-8: Unique idea or unique technologies to tackle existing needs or future developments.
-
-9-10: A unique combination/application of ideas to known needs and future requirements.
-
-**Achievement w.r.t. skill level**
-
-The program is designed to help people upskill and thus the solutions will be judged, taking into account the background of the participants. The judging panel reserves the right to add max. 10 extra points to the overall score in appreciation of their progress. 
