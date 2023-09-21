@@ -394,6 +394,7 @@ Mentorship support (public to all participants):
 
 Official private chats:
 * Team chat (team members + team satellite)
+* Team + assigned mentor
 * Mentors chat (all mentors)
 * w++ Team Satellites chat (all mentors)
 * w++ Tech Leads chat (all tech leads)
