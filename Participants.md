@@ -359,6 +359,7 @@ Key features
 Use cases 
 * Storing code, tracking changes, code reviews, assigning tasks between team
 
+For any useful suggestions on how to use GitHub, you can read [this guide](https://docs.github.com/en/get-started/quickstart/hello-world).
 
 ## Slack
 Slack is our communication hub for real-time team messaging and collaboration.
@@ -418,15 +419,11 @@ Teamup is a collaborative scheduling and team management.
 
 Key features
 * calendar sharing
+* scheduling meetings
 * link to remote meetings 
 Use cases 
-* Simplifies scheduling and team coordination, enhancing productivity and organization.
+* Simplifies scheduling meetings and team coordination, enhancing productivity and organization.
 
-### 📆 How to use TeamUp
-
-This year we are using [TeamUp](https://teamup.com/ksfcyycqjhyexyaipq) as the official deploy(impact)'s calendar, and as a tool to manage the events and simply schedule meetings.
-
-## General Information
 There are five different calendars:
 
 - **Mentors > Workshops**: This calendar brings together all the collective workshops in which teams can participate.
@@ -435,6 +432,14 @@ There are five different calendars:
 - **Participants > Learning Lunch**: **_This timetable will be used by participants to schedule times for sharing knowledge with other participants. Preferably during the lunch break and lasting about 30 minutes._**
 - **Shift> Collective Sessions / Individual Sessions**: Those are the calendars with all scheduled sessions with project owners or users.
 - **KPI App> Collective Sessions / Individual Sessions**: Those are the calendars with all scheduled sessions with project owners or users.
+
+Create a learning lunch break meeting
+
+You can easily create the meeting with TeamUp, [using this link](https://teamup.com/ksfcyycqjhyexyaipq).
+- Simply schedule a meeting, preferably during the lunch break from Monday to Friday ~(12 - 13:30)
+- Remember to click the "options" button inside the event in order to enable the "Sign Up" option. In this way, participants will have the chance to register for your event!
+- You will need to add your preferred video conferencing tool. If you don't have one, ask @Giada or @Luisa on slack for a Google Meet link, we can quickly provide you with one.
+- Share the link of the event in our [#general]() channel in Slack, so everyone will know (TeamUp is already synced with Slack, but in this way, you will let everyone know about your learning lunch and officially invite them to join!)
 
 For any useful suggestions on how to use TeamUp, you can read [this guide](https://calendar.teamup.com/kb-categories/working-with-events/).
 
