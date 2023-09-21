@@ -273,7 +273,7 @@ Teams' actions to solve the issues must be taken asap (during the sprint!)
 To support your learning experience during deploy(impact) we are simulating an industry project as much as possible. External product owners are common in industry projects. In our projects, therefore there is one external PO for all the teams working on the same project and they are not part of your team. 
 
 ### PO Feedback Sessions
-As part of the program's guidelines, teams will meet on a **bi-weekly basis** with their respective PO to share their progress and receive feedback to steer their product accordingly. Please [find on TeamUp](https://teamup.com/ksx89efu641znqjimt) the official PO feedback sessions for all 9 teams, which will be held on the following dates:
+As part of the program's guidelines, teams will meet on a **bi-weekly basis** with their respective PO to share their progress and receive feedback to steer their product accordingly. Please [find on TeamUp](https://teamup.com/ksx89efu641znqjimt) the official PO feedback sessions for all 10 teams, which will be held on the following dates:
 * Saturday, Oct 7
 * Saturday, Oct 21
 
@@ -308,12 +308,12 @@ One Satellite will be assigned to your team from the start until the end of the 
 
 ## 4. women++ program support
 ![Mentors, speakers and moderator opening ceremony (14)](https://user-images.githubusercontent.com/54502020/197796569-e9481e24-dab1-410d-bd89-20331dae19b3.png)
-Giada Fallo, a computer scientist who joined women++ after participating in deploy(impact) 2021 to help improve the participants' experience for future editions. She is supporting the program as a project coordinator and tech lead supporting Wikimini teams when needed.
+Giada Fallo, a computer scientist who joined women++ after participating in deploy(impact) 2021 to help improve the participants' experience for future editions. She is supporting the program as a program manager and tech architect.
 
 Giada's ability to understand technical problems, organize teams and work together to find the best solution while getting the best out of each team member, is a rare skill-set that we value and cherish. On the personal side, Giada is a curious, friendly, and sunny person with a flair for a healthy lifestyle who strongly believes diversity is what drives projects beyond what we think is possible.
 
 ![Mentors, speakers and moderator opening ceremony (15)](https://user-images.githubusercontent.com/54502020/197800899-c9fd444b-0275-4245-af57-22d7225b1eb6.png)
-Chris Gwilliams, a computer scientist with a special interest in sensors, wearables, open source and the Internet of Things, has been a women++ board member since 2019. Since 2021 supports women++'s latest initiative "deploy(impact) as the program's architect. He currently works as a Solutions Architect at Aiven.io and is happy to help all 9 teams with any technical questions for both projects (Wikimini and OpenEdu).
+Chris Gwilliams, a computer scientist with a special interest in sensors, wearables, open source and the Internet of Things, has been a women++ board member since 2019. Since 2021 supports women++'s latest initiative "deploy(impact)" as the program's architect. He currently works as a Customer Solution Architect at Supabase and is happy to help teams with technical questions.
 
 ![Mentors, speakers and moderator opening ceremony (16)](https://user-images.githubusercontent.com/54502020/197811281-bb3b4499-302b-4da9-a96d-7e6d9c85ee8b.png)
 Luisa Contreras is the program's project manager connecting all stakeholders together. Ask her if you have any questions about the program or if your project team is going through any changes and you need support! 
@@ -336,7 +336,7 @@ This program is intended to be a collaborative and learning project experience, 
 
 ## 1/2 Collective session
 
-In every sprint, you will find a **collective workshop** with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/ksopg8t246e6gt76tx). As a participant from one of the 9 teams, you are welcome to join any of the sessions! A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
+In every sprint, you will find a **collective workshop** with a specific topic relevant to the development of the solution [in the program's calendar](https://teamup.com/ksfcyycqjhyexyaipq). As a participant from one of the 10 teams, you are welcome to join any of the sessions! A mentor(s) specialized in the topic will hold the session. These sessions usually will start with a presentation of the topic followed by a Q&A session at the end, so that participants can interact. 
 
 ## 2/2 Slack channels for ad hoc mentorship support 
 
@@ -362,3 +362,15 @@ Note: This mentorship modality doesn't demand supporting teams hands-on in all a
 ## Mentors at deploy(impact) 2023
 
 **Note: **women++ mentors will be released on Saturday, Sep 23.
+
+#  ⛏️ Tools at deploy(impact)
+
+Communication
+Miro is our digital whiteboard for brainstorming, wireframing, and visual collaboration.
+Key features
+Virtual whiteboard
+Sticky notes
+Diagrams and flowcharts
+Use cases 
+Brainstorming sessions, sprint retrospective, visualizing architecture, collaborative design.
+
