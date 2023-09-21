@@ -365,12 +365,71 @@ Note: This mentorship modality doesn't demand supporting teams hands-on in all a
 
 #  ⛏️ Tools at deploy(impact)
 
-Communication
-Miro is our digital whiteboard for brainstorming, wireframing, and visual collaboration.
+## Github
+GitHub is our code repository for version control and collaboration. Your backlog.
+
 Key features
-Virtual whiteboard
-Sticky notes
-Diagrams and flowcharts
+* Code versioning (Git)
+* Collaboration through pull requests
+* Issue tracking
 Use cases 
-Brainstorming sessions, sprint retrospective, visualizing architecture, collaborative design.
+* Storing code, tracking changes, code reviews, assigning tasks between team
+
+
+## Slack
+Slack is our communication hub for real-time team messaging and collaboration.
+
+Key features
+* Chat channels
+* Direct messaging
+* Integration with other tools
+Use cases 
+* Team communication, quick questions, program announcements & alignment.
+
+All channels:
+
+Public channels:
+#[announcementms](https://women-4gs1079.slack.com/archives/C05S56W4E13) (we will keep you informed)
+#[general](https://women-4gs1079.slack.com/archives/C05RLRE5AHL) (program related topics)
+#[random](https://women-4gs1079.slack.com/archives/C05RTEUJ5V0) (non-program related topics)
+#[Opening ceremony questions](https://women-4gs1079.slack.com/archives/C05TGJKG681) (Q&A)
+
+Project channels:
+#[kpi-app-project](https://women-4gs1079.slack.com/archives/C05RV36FSHG) (ask questions about your project. Who is here: 5 KPI teams, PO, w++ project tech leads, mentors, satellites)
+#[shift-project](https://women-4gs1079.slack.com/archives/C05S7MJH51P) (ask questions about your project. Who is here: 5 SHIFT teams, PO, w++ project tech leads, mentors, satellites)
+
+Mentorship support (public to all participants):
+#[architectural-design](https://deployimpact.slack.com/archives/C03SKQB8R7B)
+#[backend-development](https://deployimpact.slack.com/archives/C04756X9G1X)
+#[data-science](https://deployimpact.slack.com/archives/C046VV102E4)
+#[frontend-development](https://deployimpact.slack.com/archives/C046V3XRSGL)
+#[pitch](https://deployimpact.slack.com/archives/C03HKCG08CV)
+#[project-management](https://deployimpact.slack.com/archives/C03JJULF4L8)
+#[ux-ui design](https://deployimpact.slack.com/archives/C03SKQPUSL9)
+
+Official private chats:
+* Team chat (team members + team satellite)
+* Mentors chat (all mentors)
+* w++ Team Satellites chat (all mentors)
+* w++ Tech Leads chat (all tech leads)
+
+## Miro
+Miro is our digital whiteboard for brainstorming, wireframing, and visual collaboration.
+
+Key features
+* Virtual whiteboard
+* Sticky notes
+* Diagrams and flowcharts
+Use cases 
+* Brainstorming sessions, sprint retrospective, visualizing architecture, collaborative design.
+
+## Teamup
+Teamup is a collaborative scheduling and team management.
+
+Key features
+* calendar sharing
+* link to remote meetings 
+Use cases 
+* Simplifies scheduling and team coordination, enhancing productivity and organization.
+
 
