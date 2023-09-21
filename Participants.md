@@ -88,7 +88,7 @@ The program is designed to help people upskill and thus the solutions will be ju
 Every sprint your team will submit deliverables which will be evaluated throughout the 6 sprints and will count as part of the judging criteria.
 
 ## How to turn in sprint deliverables:
-The PM or Scrum Master in your team submits the **sprint deliverable form** before the deadline and lets the Team Satellite know via Slack (your team's private channel). Find the sprint deliverable form in your team drive folder in the folder "deliverables".
+The PM or Scrum Master in your team submits the **sprint deliverable form** ([in your team's drive folder](https://docs.google.com/spreadsheets/d/1h8p_LSk94H_C-2LUsSKO3a9d4z6Kcl-FLX4HJgpDO0I/edit?usp=sharing)) before the deadline and lets the Team Satellite know via Slack (your team's private channel). Find the sprint deliverable form in your team drive folder in the folder "deliverables".
 
 Satellites will share deliverables with women++ tech leads for evaluation and feedback. Satellites will come back to your team with feedback no later than 48hrs after submission of deliverables. 
 
