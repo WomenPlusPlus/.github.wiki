@@ -2,7 +2,7 @@
 
 There are 10 teams at deploy(impact) 2023, split into 2 projects: 
 * 5 teams are working towards the project "SHIFT" (Powercoders & women++) and 
-* 5 teams are work towards the project "SHIFT" (Powercoders & women++)
+* 5 teams are work towards the project "KPI Collection App" (Pro Juventute)
 
 Each team will work together to deliver an MVP within 6 weeks or 6 sprints, following the agile methodology, starting on Saturday, September 23. By the end of the 6 sprints, teams will present their projects at the closing ceremony on Saturday, Nov 4. The jury panel will evaluate the team's sprint deliverables and final presentation and will reward the best solution per project with an award. 
 
