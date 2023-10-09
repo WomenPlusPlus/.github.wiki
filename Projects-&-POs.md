@@ -45,7 +45,7 @@ Increase efficiency by streamlining processes for diverse teams/circles + improv
 An Open Source, Enterprise-ready application to track KPIs, allowing an organization’s users to create, amend and visualize KPIs, following specified validation criteria. Data should be stored in a database (or data warehouse) that integrates with visualization tools, such as Tableau, Metabase and other reporting/visualization tools.
 
 ## **The PO**
-
+![Untitled design (24)](https://github.com/WomenPlusPlus/.github/assets/54502020/ef492174-236a-40d9-9085-9b0c254df8a1)
 **Martin Seifer**: Martin has been turning numbers into decisions at Pro Juventute since 2022. From strategy to modelling, engineering to analysis, and everything in between.
 
 He is a CRM and Data Analytics specialist with over 12 years of experience. With a keen focus on leveraging data-driven insights, Martin contributes significantly to Pro Juventute's mission of empowering youth. Through his expertise, he enhances the organization's programs and services, ensuring they align seamlessly with the needs and aspirations of children and young individuals. Martin's dedication to harnessing the power of data positively impacts over 270,000 young lives annually, making him an integral part of Pro Juventute's transformative journey.
