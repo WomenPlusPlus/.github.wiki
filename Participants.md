@@ -270,7 +270,7 @@ As part of the program's guidelines, teams will meet on a **bi-weekly basis** wi
 * Share a document with their progress directly with their PO via slack - Important: it's up to the PO to give feedback. If they can't follow up outside of the official feedback sessions, it should not be a reason to stop the project's progress.
 * Share specific questions or start a discussion via the project channel ([#shift-project](https://women-4gs1079.slack.com/archives/C05S7MJH51P) / [#kpi-app-project](https://women-4gs1079.slack.com/archives/C05RV36FSHG)). By sharing via the project channel, a mentor might jump in and give their own feedback, promoting collaboration!
 
-### Product owners & project here
+### Product owners & project [here](https://github.com/WomenPlusPlus/.github/wiki/Projects-&-POs)
 
 Find the PO for each project on the [Project's page](https://github.com/WomenPlusPlus/.github/wiki/Projects)
 
@@ -418,6 +418,67 @@ The different topics/slack channels available to request support:
 
 **IMPORTANT!** Availability to meet with a mentor: you filled in the form above to request support and shared it via the relevant slack channel. Once a mentor offers to help, you can agree with the mentor directly about the best way to follow up. It can be directly via slack or scheduling a 30min to 1hr video call. When you schedule a video call, please set up directly with the mentor the date and time when you are all available and the meeting link you will use.  
 
+### Mentors supporting on Slack:
+![Amri](https://github.com/WomenPlusPlus/.github/assets/54502020/14abb275-c840-48df-af74-f5bed9428d8b)
+**Amri Seifoddini, Zalando mentor**: Amri is currently an applied scientist in Zalando Zurich working on Size&Fit challenges. Prior to that he was a research engineer in a fashion-tech startup ( Meepl) in Zurich which was acquired by Zalando in 2020. Amri did his master studies at ETHZ in the field of computer science. He was born and lived in Iran until his bachelor studies. 
+
+Core competencies: AI / Machine Learning, Software Development, Full-stack development, Web-dev.
+
+![Untitled design (28)](https://github.com/WomenPlusPlus/.github/assets/54502020/97d14faf-e3da-438b-a9f2-90dcd72ffb36)
+**Nicolas Huart, Zalando mentor**: Senior Software Engineer at Zalando AG. He graduated from the ETH with a Master in Computer Science and a specialization in Visual Computing. He has been working at Zalando for 3 years, where he has found the opportunity to strenghten his knowledge in Computer Graphics and Frontend development by working on a project, which lets customers visualizing in 3D the size and fit of clothes on their own body shape.
+
+Core competencies: Frontend development and Computer Graphics.
+
+![Dorina Calcaura](https://github.com/WomenPlusPlus/.github/assets/54502020/f47eadff-23c1-4ae9-a280-aaa02de718fd)
+**Dorina Calcura**: UX & UI designer with over 6 years experience in the field. She started as an artist in high school, embraced engineering for her studies, flirted with marketing, and stumbled upon design. She then refined her skills in human-centered design by pursuing a master's degree in Service Systems Design, and has been on this thrilling journey ever since. For four years, she specialized in crafting healthcare product journeys, diving deep into the patient experience and ecosystem. Finance and e-commerce came next, where she used problem-based approach to recreate digital experiences, balancing both users and business needs. Dorina is a relentless learner, always keeping up with design trends and technology. On weekends, you'll find her either strategizing over board games, drawing illustrations or exploring new hiking pathways. 
+
+Core competencies: UX, UI, Design Thinking.
+Times available on slack: Pretty flexible on Tuestday - Thursday during day time. In the evenings after 8 PM 
+
+![Untitled design (31)](https://github.com/WomenPlusPlus/.github/assets/54502020/6caa7c21-32a4-4c40-8c83-27089cde9550)
+**Beatrice Neacsu**:Beatrice is a UX/Product Designer currently contributing with her skills to making the internet a safer place. She works at Detectify, a cybersecurity company with offices in Stockholm and Boston. She holds a master degree in Digital Design and has a background in communication and customer support for SaaS. She started her journey in design three years ago, when she decided to switch careers and went back to school to learn UX design. 
+
+When she wrapped up her studies, she applied to participate in the first edition of deploy(Impact) in 2021. The experience was a lot more than what she expected - she got to be part of a cross-functional, collaborative and super motivated team and together, they shaped a solution meant to help vulnerable people find the support they needed. She is still in contact with the NGO she worked with during deploy(Impact) and now, and joined the second edition as a team satellite. Her motivation this time is to give back the support and knowledge she received in a moment that was so important in her career, this time as an UX/UI design mentor.  
+
+![Untitled design (39)](https://github.com/WomenPlusPlus/.github/assets/54502020/857f9c54-a792-4865-b992-4fe5d02eb337)
+**Simo Paraschi** works as a digital Product Designer. She holds 2 Masters, one in Digital Design and one in Business Management, and has the ability to end up living in opposite corners of the globe. She has a good dose of geek and is continuously learning and exploring topics at the intersection of product, design and tech.
+
+She’s been on a journey to discover how to use design & tech for social change and was part of the first edition of deploy(impact) as a participant in 2021 and as a team satellite in 2022. This year she joins to support participants throughout the program as an UX/UI Mentor. 
+
+![4](https://github.com/WomenPlusPlus/.github/assets/54502020/eea131f4-2502-4a4c-b393-ada5c696ba7d)
+**Yee Ling Gröschel**: Professionally, Yee Ling started her career in technology consulting for financial services, primarily focused on generating insights for reporting and visualizing structured data analytics. 10 years ago, she transitioned into the reinsurance industry, gaining valuable professional experience. Over the past five years, She has leveraged her expertise to develop business value propositions through data-driven risk insights and foster partnerships and co-creations, including platform business models that are fundamentally transforming the reinsurance industry. In her personal life, she is also a mother of two young boys and hold a keen interest in educational methodologies.
+
+Core competencies: Team Coaching, Reinsurance, Project Management, Commercialising data-driven insights.
+Times available on slack: "Mon: 09:00 - 15:00, Weekends: 09:00 - 20:00 "
+
+![5](https://github.com/WomenPlusPlus/.github/assets/54502020/60cc0168-33f4-4e9a-8125-849aa5a03b51)
+**Rob Marshall**: Seasoned PM with 15+ years experience leading teams to succeed. Having lived in five cities on two different continents and endeavored on three career paths, the transferable skill set attained and applied on this journey is broad and has been acquired in various fields. His most recent projects were focused in the areas of software development, tech project management and data privacy. Strong business acumen, communication, six spoken languages, and interest in learning new skills have been my special keys to completing even the most challenging projects within timeframe and budget. In his free time, he loves learning, reading, teaching, and writing. He is a published writer currently working on his second book on tolerance and diversity. How does he unwind? Long walks in the mountains of canton Valais, where he lives and works since August, 2022. He is very excited to contribute and add as much value as he can to this wonderful project!:)
+
+Core competencies:Tech Project Management, Software Development.
+Times available on slack: Most weekday evenings after 6pm.
+
+![wioletta](https://github.com/WomenPlusPlus/.github/assets/54502020/55d84bbf-4fa7-4480-91ff-3d4a2d96188e)
+**Wioletta Kozlowska**: Medical Physics Scientist with a Biomedical Engineering background and 10+ years of research and engineering experience. As a CERN alumni that moved to the start-up world, she is working to bridge the gaps between pure science and industry applications. Broad experience in research, technical writing, data analysis, defining requirements and milestones, applications and software integration. Currently transitioning towards knowledge transfer and project management area. In her free time, she is devoted to climbing/skiing mountain peaks, reaching far and near destinations, and embracing nature through photography. 
+
+Core competencies: Data Science, Modelling and Optimization, Research, Technical Writing, Project Management 
+Times available on slack: Mon- Fri 14-20.
+
+**Satu Iho**: with 12+ years of experience in various kinds of technology and data management projects from both consulting and and end-user perspective. Satu  recently completed a PhD in Information Systems at the University of Lausanne and she is also a big fan of applying cognitive science in organisational contexts. Apart from that, she likes to spend time in the mountains, trail running in the summer and skiing in the winter. She can’t wait to work with you all on these exciting projects!
+
+Core competencies: Project Management, data management, data science.
+Times available on slack: Any time! Approx. 8h/week.
+
+![Untitled design (31)](https://github.com/WomenPlusPlus/.github/assets/54502020/3791fb86-2a7f-49d4-99cc-6dfbae804cf7)
+**Katerina Galata**: Chemical engineer who transitioned to Data Science. She has just finished her PhD at ETH in Polymer Physics and Materials' Modeling. She is a big fan of lifelong learning and particularly interested in the development of efficient algorithms and creative solutions for complex problems. Other than that, she likes to play Beach Volleyball, dance Lindy Hop and surf! 
+
+Core competencies: Data Science, Modelling and Algorithm Optimization.
+
+![3](https://github.com/WomenPlusPlus/.github/assets/54502020/12d15542-ae2b-4389-ab3d-e725a97b3bb8)
+**Helena Pinto**: A finance professional with an engineering background. Her expertise lies in data organisation and financial specialisation. She has successfully implemented systems to optimise workflows and manage risk. An artist at soul, in 2022 she co-founded the Art & Vogue Project which aims to foster people´s natural creativity through a range of artistic activities such as painting or yoga in exclusive venues in both Switzerland and Spain. She does both private events and corporate team buildings ranging from small to larger groups. Fan of the serie Friends, Artist Keith Haring and the books Aldous Huxley Brave - New world, George Orwell- 1984.
+
+Core competencies: Project Management, Business Organization, Leadership, Business Development, Team building
+Times available on slack: Tuesday: 10:00-16:00, Thursday: 10:00-16:00 / Flexible time on weekends.
+
 ## 3/3 Mentoring 1 assigned team from project kick-off to project pitch.
 
 This year this is a new modality! 1 mentor will be assigned to 1 team to follow their progress throughout the 6 sprints. The mentor and team can decide the way they can follow up throughout the 6 weeks. For example, setting up recurrent sprint reviews after the team has planned their sprint and they might have open questions. It is up to the mentor to offer in-depth technical support or simply guide participants to the right support, for example, additional resources, other mentors, the women++ team, etc. 
@@ -425,7 +486,59 @@ This year this is a new modality! 1 mentor will be assigned to 1 team to follow 
 Note: This mentorship modality doesn't demand supporting teams hands-on in all areas of product development, but to advise teams throughout their process (sharing their experience). The teams will be the ones doing the hands-on development, mentors can support them with feedback, giving them the right guidance into the next steps, and solving specific blockages during their progress in the 6 weeks. 
 ## Mentors at deploy(impact) 2023
 
-**Note: **women++ mentors will be released on Saturday, Sep 23.
+### Mentors assigned to a team in 2023:
+![8](https://github.com/WomenPlusPlus/.github/assets/54502020/2ff56a25-3432-413b-b96d-78928fea8fc3)
+**Tanja Grieshaber, Capgemini mentor**: Highly motivated and open-minded consultant who is driven to tackle transformational challenges. Goal-oriented to use data analysis, tech, and project management skills to approach business transformations of the technology-powered challenges. Team player focused on adaptability and resilience. Aiming to enhance skills in balancing business and technology expertise. Always eager and ambitious to seek out new challenges and learning opportunities. 
+
+Tanya can provide hands-on experience in client and Project Management. Core competencies include: Agile Transformation, IT (e.g., CMS) implementation & Migration, Process Mining, Stakeholder Management, IT project Management, Design Thinking
+
+![11](https://github.com/WomenPlusPlus/.github/assets/54502020/daeca011-4a77-4022-9e49-fc42ce7fb0c0)
+**Philipp Lichtenberg, Capgemini mentor**: Philipp Lichtenberg started his career as a business development manager at American World Services in Washington, DC. After a sports management MBA, consulting projects followed at Tesla and a Swisscom venture. Since 2021, Philipp Lichtenberg has been a Life Sciences Business Development at Capgemini based in Basel. He enjoys running and spending time with his children on sports pitches.
+
+Core competencies: Business Development, Marketing, Strategic Partnerships, Go-to-market strategies and Teaching.
+
+![17](https://github.com/WomenPlusPlus/.github/assets/54502020/b41fcdfb-41a1-4d3c-8b93-2d5777d02641)
+**Amélie SALIN, Capgemini mentor**: Multicultural profile with extensive experience leading operations and digital transformation programs in the areas of Sales, CRM (Salesforce), Customer Services and Support across diverse cultures and geographies. 
+She is strongly delivery driven, highly adaptable and fast-learner in new environments, thriving for efficiency through processes and applications. Very business oriented, enhancing customer experience in line with their business strategy is what fuels me at work.
+Amélie specifically enjoy working in teams, engaging people and building trust. "I love fostering cultural diversity beyond boundaries, bringing people together for a common and successful goal".
+
+Core competencies: Digital Transformation in complex environments, Agile Project Management, Stakeholder Management,  Team Cohesion,  Salesforce platform, Multiculturalism and Diversity.
+
+![13](https://github.com/WomenPlusPlus/.github/assets/54502020/42e419b4-38c3-4724-88d4-b1f29af0c4d7)
+**Medhy	Delecourt, Capgemini mentor**: After 10 years spent in the french army especially in the mountains Commandos Troop, Medhy	decided to return in the civilian activity in the Tech Business. Since 2016, he develops and maintains strong relationships with big companies in order to support them for their business and digital journey. 
+
+Core competencies: Business development, team management, project management, leadership.
+
+![12](https://github.com/WomenPlusPlus/.github/assets/54502020/1d59670c-8d9c-46d0-8692-9160d496f80a)
+**Myriam Eisenmann, Capgemini mentor**: Passionate Medtech Account Executive with a knack for driving sales growth through strategic client partnerships. Leveraging years of industry expertise to deliver innovative solutions. Committed working mom of three, finding balance in the dynamic world of sales and family life. 🚀👩‍💼👨‍👩‍👧‍👦 #MedtechSales #WorkLifeBalance. 
+
+Core competencies: Sales Strategy, Client Relationship Management, MedTech Industry passionate, working mother life balance expertise.
+
+![10](https://github.com/WomenPlusPlus/.github/assets/54502020/c2639961-084d-41a3-a6fd-9c795fda671b)
+**Philip Egger, Capgemini mentor**: Mathematician and former neuroscience researcher from academia, now leveraging data science to enable pharmaceutical R&D efforts to tackle the challenges of tomorrow. 
+
+Core competencies: Data science, life science
+
+![15](https://github.com/WomenPlusPlus/.github/assets/54502020/4aa01934-8ed5-434a-8175-3613b923377d)
+**Lily Alemany, Capgemini mentor**: An English/Finnish/Catalan/Swiss cultural mix, contributing to the men-lead tech industry to become diverse, inclusive, and with higher women-leading positions. In her free time, Lily likes to do spinning, pilates, lagree and boxing.
+
+Core competencies: Data science (Python) and BI (Tableau, Looker, Power BI, BOARD) consultant, Product Owner and Scrum Master, project manager, team builder, business value creator.
+
+![14](https://github.com/WomenPlusPlus/.github/assets/54502020/37ca0fc0-bc3a-4a4a-89b1-98d6c9a32481)
+**Elena Alarcon, Capgemini mentor**: Pharmacist with a master's degree in the pharmaceutical industry. Elena came from Spain almost two years ago to work at Capgemini for the pharmaceutical industry in Switzerland and her specialty is Quality Assurance; She helps her clients to deliver advanced therapies to patients. She loves combining her technical profile with networking, being involved in different professional associations or representing women in the pharmaceutical industry. She honestly believes in the importance of networks of women helping each other to grow together and continue to contribute positively to the progress of professional equality. 
+
+Core competencies: Pharmaceutical and Biopharmaceutical Industry, Quality Assurance, Good Manufacturing Practices and Good Documentation Practices, Advance therapies,  ERP - SAP, Veeva, Trackwise.
+
+![9](https://github.com/WomenPlusPlus/.github/assets/54502020/91b80aba-31bf-4cf2-b08a-490d683062b0)
+**Rumyana Yankova, Capgemini mentor**: Having studied both engineering (Bachelor's) and Management (Master's), she is passionate about bridging the gap between humans and IT. Highly interested in all three pillars of sustainability, she enjoy her role as a Salesforce Net Zero Cloud expert and business analyst, as it helps her to have a positive impact and guide companies along their sustainability journey.
+
+Core competencies: Business Analysis, Requirement Gathering, Salesforce, Sustainability.
+
+![4](https://github.com/WomenPlusPlus/.github/assets/54502020/eea131f4-2502-4a4c-b393-ada5c696ba7d)
+**Yee Ling Gröschel**: Professionally, Yee Ling started her career in technology consulting for financial services, primarily focused on generating insights for reporting and visualizing structured data analytics. 10 years ago, she transitioned into the reinsurance industry, gaining valuable professional experience. Over the past five years, She has leveraged her expertise to develop business value propositions through data-driven risk insights and foster partnerships and co-creations, including platform business models that are fundamentally transforming the reinsurance industry. In her personal life, she is also a mother of two young boys and hold a keen interest in educational methodologies.
+
+Core competencies: Team Coaching, Reinsurance, Project Management, Commercialising data-driven insights.
+
 
 #  ⛏️ Tools at deploy(impact)
 
