@@ -283,40 +283,102 @@ One Satellite will be assigned to your team from the start until the end of the 
 * They will support your team as the communication link between your team and women++.
 * They will provide feedback after every retrospective. See more on the [Retrospective's page](https://github.com/WomenPlusPlus/.github/wiki/Participants#-sprint-retrospective-and-feedback-flow)
 
-**Note: **Team satellites will be released on Saturday, Sep 23.
+### Team Satellites SHIFT
+
+**Lilian Nasser**
+![38](https://github.com/WomenPlusPlus/.github/assets/54502020/f578fedb-9c9e-4b8e-ac22-b4febd2aabe5)
+ Lilian is embarking on exciting career shift from her role as an Interior Architect to a UX/Product Designer. Despite the shared emphasis on user experience and aesthetics in both fields, she is now immersing herself in the digital world, exploring how people interact with products, especially in an era where technology plays a significant role in our lives. Having relocated to Switzerland a year ago, Lilian is eagerly anticipating the challenges and opportunities this new chapter will bring.
+
+Lilian has an enduring passion for creating accessible, pretty, and functional solutions, it simply adds a sense of purpose to her life. She is excited to join deploy(impact) team working on a program for social good in the tech world because she believes in the transformative power of technology to make a positive impact on society.
+
+**Amrita Roy Choudhury**
+![40](https://github.com/WomenPlusPlus/.github/assets/54502020/65354dfc-3efe-4c5c-a419-1619920e115f)
+Amrita is an applied scientist with a passion for integrating biology and data to advance precision therapy. She was leading biomarker discovery projects for biopharma clients. Recently, Amrita has relocated to Switzerland and is eagerly seeking interesting and challenging opportunities.
+
+Amrita is excited to support the deploy(impact) program, as it presents a great opportunity for her to deepen her knowledge in product development and data science. Also the fact that the projects have a social impact aligns well with her values. 
+
+**Sebastien Rubinstein**
+![39](https://github.com/WomenPlusPlus/.github/assets/54502020/0c3974e2-b2f1-481f-a8cd-41072e0ee884)
+Sebastien has been working for 20 years in the semiconductor industry, where he held different roles in sales operations and project management. Being very passionate about project management, he decided to get back to studies to get his PMP and Scrum Master certifications, and now seeks opportunities to keep growing his expertise in this profession.
+
+Sebastien is very excited to have the opportunity to be part of deploy(impact) to support the team to reach their project objectives while growing his experience in Agile projects. He is thrilled about the idea of learning more about Data Science, while helping a social cause.
+
+**Claudia Annoni**
+![Anoni](https://github.com/WomenPlusPlus/.github/assets/54502020/29d8f7d0-4df6-4ad5-9dac-cf68da90fc78)
+Claudia has 8 years of experience in the statistical field, especially in time series analysis and sample design and estimation. Since she relocated to Switzerland, decided to look after her family. Last year decided to upskill with a Bootcamp in Data Science and will start in October a 4-month job as Assistant Underwriter in a Reinsurance company in Zurich.
+
+Claudia is excited to be part of this year’s deploy(impact) project and thinks it is a win-win situation. She will help her team to achieve their objectives for the delivery of their project while observing an application of data science in an actual initiative for social good and  learning about Agile methodology.
+
+**Helena Kiurusalmi**
+![Helena](https://github.com/WomenPlusPlus/.github/assets/54502020/a01497a8-8af9-4232-888b-d110221e4678)
+
+
+
+### Team Satellites KPI App 
+**Terri Hiu Lam Tse**
+![Terri Hiu Lam Tse](https://github.com/WomenPlusPlus/.github/assets/54502020/ea11e317-30f9-4cd9-ba3e-b1172f99a0dc)
+Terri spent over four years in banking, optimizing processes as a Credit Advisor. Drawn to tech, she trained in web development at Le Wagon Lausanne. As she pivots careers, she's hoping to merge her banking experience with her new tech skills as a junior backend web developer, always keen to learn more.
+
+Through the deploy(impact) program, Terri hopes to acquire a bird’s eye view of the product development process and utilize such knowledge in her support of the teams. She relishes this opportunity to not only support its social cause but also to deepen her knowledge.
+
+**Maria Giakoumelou**
+![36](https://github.com/WomenPlusPlus/.github/assets/54502020/24787f41-7123-4f82-bab1-b1206d053f79)
+Maria is a Food Industry Engineer and holds a Master’s degree in Quality Management and another one in Agricultural Economics. She loves cross-functional projects, has an entrepreneurial spirit, and is always inspired by #tech.
+
+Maria was a team satellite in last year’s edition of deploy(impact), managing with her team to reach one of the top places. She strongly believes that different backgrounds, experiences, ages, and opinions can lead to powerful teams and considers #agilemethodology as the key to appropriate results. Maria is excited about being part of the women++ team and supporting initiatives for Social Good.
+
+**Mihaela Brankova**
+![Untitled design (40)](https://github.com/WomenPlusPlus/.github/assets/54502020/18d2da77-1250-4712-ac7a-1c34b8bdde32)
+Mihaela is a Data Analyst at a Google Cloud Partner company that empowers businesses on their way to digital transformation. She developed her interest in data and spatial analysis during her previous experience as a Project manager for urban and sustainability projects. She has been actively working on her data science and programming skills over the last 3 years while switching careers and moving to Zurich.
+
+Mihaela enjoys working with experts from different fields and considers this diversity key to creating well-rounded project solutions. She finds that having a social impact makes the deploy(impact) projects even more meaningful. She looks forward to learning more about Data Science projects, and the Agile methodology by helping keep the project stay on track as a Team Satellite.
+
+**Mushfika (Misha) Ahmad**
+![37](https://github.com/WomenPlusPlus/.github/assets/54502020/bfa17f39-2093-4852-97e8-78349b105ade)
+Misha works as a clinical trial manager in global clinical operations in the biotech/pharma industry to investigate potential new therapies to complex diseases with the hope of improving patient lives. She coordinates with collaborators and vendors to oversee the successful implementation and execution of clinical trials whilst ensuring high data quality and timely deliverables in all aspects of the trial.
+
+Misha is excited to be a part of this year’s deploy(impact) and support the team to achieve their goals while also learning more about data science from the talented individuals in the team and in the program. 
+
+
+**Heba Hussein**
+![Untitled design (41)](https://github.com/WomenPlusPlus/.github/assets/54502020/83334dbd-b065-4a3d-977f-f320af23e852)
+Heba has a professional background in Data Science and Software Engineering, and she is currently doing her Master's in Physics at the University of Zurich. She enjoys using her Computer Science skills to solve problems and collaborate with talented people from different backgrounds.
+
+After participating in deploy(impact) in 2021 as a participant and in 2022 as a team satellite, she wanted to relive the experience and help make it as enjoyable and fruitful to this year's participants! She is supporting all satellites to improve their experience as satellites.
+
 
 ## 3. women++ tech leads
 ![Silvia](https://github.com/WomenPlusPlus/.github/assets/54502020/1aa3f46b-490e-4c88-ba3b-339c70dc4eda)
-Silvia is the data tech lead for KPI App project. Silvia holds a PhD in Physics and a Masters Degree in Nuclear Physics. She currently works as a Quat Developer. 
+**Silvia** is the data tech lead for KPI App project. Silvia holds a PhD in Physics and a Masters Degree in Nuclear Physics. She currently works as a Quat Developer. 
 
 ![Sakit](https://github.com/WomenPlusPlus/.github/assets/54502020/c6ab721a-22d5-457e-97a5-b89edf5200ed)
-Sakit is the software tech lead for KPI App project. Over the years Sakit has gained the ability to work closely with development and product teams, to communicate requirements and progress to technical and non-technical team members. His topics of expertise: java and java framework, c, c++, and python. Software development life cycles, data structures, and algorithms, documenting the building process for maintenance and upgrades, coding automated tests, design, test, and develop software to meet user needs. 
+**Sakit** is the software tech lead for KPI App project. Over the years Sakit has gained the ability to work closely with development and product teams, to communicate requirements and progress to technical and non-technical team members. His topics of expertise: java and java framework, c, c++, and python. Software development life cycles, data structures, and algorithms, documenting the building process for maintenance and upgrades, coding automated tests, design, test, and develop software to meet user needs. 
 
 ![Giulia](https://github.com/WomenPlusPlus/.github/assets/54502020/8d42d65b-9d01-41b9-aca5-bcb6d0fb7977)
-Giulia is the data tech lead for SHIFT project. Silvia holds a PhD in Physics and she currently works as a data scientist in industry. Ask her about any topics related to data science, NLP, Machine Learning, phython, R, SQL.
+**Giulia** is the data tech lead for SHIFT project. Silvia holds a PhD in Physics and she currently works as a data scientist in industry. Ask her about any topics related to data science, NLP, Machine Learning, phython, R, SQL.
 
 ![Ilgun](https://github.com/WomenPlusPlus/.github/assets/54502020/ca47beac-5928-4542-b854-acaa1881f97d)
-Ilgun is the software tech lead for SHIFT project. He is a seasoned engineering leader with 10+ years of team building and Agile software development experience in the technology sector. Reach out to him if you have questions or need advice in the following technical topics: engineering management, research and development, software architecture, Agile software development, and cloud computing. Also: effective communication skills, interpersonal skills, technical acumen, recruitment, team building, and complex problem-solving to support efficiency and maximum returns. 
+**Ilgun** is the software tech lead for SHIFT project. He is a seasoned engineering leader with 10+ years of team building and Agile software development experience in the technology sector. Reach out to him if you have questions or need advice in the following technical topics: engineering management, research and development, software architecture, Agile software development, and cloud computing. Also: effective communication skills, interpersonal skills, technical acumen, recruitment, team building, and complex problem-solving to support efficiency and maximum returns. 
 
 
 
 ## 4. women++ program support
-![Giada](https://github.com/WomenPlusPlus/.github/assets/54502020/b98b872a-a3d4-4dfa-b797-39748212d0dc)
-Giada Fallo, a computer scientist who joined women++ after participating in deploy(impact) 2021 to help improve the participants' experience for future editions. She is supporting the program as a program manager and tech architect.
+![Giada](https://github.com/WomenPlusPlus/.github/assets/54502020/a934ed1c-9637-49c3-a18b-103a81c0d083)
+**Giada Fallo**, a computer scientist who joined women++ after participating in deploy(impact) 2021 to help improve the participants' experience for future editions. She is supporting the program as a program manager and tech architect.
 
 Giada's ability to understand technical problems, organize teams and work together to find the best solution while getting the best out of each team member, is a rare skill-set that we value and cherish. On the personal side, Giada is a curious, friendly, and sunny person with a flair for a healthy lifestyle who strongly believes diversity is what drives projects beyond what we think is possible.
 
 ![Chris](https://github.com/WomenPlusPlus/.github/assets/54502020/11949c1b-f413-44e7-816a-d8a482742c36)
-Chris Gwilliams, a computer scientist with a special interest in sensors, wearables, open source and the Internet of Things, has been a women++ board member since 2019. Since 2021 supports women++'s latest initiative "deploy(impact)" as the program's architect. He currently works as a Customer Solution Architect at Supabase and is happy to help teams with technical questions.
+**Chris Gwilliams**, a computer scientist with a special interest in sensors, wearables, open source and the Internet of Things, has been a women++ board member since 2019. Since 2021 supports women++'s latest initiative "deploy(impact)" as the program's architect. He currently works as a Customer Solution Architect at Supabase and is happy to help teams with technical questions.
 
 ![Luisa](https://github.com/WomenPlusPlus/.github/assets/54502020/3897ceba-29ff-4a87-a621-cf8c52dcc94e)
-Luisa Contreras is the program's project manager connecting all stakeholders together. Ask her if you have any questions about the program or if your project team is going through any changes and you need support! 
+**Luisa Contreras** is the program's project manager connecting all stakeholders together. Ask her if you have any questions about the program or if your project team is going through any changes and you need support! 
 
 ![Matt](https://github.com/WomenPlusPlus/.github/assets/54502020/6b50bad4-0c03-4e43-b195-f95711790ac0)
-Mathias Keller is women++'s advisor for the past 5 years. Besides his active involved in deploy(impact) 2023 as one of the product owners for the project SHIFT, Mathias Keller's strenghts are in communication, project management, leadership, project implementation, coaching, recruiting and human resources. Reach out to him if you wish to learn or answer questions on any of these topics.  
+**Mathias Keller** is women++'s advisor for the past 5 years. Besides his active involved in deploy(impact) 2023 as one of the product owners for the project SHIFT, Mathias Keller's strenghts are in communication, project management, leadership, project implementation, coaching, recruiting and human resources. Reach out to him if you wish to learn or answer questions on any of these topics.  
 
 ![Betty](https://github.com/WomenPlusPlus/.github/assets/54502020/cfbf31aa-5e92-42a1-b68d-002c1e0b3d56)
-Betty is part of the women++ team supporting specifically deploy(impact)'s program. A Communications & Advocacy/Events Project Management professional with over 7 years of experience and extensive knowledge in the areas of capacity building, partnerships development, communications, stakeholder relations, and event management. Reach out if you are interested in any of these topics.
+**Betty Otieno** is part of the women++ team supporting specifically deploy(impact)'s program. A Communications & Advocacy/Events Project Management professional with over 7 years of experience and extensive knowledge in the areas of capacity building, partnerships development, communications, stakeholder relations, and event management. Reach out if you are interested in any of these topics.
 
 ## 5. The role of the mentors
 Mentors help participants with their projects on a weekly basis, bringing expertise particularly relevant to the process of an agile tech development project within their own areas of expertise. These competencies include the following roles assigned to participants, but needn't be limited to:
