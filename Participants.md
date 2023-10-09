@@ -377,7 +377,7 @@ Giada's ability to understand technical problems, organize teams and work togeth
 **Luisa Contreras** is the program's project manager connecting all stakeholders together. Ask her if you have any questions about the program or if your project team is going through any changes and you need support! 
 
 ![Matt](https://github.com/WomenPlusPlus/.github/assets/54502020/6b50bad4-0c03-4e43-b195-f95711790ac0)
-**Mathias Keller** is women++'s advisor for the past 5 years. Besides his active involved in deploy(impact) 2023 as one of the product owners for the project SHIFT, Mathias Keller's strenghts are in communication, project management, leadership, project implementation, coaching, recruiting and human resources. Reach out to him if you wish to learn or answer questions on any of these topics.  
+**Mathias Keller** is women++'s advisor for the past 5 years. Besides his active involved in deploy(impact) 2023 as one of the [product owner for the project SHIFT](https://github.com/WomenPlusPlus/.github/wiki/Projects-&-POs), Mathias Keller's strenghts are in communication, project management, leadership, project implementation, coaching, recruiting and human resources. Reach out to him if you wish to learn or answer questions on any of these topics.  
 
 ![Betty](https://github.com/WomenPlusPlus/.github/assets/54502020/cfbf31aa-5e92-42a1-b68d-002c1e0b3d56)
 **Betty Otieno** is part of the women++ team supporting specifically deploy(impact)'s program. A Communications & Advocacy/Events Project Management professional with over 7 years of experience and extensive knowledge in the areas of capacity building, partnerships development, communications, stakeholder relations, and event management. Reach out if you are interested in any of these topics.
