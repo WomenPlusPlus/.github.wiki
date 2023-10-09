@@ -418,6 +418,67 @@ The different topics/slack channels available to request support:
 
 **IMPORTANT!** Availability to meet with a mentor: you filled in the form above to request support and shared it via the relevant slack channel. Once a mentor offers to help, you can agree with the mentor directly about the best way to follow up. It can be directly via slack or scheduling a 30min to 1hr video call. When you schedule a video call, please set up directly with the mentor the date and time when you are all available and the meeting link you will use.  
 
+## 3/3 Mentoring 1 assigned team from project kick-off to project pitch.
+
+This year this is a new modality! 1 mentor will be assigned to 1 team to follow their progress throughout the 6 sprints. The mentor and team can decide the way they can follow up throughout the 6 weeks. For example, setting up recurrent sprint reviews after the team has planned their sprint and they might have open questions. It is up to the mentor to offer in-depth technical support or simply guide participants to the right support, for example, additional resources, other mentors, the women++ team, etc. 
+
+Note: This mentorship modality doesn't demand supporting teams hands-on in all areas of product development, but to advise teams throughout their process (sharing their experience). The teams will be the ones doing the hands-on development, mentors can support them with feedback, giving them the right guidance into the next steps, and solving specific blockages during their progress in the 6 weeks. 
+
+## Mentors at deploy(impact) 2023
+
+### Mentors assigned to a team:
+![8](https://github.com/WomenPlusPlus/.github/assets/54502020/2ff56a25-3432-413b-b96d-78928fea8fc3)
+**Tanja Grieshaber, Capgemini mentor**: Highly motivated and open-minded consultant who is driven to tackle transformational challenges. Goal-oriented to use data analysis, tech, and project management skills to approach business transformations of the technology-powered challenges. Team player focused on adaptability and resilience. Aiming to enhance skills in balancing business and technology expertise. Always eager and ambitious to seek out new challenges and learning opportunities. 
+
+Tanya can provide hands-on experience in client and Project Management. Core competencies include: Agile Transformation, IT (e.g., CMS) implementation & Migration, Process Mining, Stakeholder Management, IT project Management, Design Thinking
+
+![11](https://github.com/WomenPlusPlus/.github/assets/54502020/daeca011-4a77-4022-9e49-fc42ce7fb0c0)
+**Philipp Lichtenberg, Capgemini mentor**: Philipp Lichtenberg started his career as a business development manager at American World Services in Washington, DC. After a sports management MBA, consulting projects followed at Tesla and a Swisscom venture. Since 2021, Philipp Lichtenberg has been a Life Sciences Business Development at Capgemini based in Basel. He enjoys running and spending time with his children on sports pitches.
+
+Core competencies: Business Development, Marketing, Strategic Partnerships, Go-to-market strategies and Teaching.
+
+![17](https://github.com/WomenPlusPlus/.github/assets/54502020/b41fcdfb-41a1-4d3c-8b93-2d5777d02641)
+**Amélie SALIN, Capgemini mentor**: Multicultural profile with extensive experience leading operations and digital transformation programs in the areas of Sales, CRM (Salesforce), Customer Services and Support across diverse cultures and geographies. 
+She is strongly delivery driven, highly adaptable and fast-learner in new environments, thriving for efficiency through processes and applications. Very business oriented, enhancing customer experience in line with their business strategy is what fuels me at work.
+Amélie specifically enjoy working in teams, engaging people and building trust. "I love fostering cultural diversity beyond boundaries, bringing people together for a common and successful goal".
+
+Core competencies: Digital Transformation in complex environments, Agile Project Management, Stakeholder Management,  Team Cohesion,  Salesforce platform, Multiculturalism and Diversity.
+
+![13](https://github.com/WomenPlusPlus/.github/assets/54502020/42e419b4-38c3-4724-88d4-b1f29af0c4d7)
+**Medhy	Delecourt, Capgemini mentor**: After 10 years spent in the french army especially in the mountains Commandos Troop, Medhy	decided to return in the civilian activity in the Tech Business. Since 2016, he develops and maintains strong relationships with big companies in order to support them for their business and digital journey. 
+
+Core competencies: Business development, team management, project management, leadership.
+
+![12](https://github.com/WomenPlusPlus/.github/assets/54502020/1d59670c-8d9c-46d0-8692-9160d496f80a)
+**Myriam Eisenmann, Capgemini mentor**: Passionate Medtech Account Executive with a knack for driving sales growth through strategic client partnerships. Leveraging years of industry expertise to deliver innovative solutions. Committed working mom of three, finding balance in the dynamic world of sales and family life. 🚀👩‍💼👨‍👩‍👧‍👦 #MedtechSales #WorkLifeBalance. 
+
+Core competencies: Sales Strategy, Client Relationship Management, MedTech Industry passionate, working mother life balance expertise.
+
+![10](https://github.com/WomenPlusPlus/.github/assets/54502020/c2639961-084d-41a3-a6fd-9c795fda671b)
+**Philip Egger, Capgemini mentor**: Mathematician and former neuroscience researcher from academia, now leveraging data science to enable pharmaceutical R&D efforts to tackle the challenges of tomorrow. 
+
+Core competencies: Data science, life science
+
+![15](https://github.com/WomenPlusPlus/.github/assets/54502020/4aa01934-8ed5-434a-8175-3613b923377d)
+**Lily Alemany, Capgemini mentor**: An English/Finnish/Catalan/Swiss cultural mix, contributing to the men-lead tech industry to become diverse, inclusive, and with higher women-leading positions. In her free time, Lily likes to do spinning, pilates, lagree and boxing.
+
+Core competencies: Data science (Python) and BI (Tableau, Looker, Power BI, BOARD) consultant, Product Owner and Scrum Master, project manager, team builder, business value creator.
+
+![14](https://github.com/WomenPlusPlus/.github/assets/54502020/37ca0fc0-bc3a-4a4a-89b1-98d6c9a32481)
+**Elena Alarcon, Capgemini mentor**: Pharmacist with a master's degree in the pharmaceutical industry. Elena came from Spain almost two years ago to work at Capgemini for the pharmaceutical industry in Switzerland and her specialty is Quality Assurance; She helps her clients to deliver advanced therapies to patients. She loves combining her technical profile with networking, being involved in different professional associations or representing women in the pharmaceutical industry. She honestly believes in the importance of networks of women helping each other to grow together and continue to contribute positively to the progress of professional equality. 
+
+Core competencies: Pharmaceutical and Biopharmaceutical Industry, Quality Assurance, Good Manufacturing Practices and Good Documentation Practices, Advance therapies,  ERP - SAP, Veeva, Trackwise.
+
+![9](https://github.com/WomenPlusPlus/.github/assets/54502020/91b80aba-31bf-4cf2-b08a-490d683062b0)
+**Rumyana Yankova, Capgemini mentor**: Having studied both engineering (Bachelor's) and Management (Master's), she is passionate about bridging the gap between humans and IT. Highly interested in all three pillars of sustainability, she enjoy her role as a Salesforce Net Zero Cloud expert and business analyst, as it helps her to have a positive impact and guide companies along their sustainability journey.
+
+Core competencies: Business Analysis, Requirement Gathering, Salesforce, Sustainability.
+
+![4](https://github.com/WomenPlusPlus/.github/assets/54502020/eea131f4-2502-4a4c-b393-ada5c696ba7d)
+**Yee Ling Gröschel**: Professionally, Yee Ling started her career in technology consulting for financial services, primarily focused on generating insights for reporting and visualizing structured data analytics. 10 years ago, she transitioned into the reinsurance industry, gaining valuable professional experience. Over the past five years, She has leveraged her expertise to develop business value propositions through data-driven risk insights and foster partnerships and co-creations, including platform business models that are fundamentally transforming the reinsurance industry. In her personal life, she is also a mother of two young boys and hold a keen interest in educational methodologies.
+
+Core competencies: Team Coaching, Reinsurance, Project Management, Commercialising data-driven insights.
+
 ### Mentors supporting on Slack:
 ![Amri](https://github.com/WomenPlusPlus/.github/assets/54502020/14abb275-c840-48df-af74-f5bed9428d8b)
 **Amri Seifoddini, Zalando mentor**: Amri is currently an applied scientist in Zalando Zurich working on Size&Fit challenges. Prior to that he was a research engineer in a fashion-tech startup ( Meepl) in Zurich which was acquired by Zalando in 2020. Amri did his master studies at ETHZ in the field of computer science. He was born and lived in Iran until his bachelor studies. 
@@ -479,66 +540,39 @@ Core competencies: Data Science, Modelling and Algorithm Optimization.
 Core competencies: Project Management, Business Organization, Leadership, Business Development, Team building
 Times available on slack: Tuesday: 10:00-16:00, Thursday: 10:00-16:00 / Flexible time on weekends.
 
-## 3/3 Mentoring 1 assigned team from project kick-off to project pitch.
+### Mentors holding a workshop:
+![Untitled design (31)](https://github.com/WomenPlusPlus/.github/assets/54502020/6caa7c21-32a4-4c40-8c83-27089cde9550)
+**Beatrice Neacsu**:Beatrice is a UX/Product Designer currently contributing with her skills to making the internet a safer place. She works at Detectify, a cybersecurity company with offices in Stockholm and Boston. She holds a master degree in Digital Design and has a background in communication and customer support for SaaS. She started her journey in design three years ago, when she decided to switch careers and went back to school to learn UX design. 
 
-This year this is a new modality! 1 mentor will be assigned to 1 team to follow their progress throughout the 6 sprints. The mentor and team can decide the way they can follow up throughout the 6 weeks. For example, setting up recurrent sprint reviews after the team has planned their sprint and they might have open questions. It is up to the mentor to offer in-depth technical support or simply guide participants to the right support, for example, additional resources, other mentors, the women++ team, etc. 
+When she wrapped up her studies, she applied to participate in the first edition of deploy(Impact) in 2021. The experience was a lot more than what she expected - she got to be part of a cross-functional, collaborative and super motivated team and together, they shaped a solution meant to help vulnerable people find the support they needed. She is still in contact with the NGO she worked with during deploy(Impact) and now, and joined the second edition as a team satellite. Her motivation this time is to give back the support and knowledge she received in a moment that was so important in her career, this time as an UX/UI design mentor.  
 
-Note: This mentorship modality doesn't demand supporting teams hands-on in all areas of product development, but to advise teams throughout their process (sharing their experience). The teams will be the ones doing the hands-on development, mentors can support them with feedback, giving them the right guidance into the next steps, and solving specific blockages during their progress in the 6 weeks. 
-## Mentors at deploy(impact) 2023
+Watch Beatrice's UX/UI research plan workshop [here](https://drive.google.com/drive/folders/1goTYx4Ivh5OGaaJg4fkEQJSkR67BR7w6?usp=drive_link)
 
-### Mentors assigned to a team in 2023:
-![8](https://github.com/WomenPlusPlus/.github/assets/54502020/2ff56a25-3432-413b-b96d-78928fea8fc3)
-**Tanja Grieshaber, Capgemini mentor**: Highly motivated and open-minded consultant who is driven to tackle transformational challenges. Goal-oriented to use data analysis, tech, and project management skills to approach business transformations of the technology-powered challenges. Team player focused on adaptability and resilience. Aiming to enhance skills in balancing business and technology expertise. Always eager and ambitious to seek out new challenges and learning opportunities. 
+![5](https://github.com/WomenPlusPlus/.github/assets/54502020/60cc0168-33f4-4e9a-8125-849aa5a03b51)
+**Rob Marshall**: Seasoned PM with 15+ years experience leading teams to succeed. Having lived in five cities on two different continents and endeavored on three career paths, the transferable skill set attained and applied on this journey is broad and has been acquired in various fields. His most recent projects were focused in the areas of software development, tech project management and data privacy. Strong business acumen, communication, six spoken languages, and interest in learning new skills have been my special keys to completing even the most challenging projects within timeframe and budget. In his free time, he loves learning, reading, teaching, and writing. He is a published writer currently working on his second book on tolerance and diversity. How does he unwind? Long walks in the mountains of canton Valais, where he lives and works since August, 2022. He is very excited to contribute and add as much value as he can to this wonderful project!:)
 
-Tanya can provide hands-on experience in client and Project Management. Core competencies include: Agile Transformation, IT (e.g., CMS) implementation & Migration, Process Mining, Stakeholder Management, IT project Management, Design Thinking
-
-![11](https://github.com/WomenPlusPlus/.github/assets/54502020/daeca011-4a77-4022-9e49-fc42ce7fb0c0)
-**Philipp Lichtenberg, Capgemini mentor**: Philipp Lichtenberg started his career as a business development manager at American World Services in Washington, DC. After a sports management MBA, consulting projects followed at Tesla and a Swisscom venture. Since 2021, Philipp Lichtenberg has been a Life Sciences Business Development at Capgemini based in Basel. He enjoys running and spending time with his children on sports pitches.
-
-Core competencies: Business Development, Marketing, Strategic Partnerships, Go-to-market strategies and Teaching.
-
-![17](https://github.com/WomenPlusPlus/.github/assets/54502020/b41fcdfb-41a1-4d3c-8b93-2d5777d02641)
-**Amélie SALIN, Capgemini mentor**: Multicultural profile with extensive experience leading operations and digital transformation programs in the areas of Sales, CRM (Salesforce), Customer Services and Support across diverse cultures and geographies. 
-She is strongly delivery driven, highly adaptable and fast-learner in new environments, thriving for efficiency through processes and applications. Very business oriented, enhancing customer experience in line with their business strategy is what fuels me at work.
-Amélie specifically enjoy working in teams, engaging people and building trust. "I love fostering cultural diversity beyond boundaries, bringing people together for a common and successful goal".
-
-Core competencies: Digital Transformation in complex environments, Agile Project Management, Stakeholder Management,  Team Cohesion,  Salesforce platform, Multiculturalism and Diversity.
-
-![13](https://github.com/WomenPlusPlus/.github/assets/54502020/42e419b4-38c3-4724-88d4-b1f29af0c4d7)
-**Medhy	Delecourt, Capgemini mentor**: After 10 years spent in the french army especially in the mountains Commandos Troop, Medhy	decided to return in the civilian activity in the Tech Business. Since 2016, he develops and maintains strong relationships with big companies in order to support them for their business and digital journey. 
-
-Core competencies: Business development, team management, project management, leadership.
-
-![12](https://github.com/WomenPlusPlus/.github/assets/54502020/1d59670c-8d9c-46d0-8692-9160d496f80a)
-**Myriam Eisenmann, Capgemini mentor**: Passionate Medtech Account Executive with a knack for driving sales growth through strategic client partnerships. Leveraging years of industry expertise to deliver innovative solutions. Committed working mom of three, finding balance in the dynamic world of sales and family life. 🚀👩‍💼👨‍👩‍👧‍👦 #MedtechSales #WorkLifeBalance. 
-
-Core competencies: Sales Strategy, Client Relationship Management, MedTech Industry passionate, working mother life balance expertise.
-
-![10](https://github.com/WomenPlusPlus/.github/assets/54502020/c2639961-084d-41a3-a6fd-9c795fda671b)
-**Philip Egger, Capgemini mentor**: Mathematician and former neuroscience researcher from academia, now leveraging data science to enable pharmaceutical R&D efforts to tackle the challenges of tomorrow. 
-
-Core competencies: Data science, life science
-
-![15](https://github.com/WomenPlusPlus/.github/assets/54502020/4aa01934-8ed5-434a-8175-3613b923377d)
-**Lily Alemany, Capgemini mentor**: An English/Finnish/Catalan/Swiss cultural mix, contributing to the men-lead tech industry to become diverse, inclusive, and with higher women-leading positions. In her free time, Lily likes to do spinning, pilates, lagree and boxing.
-
-Core competencies: Data science (Python) and BI (Tableau, Looker, Power BI, BOARD) consultant, Product Owner and Scrum Master, project manager, team builder, business value creator.
-
-![14](https://github.com/WomenPlusPlus/.github/assets/54502020/37ca0fc0-bc3a-4a4a-89b1-98d6c9a32481)
-**Elena Alarcon, Capgemini mentor**: Pharmacist with a master's degree in the pharmaceutical industry. Elena came from Spain almost two years ago to work at Capgemini for the pharmaceutical industry in Switzerland and her specialty is Quality Assurance; She helps her clients to deliver advanced therapies to patients. She loves combining her technical profile with networking, being involved in different professional associations or representing women in the pharmaceutical industry. She honestly believes in the importance of networks of women helping each other to grow together and continue to contribute positively to the progress of professional equality. 
-
-Core competencies: Pharmaceutical and Biopharmaceutical Industry, Quality Assurance, Good Manufacturing Practices and Good Documentation Practices, Advance therapies,  ERP - SAP, Veeva, Trackwise.
-
-![9](https://github.com/WomenPlusPlus/.github/assets/54502020/91b80aba-31bf-4cf2-b08a-490d683062b0)
-**Rumyana Yankova, Capgemini mentor**: Having studied both engineering (Bachelor's) and Management (Master's), she is passionate about bridging the gap between humans and IT. Highly interested in all three pillars of sustainability, she enjoy her role as a Salesforce Net Zero Cloud expert and business analyst, as it helps her to have a positive impact and guide companies along their sustainability journey.
-
-Core competencies: Business Analysis, Requirement Gathering, Salesforce, Sustainability.
+Core competencies:Tech Project Management, Software Development.
 
 ![4](https://github.com/WomenPlusPlus/.github/assets/54502020/eea131f4-2502-4a4c-b393-ada5c696ba7d)
 **Yee Ling Gröschel**: Professionally, Yee Ling started her career in technology consulting for financial services, primarily focused on generating insights for reporting and visualizing structured data analytics. 10 years ago, she transitioned into the reinsurance industry, gaining valuable professional experience. Over the past five years, She has leveraged her expertise to develop business value propositions through data-driven risk insights and foster partnerships and co-creations, including platform business models that are fundamentally transforming the reinsurance industry. In her personal life, she is also a mother of two young boys and hold a keen interest in educational methodologies.
 
 Core competencies: Team Coaching, Reinsurance, Project Management, Commercialising data-driven insights.
 
+Watch Robs' and Yee Ling's workshop on **PM vs Scrum Master roles** [here](https://drive.google.com/drive/folders/1dz1eLq1T1O5kGXybwDVO15HHngipK-sy?usp=drive_link)
+
+![Untitled design (12)](https://github.com/WomenPlusPlus/.github/assets/54502020/25a5cb14-6b89-4975-bf88-2ce4044f7171)
+**Waiying Teng**: Senior Sales Specialis at Microsoft, Waiying is an international IT professional with 17+ years’ experience in driving digital transformation agenda for Manufacturing, CPG, Telco and FSI customers. Adept at orchestrating global cross-functional teams to drive digital transformation and accelerate innovation. Trusted advisor with proficient technology and business acumen to help customers adopt technology to solve business challenges and unlock greater potential. She has been a mentor at deploy(impact) since 2021, guiding teams to improve their pitches. 
+
+Core competencies: Pitching, project management, business, and sales.
+
+Join Waiying's workshop on "The art of story telling" in preparation for your pitch at deploy(impact). [Link here](https://teamup.com/event/show/id/9kZjnNNRsqVUq2bHnF2s9ffLm4Xcur)
+
+![Floriza](https://github.com/WomenPlusPlus/.github/assets/54502020/23e38b79-3573-4b30-828d-eea23f09a1b4)
+**Floriza **: A multilingual behavioral scientist with 15+ years of experience in mainstreaming behavioral, human rights-based and gender transformative approaches within global public health programming with a strong focus on program design, implementation, and evaluation. Her academic and professional background is deeply rooted in international development, and she is passionate about participatory approaches that elevate the voices of those we aim to serve. Her work experience has ranged from operational, programmatic and (quasi-)experimental evaluations to conducting complex policy analyses and developing monitoring and evaluation systems using results-based management (RBM). She is adept in both quantitative and qualitative research methods, including design, data collection and analysis. Her background also includes capacity-building of local partners and stakeholders, and developing training manuals, technical guidelines and policy documents. She worked for organizations including UN agencies (WHO/PAHO, UNFPA, UNICEF), World Bank, IDB, research institutions, and with donors such as USAID/PEPFAR, SIDA, FCDO and others.
+
+Core competencies: gender equity, behavioral science, behavioral insights, gender based violence, and implementation science
+
+Join Floriza's workshop on "XX" supporting SHIFT teams to combat recruitment bias. [Link here](XX)
 
 #  ⛏️ Tools at deploy(impact)
 
