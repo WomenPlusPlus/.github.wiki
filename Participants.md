@@ -270,6 +270,8 @@ As part of the program's guidelines, teams will meet on a **bi-weekly basis** wi
 * Share a document with their progress directly with their PO via slack - Important: it's up to the PO to give feedback. If they can't follow up outside of the official feedback sessions, it should not be a reason to stop the project's progress.
 * Share specific questions or start a discussion via the project channel ([#shift-project](https://women-4gs1079.slack.com/archives/C05S7MJH51P) / [#kpi-app-project](https://women-4gs1079.slack.com/archives/C05RV36FSHG)). By sharing via the project channel, a mentor might jump in and give their own feedback, promoting collaboration!
 
+### Product owners & project here
+
 Find the PO for each project on the [Project's page](https://github.com/WomenPlusPlus/.github/wiki/Projects)
 
 ## 2. The role of the Team Satellites
