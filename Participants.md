@@ -518,7 +518,7 @@ Times available on slack: "Mon: 09:00 - 15:00, Weekends: 09:00 - 20:00 "
 Core competencies:Tech Project Management, Software Development.
 Times available on slack: Most weekday evenings after 6pm.
 
-![wioletta](https://github.com/WomenPlusPlus/.github/assets/54502020/55d84bbf-4fa7-4480-91ff-3d4a2d96188e)
+![Untitled design (38)](https://github.com/WomenPlusPlus/.github/assets/54502020/8d96fcf9-a903-473f-8312-f6b86d5eac25)
 **Wioletta Kozlowska**: Medical Physics Scientist with a Biomedical Engineering background and 10+ years of research and engineering experience. As a CERN alumni that moved to the start-up world, she is working to bridge the gaps between pure science and industry applications. Broad experience in research, technical writing, data analysis, defining requirements and milestones, applications and software integration. Currently transitioning towards knowledge transfer and project management area. In her free time, she is devoted to climbing/skiing mountain peaks, reaching far and near destinations, and embracing nature through photography. 
 
 Core competencies: Data Science, Modelling and Optimization, Research, Technical Writing, Project Management 
