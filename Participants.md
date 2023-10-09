@@ -286,8 +286,18 @@ One Satellite will be assigned to your team from the start until the end of the 
 **Note: **Team satellites will be released on Saturday, Sep 23.
 
 ## 3. women++ tech leads
+![Silvia](https://github.com/WomenPlusPlus/.github/assets/54502020/1aa3f46b-490e-4c88-ba3b-339c70dc4eda)
+Silvia is the data tech lead for KPI App project. Silvia holds a PhD in Physics and a Masters Degree in Nuclear Physics. She currently works as a Quat Developer. 
 
-**Note: **women++ tech leads will be released on Saturday, Sep 23.
+![Sakit](https://github.com/WomenPlusPlus/.github/assets/54502020/c6ab721a-22d5-457e-97a5-b89edf5200ed)
+Sakit is the software tech lead for KPI App project. Over the years Sakit has gained the ability to work closely with development and product teams, to communicate requirements and progress to technical and non-technical team members. His topics of expertise: java and java framework, c, c++, and python. Software development life cycles, data structures, and algorithms, documenting the building process for maintenance and upgrades, coding automated tests, design, test, and develop software to meet user needs. 
+
+![Giulia](https://github.com/WomenPlusPlus/.github/assets/54502020/8d42d65b-9d01-41b9-aca5-bcb6d0fb7977)
+Giulia is the data tech lead for SHIFT project. 
+
+![Ilgun](https://github.com/WomenPlusPlus/.github/assets/54502020/ca47beac-5928-4542-b854-acaa1881f97d)
+Experienced data scientist. Ask her about: 
+
 
 
 ## 4. women++ program support
@@ -301,6 +311,12 @@ Chris Gwilliams, a computer scientist with a special interest in sensors, wearab
 
 ![Mentors, speakers and moderator opening ceremony (16)](https://user-images.githubusercontent.com/54502020/197811281-bb3b4499-302b-4da9-a96d-7e6d9c85ee8b.png)
 Luisa Contreras is the program's project manager connecting all stakeholders together. Ask her if you have any questions about the program or if your project team is going through any changes and you need support! 
+
+![Untitled design (25)](https://github.com/WomenPlusPlus/.github/assets/54502020/3651d575-955e-4cf6-a64d-62bcd967267a)
+Mathias Keller is women++'s advisor for the past 5 years. Besides his active involved in deploy(impact) 2023 as one of the product owners for the project SHIFT, Mathias Keller's strenghts are in communication, project management, leadership, project implementation, coaching, recruiting and human resources. Reach out to him if you wish to learn or answer questions on any of these topics.  
+
+![Betty](https://github.com/WomenPlusPlus/.github/assets/54502020/4770e2ed-0ac3-4443-b413-e16f06d71ee8)
+Betty is part of the women++ team supporting specifically deploy(impact)'s program. A Communications & Advocacy/Events Project Management professional with over 7 years of experience and extensive knowledge in the areas of capacity building, partnerships development, communications, stakeholder relations, and event management. Reach out if you are interested in any of these topics.
 
 ## 5. The role of the mentors
 Mentors help participants with their projects on a weekly basis, bringing expertise particularly relevant to the process of an agile tech development project within their own areas of expertise. These competencies include the following roles assigned to participants, but needn't be limited to:
