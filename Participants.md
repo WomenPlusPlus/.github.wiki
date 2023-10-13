@@ -155,7 +155,7 @@ In preparation to presenting your project, your final deliverable is due by Frid
 * Prepare the pitch from sprint 5 and present it a few times before the closing ceremony to receive feedback (ask mentors!)
 * Time your presentation. On average teams tend to be 5min too long. 
 * Make sure you test all pre-recorded videos (like the demo) to make sure you won't have technical issues on the day.
-* Join the [Pitching workshop with Waiying Teng]() (Mentor) on sprint 5 - **mandatory for at least 2 people from each team to join the workshop**. Gather questions you have regarding the pitch and bring them to the workshop.
+* Join the [Pitching workshop with Waiying Teng](https://teamup.com/event/show/id/9kZjnNNRsqVUq2bHnF2s9ffLm4Xcur) (Mentor) on sprint 5 - **mandatory for at least 1 people from each team to join the workshop, but the more the better!**. Gather questions you have regarding the pitch and bring them to the workshop.
 
 
 # 📖 Share your knowledge by organizing a learning lunch break
