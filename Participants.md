@@ -146,7 +146,7 @@ In preparation to presenting your project, your final deliverable is due by Frid
     1. `Introduction to your team and how the work was split`
     2. `Team learnings (team member's learnings - a summary of your team's development plan doc)`
     3. `Context`
-    4. `Walkthrough of the app (demo) - it can be live, prerecorded, and can have mockups` 
+    4. `Walkthrough of the app (demo) - prerecorded, and can have mockups **(no live demos are possible)**` 
     5. `Any special features (on top of the basic requirements)`
     6. `Final slide: All team members (contact details can be included optionally, in case you would like the audience to be able to get in touch with you)`
 
