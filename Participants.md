@@ -567,12 +567,6 @@ Core competencies: Pitching, project management, business, and sales.
 
 Join Waiying's workshop on "The art of story telling" in preparation for your pitch at deploy(impact). [Link here](https://teamup.com/event/show/id/9kZjnNNRsqVUq2bHnF2s9ffLm4Xcur)
 
-![Floriza](https://github.com/WomenPlusPlus/.github/assets/54502020/23e38b79-3573-4b30-828d-eea23f09a1b4)
-**Floriza **: A multilingual behavioral scientist with 15+ years of experience in mainstreaming behavioral, human rights-based and gender transformative approaches within global public health programming with a strong focus on program design, implementation, and evaluation. Her academic and professional background is deeply rooted in international development, and she is passionate about participatory approaches that elevate the voices of those we aim to serve. Her work experience has ranged from operational, programmatic and (quasi-)experimental evaluations to conducting complex policy analyses and developing monitoring and evaluation systems using results-based management (RBM). She is adept in both quantitative and qualitative research methods, including design, data collection and analysis. Her background also includes capacity-building of local partners and stakeholders, and developing training manuals, technical guidelines and policy documents. She worked for organizations including UN agencies (WHO/PAHO, UNFPA, UNICEF), World Bank, IDB, research institutions, and with donors such as USAID/PEPFAR, SIDA, FCDO and others.
-
-Core competencies: gender equity, behavioral science, behavioral insights, gender based violence, and implementation science
-
-Join Floriza's workshop on "XX" supporting SHIFT teams to combat recruitment bias. [Link here](XX)
 
 #  ⛏️ Tools at deploy(impact)
 
